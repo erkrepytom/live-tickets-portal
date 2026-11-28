@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T16:58:21+00:00",
+ "atualizado": "2026-11-28T22:51:16+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Sixers e Spurs avançam às quartas da Copa NBA; Knicks e Lakers são eliminados",
-     "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/sixers-e-spurs-avancam-as-quartas-da-copa-nba-knicks-e-lakers-sao-eliminados/",
+     "t": "Palmeiras iguala Flamengo, e Brasil supera Argentina em títulos na Libertadores",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-iguala-flamengo-brasil-supera-argentina-libertadores/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Escalação do Atlético-MG tem retornos contra o Vasco; protesto marca último treino",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/11/28/escalacao-do-atletico-mg-dominguez-tem-retornos-contra-o-vasco-protesto-marca-ultimo-treino.ghtml",
+     "t": "Palmeiras celebra tetra da Libertadores e provoca o Flamengo: \"Desfrutando\"",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/palmeiras-celebra-tetra-da-libertadores-e-provoca-o-flamengo-desfrutando.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Atlético-MG x Vasco - Campeonato Brasileiro 2026 - globoesporte.com",
-     "u": "https://ge.globo.com/mg/futebol/brasileirao-serie-a/jogo/29-11-2026/atletico-mg-vasco.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Bastidores do último jogo do PSG em casa pela Champions League em 2026 contra a Roma",
-     "u": "https://www.gazetaesportiva.com/todas-as-noticias/bastidores-do-ultimo-jogo-do-psg-em-casa-pela-champions-league-em-2026-contra-a-roma/",
+     "t": "Vasco treina no CT Moacyr Barbosa antes de confronto decisivo contra o Atlético-MG",
+     "u": "https://www.gazetaesportiva.com/todas-as-noticias/vasco-treina-no-ct-moacyr-barbosa-antes-de-confronto-decisivo-contra-o-atletico-mg/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Libertadores: Palmeiras iguala o Flamengo como brasileiro com mais títulos; veja lista de campeões",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/libertadores-palmeiras-iguala-o-flamengo-como-brasileiro-com-mais-titulos-veja-lista-de-campeoes.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Nations Championship: Heavy rain as England take early lead over All Blacks",
-     "u": "https://sports.yahoo.com/general/articles/nations-championship-england-aim-back-154606591.html",
+     "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass for UCLA-USC, Auburn-Alabama, football",
+     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-ucla-usc-auburn-alabama-football/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Auburn-Alabama, Rivalry Week college football",
+     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-auburn-alabama-rivalry-week-college-football/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Mbappe Gets 8.5, Guler With 7.5 | Real Madrid Players Rated In Tough Loss Vs Alaves",
+     "u": "https://sports.yahoo.com/soccer/articles/mbappe-gets-8-5-guler-223800498.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass for UCLA-USC, Alabama-Auburn football",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-ucla-usc-alabama-auburn-football/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "How to watch Serie A: Como host Juventus on Sunday for in key top four match",
-     "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-como-host-juventus-on-sunday-for-in-key-top-four-match/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Wolves get two cupcakes added to schedule as silver lining for NBA Cup exit",
-     "u": "https://sports.yahoo.com/nba/articles/wolves-two-cupcakes-added-schedule-164812697.html",
+     "t": "Adam Zouagui becomes Kentucky Football legend with game-winning field goal to beat Louisville and win Governor’s Cup",
+     "u": "https://sports.yahoo.com/college-football/articles/adam-zouagui-becomes-kentucky-football-224108547.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Lammens fica mal novamente: Manchester United a perder",
-     "u": "https://www.abola.pt/video/lammens-fica-mal-novamente-manchester-united-a-perder-2026112815291253759",
-     "f": "A Bola",
-     "alta": true
-    },
-    {
-     "t": "Manchester United-Brentford, em direto",
-     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261128-103816-manchester-united-brentford-em-direto",
+     "t": "PSG domina rumo à 9.ª vitória consecutiva na Ligue 1 e alarga vantagem na liderança",
+     "u": "https://www.record.pt/internacional/paises/franca/detalhe/20261128-123947-psg-lorient-em-direto",
      "f": "Record",
      "alta": true
     },
     {
-     "t": "Mercado: está escolhido o alvo do Manchester United para o lugar de Bruno Fernandes",
-     "u": "https://www.abola.pt/noticias/mercado-esta-escolhido-o-alvo-do-manchester-united-para-o-lugar-de-bruno-fernandes-2026112710352868430",
-     "f": "A Bola",
+     "t": "At. Madrid bate Elche e sobe provisoriamente ao segundo lugar da La Liga",
+     "u": "https://www.record.pt/internacional/paises/espanha/detalhe/at-madrid-bate-elche-e-sobe-provisoriamente-ao-segundo-lugar-da-la-liga",
+     "f": "Record",
      "alta": true
     },
     {
-     "t": "Benfica e FC Porto com testes complicados no Campeonato",
-     "u": "https://www.record.pt/modalidades/hoquei-em-patins/detalhe/benfica-e-fc-porto-com-testes-complicados-no-campeonato",
-     "f": "Record",
+     "t": "Sporting já está com vista para o Porto e com Varandas a liderar",
+     "u": "https://www.abola.pt/noticias/sporting-ja-esta-com-vista-para-o-porto-e-com-varandas-a-liderar-2026112820504305490",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Bernabéu em choque: Real Madrid cai às mãos do Alavés e desce ao terceiro lugar",
+     "u": "https://www.abola.pt/noticias/bernabeu-em-choque-real-madrid-cai-as-maos-do-alaves-e-desce-ao-terceiro-lugar-2026112822094519516",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,27 +113,27 @@
    },
    "noticias": [
     {
-     "t": "Surrealista: dos pilares del Atleti se pueden perder el Camp Nou ¡y vieron sus últimas tarjetas ante el Barça!",
-     "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261127/1004256389/surrealista-dos-pilares-atleti-perder-camp-nou-vieron-ultimas-tarjetas-barca.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
      "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
-     "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
-     "f": "Marca",
+     "t": "2-3: El Atlético gobernó un partido de locos para mantener su candidatura a LaLiga",
+     "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261128/1004256723/1-3-atletico-madrid-elche-martinez-valero.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "¿Movida en el Manchester City?",
-     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261128/1004256537/the-athletic-movida-manchester-city.html",
+     "t": "\"Tuve oferta del Real Madrid, me pagaba más que el Barça. Esa noche no pude dormir\"",
+     "u": "https://www.mundodeportivo.com/baloncesto/20261128/1004256676/victor-sada-tuve-oferta-real-madrid-me-pagaba-barca-nunca-he-tenido-problemas-sueno-noche-me-costo-dormir.html",
      "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
+     "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
+     "f": "Marca",
      "alta": false
     }
    ]
@@ -147,9 +147,9 @@
    },
    "noticias": [
     {
-     "t": "England v New Zealand: Nations Championship rugby union – live",
-     "u": "https://www.theguardian.com/sport/live/2026/nov/28/england-v-new-zealand-nations-championship-rugby-union-live",
-     "f": "The Guardian",
+     "t": "All Blacks dismantle England in Nations Championship",
+     "u": "https://www.skysports.com/rugby-union/england-vs-new-zealand/report/111703",
+     "f": "Sky Sports",
      "alta": false
     },
     {
@@ -159,15 +159,15 @@
      "alta": false
     },
     {
-     "t": "Slade kicks England in front vs All Blacks after a minute LIVE!",
-     "u": "https://www.skysports.com/rugby-union/live-blog/12040/13617317/england-vs-new-zealand-live-nations-championship-updates-latest-scores-team-news-commentary-from-allianz-stadium-twickenham",
-     "f": "Sky Sports",
+     "t": "England's inability to switch attack tracks exposed by savvy All Blacks",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "England call up Wubben-Moy for World Cup play-off",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
+     "u": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,28 +181,28 @@
    },
    "noticias": [
     {
-     "t": "Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y posibles formaciones",
-     "u": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
+     "t": "Boca Juniors y Palmeiras definirán otro título internacional: cuándo se jugará la Recopa Sudamericana y cuántos millones embolsará el campeón",
+     "u": "https://www.infobae.com/deportes/2026/11/28/boca-juniors-y-palmeiras-definiran-otro-titulo-internacional-cuando-se-jugara-la-recopa-sudamericana-y-cuantos-millones-embolsara-el-campeon/",
      "f": "Infobae",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Elche vs. Atlético de Madrid, por LaLiga, hoy EN VIVO: cómo ver y formaciones",
-     "u": "https://www.ole.com.ar/futbol-internacional/espana/elche-vs-atletico-madrid-laliga-fecha-14-hoy-vivo-ver-tv-alineaciones-resultado-video-goles-simeone-julian-alvarez_0_nu36KcuTyJ.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "“Hoy elijo otro camino”: el sorpresivo retiro del fútbol a los 30 años del hijo de una leyenda de Boca Juniors",
-     "u": "https://www.infobae.com/deportes/2026/11/28/hoy-elijo-otro-camino-el-sorpresivo-retiro-del-futbol-a-los-30-anos-del-hijo-de-una-leyenda-de-boca-juniors/",
+     "t": "Cómo quedó la clasificación rumbo al Mundial de Clubes 2029 tras la derrota de Estudiantes de La Plata en la final de la Libertadores",
+     "u": "https://www.infobae.com/deportes/2026/11/28/como-quedo-la-clasificacion-rumbo-al-mundial-de-clubes-2029-tras-la-derrota-de-estudiantes-de-la-plata-en-la-final-de-la-libertadores/",
      "f": "Infobae",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Alcaraz metió a España en la final de la Copa Davis y va por la revancha ante Italia",
-     "u": "https://www.ole.com.ar/tenis/copadavis-carlosalcaraz-espana-italia-bolonia_0_BzniUcbYqD.html",
+     "t": "Video: el frío saludo de Verón al Chiqui Tapia tras la final de la Libertadores",
+     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/video-frio-saludo-veron-chiqui-tapia-final-libertadores_0_Z5mXTgGH4o.html",
      "f": "Olé",
-     "alta": false
+     "alta": true
+    },
+    {
+     "t": "Tras la derrota, cómo quedó Estudiantes en el ranking de cara al Mundial de Clubes 2029",
+     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/derrota-quedo-estudiantes-ranking-cara-mundial-clubes-2029_0_G8dZiElQ0M.html",
+     "f": "Olé",
+     "alta": true
     }
    ]
   },
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Un Bayern diminué et réduit à 10 tenu en échec à Hambourg lors de la 11e journée de Bundesliga",
-     "u": "https://www.lequipe.fr/Football/Actualites/Un-bayern-diminue-et-reduit-a-10-tenu-en-echec-a-hambourg-lors-de-la-11e-journee-de-bundesliga/1746950#at_medium=RSS_feeds",
+     "t": "Vainqueur de Lorient, le PSG prend le large en tête de la Ligue 1",
+     "u": "https://www.lequipe.fr/Football/Actualites/Vainqueur-de-lorient-le-psg-prend-le-large-en-tete-de-la-ligue-1/1747053#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Calendrier plus dense, longévité... Pourquoi les femmes comptent plus de sélections en équipe de France que les hommes",
-     "u": "https://www.lequipe.fr/Football/Actualites/Calendrier-plus-dense-longevite-pourquoi-les-femmes-comptent-plus-de-selections-en-equipe-de-france-que-les-hommes/1746931#at_medium=RSS_feeds",
+     "t": "Portée par ses Danois, la Lazio poursuit sa série contre le Torino et s'assure de garder la tête de Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/Portee-par-ses-danois-la-lazio-poursuit-sa-serie-contre-le-torino-et-s-assure-de-garder-la-tete-de-serie-a/1747024#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,45 +253,45 @@
  ],
  "destaques": [
   {
-   "t": "Sixers e Spurs avançam às quartas da Copa NBA; Knicks e Lakers são eliminados",
-   "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/sixers-e-spurs-avancam-as-quartas-da-copa-nba-knicks-e-lakers-sao-eliminados/",
+   "t": "Palmeiras iguala Flamengo, e Brasil supera Argentina em títulos na Libertadores",
+   "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-iguala-flamengo-brasil-supera-argentina-libertadores/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Nations Championship: Heavy rain as England take early lead over All Blacks",
-   "u": "https://sports.yahoo.com/general/articles/nations-championship-england-aim-back-154606591.html",
-   "f": "Yahoo Sports",
+   "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass for UCLA-USC, Auburn-Alabama, football",
+   "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-ucla-usc-auburn-alabama-football/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Lammens fica mal novamente: Manchester United a perder",
-   "u": "https://www.abola.pt/video/lammens-fica-mal-novamente-manchester-united-a-perder-2026112815291253759",
-   "f": "A Bola",
+   "t": "PSG domina rumo à 9.ª vitória consecutiva na Ligue 1 e alarga vantagem na liderança",
+   "u": "https://www.record.pt/internacional/paises/franca/detalhe/20261128-123947-psg-lorient-em-direto",
+   "f": "Record",
    "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Surrealista: dos pilares del Atleti se pueden perder el Camp Nou ¡y vieron sus últimas tarjetas ante el Barça!",
-   "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261127/1004256389/surrealista-dos-pilares-atleti-perder-camp-nou-vieron-ultimas-tarjetas-barca.html",
-   "f": "Mundo Deportivo",
+   "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
+   "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "England v New Zealand: Nations Championship rugby union – live",
-   "u": "https://www.theguardian.com/sport/live/2026/nov/28/england-v-new-zealand-nations-championship-rugby-union-live",
-   "f": "The Guardian",
+   "t": "All Blacks dismantle England in Nations Championship",
+   "u": "https://www.skysports.com/rugby-union/england-vs-new-zealand/report/111703",
+   "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Estudiantes de La Plata quiere hacer historia ante Palmeiras en la final de la Copa Libertadores: hora, TV y posibles formaciones",
-   "u": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
+   "t": "Boca Juniors y Palmeiras definirán otro título internacional: cuándo se jugará la Recopa Sudamericana y cuántos millones embolsará el campeón",
+   "u": "https://www.infobae.com/deportes/2026/11/28/boca-juniors-y-palmeiras-definiran-otro-titulo-internacional-cuando-se-jugara-la-recopa-sudamericana-y-cuantos-millones-embolsara-el-campeon/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Un Bayern diminué et réduit à 10 tenu en échec à Hambourg lors de la 11e journée de Bundesliga",
-   "u": "https://www.lequipe.fr/Football/Actualites/Un-bayern-diminue-et-reduit-a-10-tenu-en-echec-a-hambourg-lors-de-la-11e-journee-de-bundesliga/1746950#at_medium=RSS_feeds",
+   "t": "Vainqueur de Lorient, le PSG prend le large en tête de la Ligue 1",
+   "u": "https://www.lequipe.fr/Football/Actualites/Vainqueur-de-lorient-le-psg-prend-le-large-en-tete-de-la-ligue-1/1747053#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
