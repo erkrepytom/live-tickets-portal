@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T13:32:25+00:00",
+ "atualizado": "2026-11-29T21:50:07+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,28 +11,28 @@
    },
    "noticias": [
     {
-     "t": "Everton x Liverpool - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/29-11-2026/Everton-Liverpool.ghtml",
+     "t": "Corinthians x Grêmio - Campeonato Brasileiro 2026 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/29-11-2026/corinthians-gremio.ghtml",
      "f": "ge",
      "alta": true
     },
     {
-     "t": "Após tetra da Libertadores, Palmeiras é recebido com festa da torcida na Academia de Futebol",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-festa-tetra-libertadores/",
+     "t": "Corinthians tem Yuri Alberto e Carrillo titulares contra o Grêmio; veja escalações",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-escalacao-gremio-brasileirao-2026/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Título do Palmeiras garante Fluminense na fase de grupos da Libertadores de 2027",
-     "u": "https://www.gazetaesportiva.com/times/fluminense/titulo-do-palmeiras-garante-fluminense-na-fase-de-grupos-da-libertadores-de-2027/",
+     "t": "Corinthians goleia São Bento e avança à semifinal da Copa Paulista Feminina",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-goleia-sao-bento-e-avanca-a-semifinal-da-copa-paulista-feminina/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Tetra do Palmeiras na Libertadores vira novo emblema do talento de Abel Ferreira",
-     "u": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/11/29/tetra-do-palmeiras-na-libertadores-vira-novo-emblema-do-talento-de-abel-ferreira.ghtml",
+     "t": "Corinthians faz 9 a 0 no São Bento, vai à semifinal da Copa Paulista F e mantém chance de título em 2026",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol-feminino/noticia/2026/11/29/corinthians-goleia-o-sao-bento-e-vai-a-semifinal-da-copa-paulista-f.ghtml",
      "f": "ge",
-     "alta": false
+     "alta": true
     }
    ]
   },
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "How to watch Arsenal vs Manchester City live: Stream, TV, team news, prediction",
-     "u": "https://sports.yahoo.com/soccer/articles/watch-arsenal-vs-manchester-city-131500317.html",
+     "t": "Serie A: Como thrash Juventus, Nico Paz works his magic again",
+     "u": "https://sports.yahoo.com/soccer/articles/serie-como-thrash-juventus-nico-214200159.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Manchester United attacker Park withdraws from England squad",
-     "u": "https://sports.yahoo.com/womens-college-basketball/articles/manchester-united-attacker-park-withdraws-131400004.html",
+     "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass on 49ers-Seahawks, Browns-Raiders, NFL",
+     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-49ers-seahawks-browns-raiders-nfl/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
+     "u": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Arsenal miss Declan Rice massively in sloppy, controversial draw against Manchester City",
+     "u": "https://sports.yahoo.com/soccer/articles/arsenal-miss-declan-rice-badly-183047560.html",
      "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "NFL picks against the spread, Week 12 2026: Expert ATS picks, best bets, predictions, player props for Nov. 29",
-     "u": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-12-2026-expert-ats-picks-best-bets-predictions-player-props-for-nov-29/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "NFL Week 12 expert picks, predictions, best bets: Who wins 49ers-Seahawks showdown? Will Vikings rebound?",
-     "u": "https://www.cbssports.com/nfl/news/nfl-week-12-expert-picks-hub-odds-best-bets-49ers-seahawks/",
-     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Everton-Liverpool, em direto",
-     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261129-105554-everton-liverpool-em-direto",
+     "t": "Samu duplicou vantagem do FC Porto no clássico contra o Sporting: lance válido por 7 centímetros",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/samu-duplicou-vantagem-do-fc-porto-no-classico-contra-o-sporting-lance-valido-por-7-centimetros",
      "f": "Record",
      "alta": true
     },
     {
-     "t": "Vítor Pinto e o FC Porto-Sporting: «Depois de no jogo com o Benfica termos visto um senhor a atirar um pão, tudo é possível»",
-     "u": "https://www.record.pt/multimedia/record-na-hora/detalhe/vitor-pinto-e-o-fc-porto-sporting-depois-de-no-jogo-com-o-benfica-termos-visto-um-senhor-a-atirar-um-pao-tudo-e-possivel",
+     "t": "Neemias Queta em ação: San Antonio Spurs-Boston Celtics ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-em-acao-san-antonio-spurs-boston-celtics-em-direto",
      "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Clássico: acompanhe o relato do FC Porto-Sporting em direto",
+     "u": "https://www.abola.pt/noticias/classico-acompanhe-o-relato-do-fc-porto-sporting-em-direto-2026112916433572124",
+     "f": "A Bola",
      "alta": false
     },
     {
      "t": "Os clubes estrangeiros que vão ver o FC Porto-Sporting no Dragão",
      "u": "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Espectadora especial no PSG: Sara Sampaio deslumbra no Parque dos Príncipes",
-     "u": "https://www.abola.pt/noticias/espectadora-especial-no-psg-sara-sampaio-deslumbra-no-parque-dos-principes-2026112912483364022",
      "f": "A Bola",
      "alta": false
     }
@@ -119,8 +119,14 @@
      "alta": false
     },
     {
-     "t": "El viral perreo de la presidenta del Palmeiras con Vitor Roque tras conquistar la Copa Libertadores",
-     "u": "https://www.mundodeportivo.com/futbol/copa-libertadores/20261129/1004256861/presidenta-palmeiras-baila-funk-recibir-cheque-22-millones-euros.html",
+     "t": "Duro comunicado del Manchester City contra el arbitraje ante el Arsenal",
+     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257121/duro-comunicado-manchester-city-arbitraje-arsenal.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "¡Primer set para Italia!",
+     "u": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004256686/espana-italia-directo-copa-davis-final-partidos-alcaraz-jodar-vivo.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -128,12 +134,6 @@
      "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
      "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Ya hay alineaciones oficiales para la final de Copa Davis: Italia y España, a lo seguro",
-     "u": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004256966/hay-alineaciones-oficiales-final-copa-davis-italia-espana-seguro.html",
-     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,26 +147,26 @@
    },
    "noticias": [
     {
-     "t": "South Africa have pushed the limits of rugby – time to show they still have the edge",
-     "u": "https://www.theguardian.com/sport/2026/nov/28/south-africa-france-nations-championship-grand-final-rugby-union",
+     "t": "France score last-gasp try to stun South Africa and win Nations Championship",
+     "u": "https://www.theguardian.com/sport/2026/nov/29/south-africa-france-nations-championship-grand-final-rugby-union-match-report",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Scotland v Argentina: Nations Championship rugby union – live",
-     "u": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Arsenal v Man City: The title showdown that probably doesn't matter",
-     "u": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+     "t": "France beat Springboks to win Nations Championship in all-time classic",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+     "t": "France beat Springboks in epic Nations Championship final",
+     "u": "https://www.skysports.com/rugby-union/france-vs-south-africa/report/111705",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "France score sensational last-gasp try to win Nations Championship",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     }
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Los Pumas juegan su último partido del año ante Escocia por el Nations Championship",
-     "u": "https://www.infobae.com/deportes/2026/11/29/los-pumas-jugaran-su-ultimo-partido-del-ano-ante-escocia-por-el-nations-championship-hora-tv-y-todo-lo-que-hay-que-saber/",
+     "t": "Los dos goles de Matías Soulé y el grito de Santi Castro en el gran triunfo de la Roma, que se acerca a la cima de la Serie A",
+     "u": "https://www.infobae.com/deportes/2026/11/29/los-dos-goles-de-matias-soule-y-el-grito-de-santi-castro-en-el-gran-triunfo-de-la-roma-que-se-acerca-a-la-cima-de-la-serie-a/",
+     "f": "Infobae",
+     "alta": true
+    },
+    {
+     "t": "La brutal autocrítica de Briatore sobre la labor de Alpine en el Gran Premio de Qatar de Fórmula 1",
+     "u": "https://www.infobae.com/deportes/2026/11/29/la-brutal-autocritica-de-briatore-sobre-la-labor-de-alpine-en-el-gran-premio-de-qatar-de-formula-1/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Franco Colapinto largará desde el puesto 14 el Gran Premio de Qatar de la Fórmula 1: todo lo que hay que saber",
-     "u": "https://www.infobae.com/deportes/2026/11/29/franco-colapinto-largara-desde-el-puesto-14-el-gran-premio-de-qatar-de-la-formula-1-todo-lo-que-hay-que-saber/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Agustín Giay, mano a mano con Olé tras la consagración de Palmeiras en la Libertadores: \"Estoy muy feliz por el año\"",
-     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/agustingiay-palmeiras-copalibertadores-estudiantes-seleccionargentina_0_pF46Gf0Czu.html",
+     "t": "El 11 confirmado de Boca con un cambio para recibir a Gimnasia LP",
+     "u": "https://www.ole.com.ar/boca-juniors/equipo-11-formacion-confirmado-cambio-boca-gimnasia-clausura_0_tGQ9fhqFpi.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Mohamed y Almeyda a semis en México: Crespo afuera",
-     "u": "https://www.ole.com.ar/futbol-internacional/america/mohamed-almeyda-semifinales-torneo-mexico-crespo-afuera_0_zLNbvouECo.html",
+     "t": "Estudiantes, tras el dolor en la Libertadores: la cumbre decisiva para definir si el Cacique Medina sigue como DT",
+     "u": "https://www.ole.com.ar/estudiantes/estudiantes-copalibertadores-alexandermedina-juansebastianveron_0_V1QN9NaBUH.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "L'équipe de France de Gaël Monfils recevra le Chili au premier tour de la Coupe Davis 2027",
-     "u": "https://www.lequipe.fr/Tennis/Actualites/L-equipe-de-france-de-gael-monfils-recevra-le-chili-au-premier-tour-de-la-coupe-davis-2027/1747155#at_medium=RSS_feeds",
+     "t": "Bundesliga : renversé par le Bayer Leverkusen, le Borussia Dortmund manque une occasion de distancer le Bayern Munich",
+     "u": "https://www.lequipe.fr/Football/Actualites/Bundesliga-renverse-par-le-bayer-leverkusen-le-borussia-dortmund-manque-une-occasion-de-distancer-le-bayern-munich/1747317#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "DAZN : les matchs de Liga et de Serie A gratuits",
-     "u": "https://www.lequipe.fr/Guide-d-achat/Equipement-football/Actualites/Dazn-frappe-fort-pour-le-black-friday-tous-les-matchs-de-liga-et-de-serie-a-gratuits/1746533#at_medium=RSS_feeds",
+     "t": "Non retenu contre Arsenal, Rayan Cherki bientôt décalé à droite avec Manchester City ?",
+     "u": "https://www.lequipe.fr/Football/Actualites/Non-retenu-contre-arsenal-rayan-cherki-bientot-decale-a-droite-avec-manchester-city/1747320#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,22 +253,22 @@
  ],
  "destaques": [
   {
-   "t": "Everton x Liverpool - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
-   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/29-11-2026/Everton-Liverpool.ghtml",
+   "t": "Corinthians x Grêmio - Campeonato Brasileiro 2026 - Ao vivo - globoesporte.com",
+   "u": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/29-11-2026/corinthians-gremio.ghtml",
    "f": "ge",
    "alta": true,
    "pais": "BR"
   },
   {
-   "t": "How to watch Arsenal vs Manchester City live: Stream, TV, team news, prediction",
-   "u": "https://sports.yahoo.com/soccer/articles/watch-arsenal-vs-manchester-city-131500317.html",
+   "t": "Serie A: Como thrash Juventus, Nico Paz works his magic again",
+   "u": "https://sports.yahoo.com/soccer/articles/serie-como-thrash-juventus-nico-214200159.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Everton-Liverpool, em direto",
-   "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261129-105554-everton-liverpool-em-direto",
+   "t": "Samu duplicou vantagem do FC Porto no clássico contra o Sporting: lance válido por 7 centímetros",
+   "u": "https://www.record.pt/multimedia/videos/detalhe/samu-duplicou-vantagem-do-fc-porto-no-classico-contra-o-sporting-lance-valido-por-7-centimetros",
    "f": "Record",
    "alta": true,
    "pais": "PT"
@@ -281,17 +281,17 @@
    "pais": "ES"
   },
   {
-   "t": "South Africa have pushed the limits of rugby – time to show they still have the edge",
-   "u": "https://www.theguardian.com/sport/2026/nov/28/south-africa-france-nations-championship-grand-final-rugby-union",
+   "t": "France score last-gasp try to stun South Africa and win Nations Championship",
+   "u": "https://www.theguardian.com/sport/2026/nov/29/south-africa-france-nations-championship-grand-final-rugby-union-match-report",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Los Pumas juegan su último partido del año ante Escocia por el Nations Championship",
-   "u": "https://www.infobae.com/deportes/2026/11/29/los-pumas-jugaran-su-ultimo-partido-del-ano-ante-escocia-por-el-nations-championship-hora-tv-y-todo-lo-que-hay-que-saber/",
+   "t": "Los dos goles de Matías Soulé y el grito de Santi Castro en el gran triunfo de la Roma, que se acerca a la cima de la Serie A",
+   "u": "https://www.infobae.com/deportes/2026/11/29/los-dos-goles-de-matias-soule-y-el-grito-de-santi-castro-en-el-gran-triunfo-de-la-roma-que-se-acerca-a-la-cima-de-la-serie-a/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "L'équipe de France de Gaël Monfils recevra le Chili au premier tour de la Coupe Davis 2027",
-   "u": "https://www.lequipe.fr/Tennis/Actualites/L-equipe-de-france-de-gael-monfils-recevra-le-chili-au-premier-tour-de-la-coupe-davis-2027/1747155#at_medium=RSS_feeds",
+   "t": "Bundesliga : renversé par le Bayer Leverkusen, le Borussia Dortmund manque une occasion de distancer le Bayern Munich",
+   "u": "https://www.lequipe.fr/Football/Actualites/Bundesliga-renverse-par-le-bayer-leverkusen-le-borussia-dortmund-manque-une-occasion-de-distancer-le-bayern-munich/1747317#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
