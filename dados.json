@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T03:48:36+00:00",
+ "atualizado": "2026-11-29T13:32:25+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,9 +11,15 @@
    },
    "noticias": [
     {
-     "t": "Bahia vence o Botafogo no Nilton Santos e se classifica para a Libertadores",
-     "u": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/28-11-2026/botafogo-bahia.ghtml",
+     "t": "Everton x Liverpool - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/29-11-2026/Everton-Liverpool.ghtml",
      "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "Após tetra da Libertadores, Palmeiras é recebido com festa da torcida na Academia de Futebol",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-festa-tetra-libertadores/",
+     "f": "Gazeta Esportiva",
      "alta": false
     },
     {
@@ -23,15 +29,9 @@
      "alta": false
     },
     {
-     "t": "Arsenal x Manchester City - Campeonato Inglês 2026/27 - globoesporte.com",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/29-11-2026/Arsenal-Manchestercity.ghtml",
+     "t": "Tetra do Palmeiras na Libertadores vira novo emblema do talento de Abel Ferreira",
+     "u": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/11/29/tetra-do-palmeiras-na-libertadores-vira-novo-emblema-do-talento-de-abel-ferreira.ghtml",
      "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Atlético-MG x Vasco pelo Brasileirão: onde assistir, estatísticas, histórico e prováveis escalações",
-     "u": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/atletico-mg-x-vasco-pelo-brasileirao-onde-assistir-estatisticas-historico-e-provaveis-escalacoes-2/",
-     "f": "Gazeta Esportiva",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass for UCLA-USC, Auburn-Alabama, football",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-ucla-usc-auburn-alabama-football/",
+     "t": "How to watch Arsenal vs Manchester City live: Stream, TV, team news, prediction",
+     "u": "https://sports.yahoo.com/soccer/articles/watch-arsenal-vs-manchester-city-131500317.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Manchester United attacker Park withdraws from England squad",
+     "u": "https://sports.yahoo.com/womens-college-basketball/articles/manchester-united-attacker-park-withdraws-131400004.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "NFL picks against the spread, Week 12 2026: Expert ATS picks, best bets, predictions, player props for Nov. 29",
+     "u": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-12-2026-expert-ats-picks-best-bets-predictions-player-props-for-nov-29/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NCAA women's soccer tournament schedule 2026: TV channels, times, live streams, scores for every college game",
-     "u": "https://sports.yahoo.com/articles/ncaa-womens-soccer-tournament-schedule-150301059.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "How to watch UConn vs Wyoming: Live stream NCAA College Football, TV channel",
-     "u": "https://sports.yahoo.com/college-football/articles/watch-uconn-vs-wyoming-live-033500986.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Tennessee vs. Vanderbilt odds: Polymarket promo code CBSSPORTS for $25 bonus for college football Rivalry Week",
-     "u": "https://www.cbssports.com/prediction/news/tennessee-vs-vanderbilt-odds-polymarket-promo-code-cbssports-for-25-bonus-for-college-football-rivalry-week/",
+     "t": "NFL Week 12 expert picks, predictions, best bets: Who wins 49ers-Seahawks showdown? Will Vikings rebound?",
+     "u": "https://www.cbssports.com/nfl/news/nfl-week-12-expert-picks-hub-odds-best-bets-49ers-seahawks/",
      "f": "CBS Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Neemias soma recorde, Celtics perdem mas apuram-se para os 'quartos' da NBA Cup",
-     "u": "https://www.abola.pt/noticias/neemias-soma-recorde-celtics-perdem-mas-apuram-se-para-os-quartos-da-nba-cup-2026112808443801345",
-     "f": "A Bola",
-     "alta": false
+     "t": "Everton-Liverpool, em direto",
+     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261129-105554-everton-liverpool-em-direto",
+     "f": "Record",
+     "alta": true
     },
     {
-     "t": "Ex-Sporting desolado após perder final da Libertadores: «Era o jogo mais importante da minha vida»",
-     "u": "https://www.record.pt/internacional/competicoes-de-clubes/libertadores/detalhe/ex-sporting-desolado-apos-perder-final-da-libertadores-era-o-jogo-mais-importante-da-minha-vida",
+     "t": "Vítor Pinto e o FC Porto-Sporting: «Depois de no jogo com o Benfica termos visto um senhor a atirar um pão, tudo é possível»",
+     "u": "https://www.record.pt/multimedia/record-na-hora/detalhe/vitor-pinto-e-o-fc-porto-sporting-depois-de-no-jogo-com-o-benfica-termos-visto-um-senhor-a-atirar-um-pao-tudo-e-possivel",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Que festa! Adeptos do Palmeiras em êxtase pela conquista da Libertadores",
-     "u": "https://www.abola.pt/video/que-festa-adeptos-do-palmeiras-em-extase-pela-conquista-da-libertadores-2026112822120122848",
+     "t": "Os clubes estrangeiros que vão ver o FC Porto-Sporting no Dragão",
+     "u": "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Jogador de futsal do FC Porto fez queixa de adepto adversário por insultos racistas",
-     "u": "https://www.record.pt/futebol/futsal/detalhe/jogador-de-futsal-do-fc-porto-fez-queixa-de-adepto-adversario-por-insultos-racistas",
-     "f": "Record",
+     "t": "Espectadora especial no PSG: Sara Sampaio deslumbra no Parque dos Príncipes",
+     "u": "https://www.abola.pt/noticias/espectadora-especial-no-psg-sara-sampaio-deslumbra-no-parque-dos-principes-2026112912483364022",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,20 +113,14 @@
    },
    "noticias": [
     {
-     "t": "Así queda la clasificación de LaLiga tras la derrota del Real Madrid",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261129/1004256855/asi-queda-clasificacion-laliga-derrota-real-madrid.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
      "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "2-3: El Atlético gobernó un partido de locos para mantener su candidatura a LaLiga",
-     "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261128/1004256723/1-3-atletico-madrid-elche-martinez-valero.html",
+     "t": "El viral perreo de la presidenta del Palmeiras con Vitor Roque tras conquistar la Copa Libertadores",
+     "u": "https://www.mundodeportivo.com/futbol/copa-libertadores/20261129/1004256861/presidenta-palmeiras-baila-funk-recibir-cheque-22-millones-euros.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -134,6 +128,12 @@
      "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
      "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Ya hay alineaciones oficiales para la final de Copa Davis: Italia y España, a lo seguro",
+     "u": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004256966/hay-alineaciones-oficiales-final-copa-davis-italia-espana-seguro.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -153,21 +153,21 @@
      "alta": false
     },
     {
-     "t": "Meat-and-potatoes England revert to dispiriting type with defeat against All Blacks | Andy Bull",
-     "u": "https://www.theguardian.com/sport/2026/nov/28/meat-and-potatoes-england-revert-to-dispiriting-type-with-defeat-against-all-blacks",
+     "t": "Scotland v Argentina: Nations Championship rugby union – live",
+     "u": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England's inability to switch attack tracks exposed by savvy All Blacks",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+     "t": "Arsenal v Man City: The title showdown that probably doesn't matter",
+     "u": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Bellingham sent off as Alaves beat Real Madrid, Kimmich dismissed in Bayern draw",
-     "u": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-     "f": "Sky Sports",
+     "t": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,15 +181,27 @@
    },
    "noticias": [
     {
-     "t": "Fernando Muslera anunció su retiro del fútbol tras la derrota de Estudiantes en la final de la Copa Libertadores ante Palmeiras",
-     "u": "https://www.infobae.com/deportes/2026/11/28/fernando-muslera-anuncio-su-retiro-del-futbol-tras-la-derrota-de-estudiantes-en-la-final-de-la-copa-libertadores-ante-palmeiras/",
+     "t": "Los Pumas juegan su último partido del año ante Escocia por el Nations Championship",
+     "u": "https://www.infobae.com/deportes/2026/11/29/los-pumas-jugaran-su-ultimo-partido-del-ano-ante-escocia-por-el-nations-championship-hora-tv-y-todo-lo-que-hay-que-saber/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Boca Juniors y Palmeiras definirán otro título internacional: cuándo se jugará la Recopa Sudamericana y cuántos millones embolsará el campeón",
-     "u": "https://www.infobae.com/deportes/2026/11/28/boca-juniors-y-palmeiras-definiran-otro-titulo-internacional-cuando-se-jugara-la-recopa-sudamericana-y-cuantos-millones-embolsara-el-campeon/",
+     "t": "Franco Colapinto largará desde el puesto 14 el Gran Premio de Qatar de la Fórmula 1: todo lo que hay que saber",
+     "u": "https://www.infobae.com/deportes/2026/11/29/franco-colapinto-largara-desde-el-puesto-14-el-gran-premio-de-qatar-de-la-formula-1-todo-lo-que-hay-que-saber/",
      "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Agustín Giay, mano a mano con Olé tras la consagración de Palmeiras en la Libertadores: \"Estoy muy feliz por el año\"",
+     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/agustingiay-palmeiras-copalibertadores-estudiantes-seleccionargentina_0_pF46Gf0Czu.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Mohamed y Almeyda a semis en México: Crespo afuera",
+     "u": "https://www.ole.com.ar/futbol-internacional/america/mohamed-almeyda-semifinales-torneo-mexico-crespo-afuera_0_zLNbvouECo.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Bien aidé par un doublé de Marcus Thuram, l'Inter Milan déroule contre le Genoa",
-     "u": "https://www.lequipe.fr/Football/Actualites/Bien-aide-par-un-double-de-marcus-thuram-l-inter-milan-deroule-contre-le-genoa/1747061#at_medium=RSS_feeds",
+     "t": "L'équipe de France de Gaël Monfils recevra le Chili au premier tour de la Coupe Davis 2027",
+     "u": "https://www.lequipe.fr/Tennis/Actualites/L-equipe-de-france-de-gael-monfils-recevra-le-chili-au-premier-tour-de-la-coupe-davis-2027/1747155#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Palmeiras remporte sa quatrième Copa Libertadores en dominant Estudiantes",
-     "u": "https://www.lequipe.fr/Football/Actualites/Palmeiras-remporte-sa-quatrieme-copa-libertadores-en-dominant-estudiantes/1747067#at_medium=RSS_feeds",
+     "t": "DAZN : les matchs de Liga et de Serie A gratuits",
+     "u": "https://www.lequipe.fr/Guide-d-achat/Equipement-football/Actualites/Dazn-frappe-fort-pour-le-black-friday-tous-les-matchs-de-liga-et-de-serie-a-gratuits/1746533#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,30 +253,30 @@
  ],
  "destaques": [
   {
-   "t": "Bahia vence o Botafogo no Nilton Santos e se classifica para a Libertadores",
-   "u": "https://ge.globo.com/rj/futebol/brasileirao-serie-a/jogo/28-11-2026/botafogo-bahia.ghtml",
+   "t": "Everton x Liverpool - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/29-11-2026/Everton-Liverpool.ghtml",
    "f": "ge",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass for UCLA-USC, Auburn-Alabama, football",
-   "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-ucla-usc-auburn-alabama-football/",
-   "f": "CBS Sports",
+   "t": "How to watch Arsenal vs Manchester City live: Stream, TV, team news, prediction",
+   "u": "https://sports.yahoo.com/soccer/articles/watch-arsenal-vs-manchester-city-131500317.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Neemias soma recorde, Celtics perdem mas apuram-se para os 'quartos' da NBA Cup",
-   "u": "https://www.abola.pt/noticias/neemias-soma-recorde-celtics-perdem-mas-apuram-se-para-os-quartos-da-nba-cup-2026112808443801345",
-   "f": "A Bola",
-   "alta": false,
+   "t": "Everton-Liverpool, em direto",
+   "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261129-105554-everton-liverpool-em-direto",
+   "f": "Record",
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Así queda la clasificación de LaLiga tras la derrota del Real Madrid",
-   "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261129/1004256855/asi-queda-clasificacion-laliga-derrota-real-madrid.html",
-   "f": "Mundo Deportivo",
+   "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
+   "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
@@ -276,8 +288,8 @@
    "pais": "GB"
   },
   {
-   "t": "Fernando Muslera anunció su retiro del fútbol tras la derrota de Estudiantes en la final de la Copa Libertadores ante Palmeiras",
-   "u": "https://www.infobae.com/deportes/2026/11/28/fernando-muslera-anuncio-su-retiro-del-futbol-tras-la-derrota-de-estudiantes-en-la-final-de-la-copa-libertadores-ante-palmeiras/",
+   "t": "Los Pumas juegan su último partido del año ante Escocia por el Nations Championship",
+   "u": "https://www.infobae.com/deportes/2026/11/29/los-pumas-jugaran-su-ultimo-partido-del-ano-ante-escocia-por-el-nations-championship-hora-tv-y-todo-lo-que-hay-que-saber/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -290,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Bien aidé par un doublé de Marcus Thuram, l'Inter Milan déroule contre le Genoa",
-   "u": "https://www.lequipe.fr/Football/Actualites/Bien-aide-par-un-double-de-marcus-thuram-l-inter-milan-deroule-contre-le-genoa/1747061#at_medium=RSS_feeds",
+   "t": "L'équipe de France de Gaël Monfils recevra le Chili au premier tour de la Coupe Davis 2027",
+   "u": "https://www.lequipe.fr/Tennis/Actualites/L-equipe-de-france-de-gael-monfils-recevra-le-chili-au-premier-tour-de-la-coupe-davis-2027/1747155#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
