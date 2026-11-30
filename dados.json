@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T03:32:00+00:00",
+ "atualizado": "2026-11-30T15:42:55+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Vasco vence, sonha com Libertadores e deixa Atlético-MG fora do G7",
-     "u": "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+     "t": "Manchester City enviará ofício à arbitragem inglesa após polêmicas em empate com o Arsenal",
+     "u": "https://www.gazetaesportiva.com/times/manchester-city/manchester-city-enviara-oficio-a-arbitragem-inglesa-apos-polemicas-em-empate-com-o-arsenal/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Corinthians bate o Grêmio e praticamente garante permanência na Série A",
-     "u": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/29-11-2026/corinthians-gremio.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Vasco derrota o Atlético-MG, que sai vaiado da Arena MRV",
-     "u": "https://ge.globo.com/mg/futebol/brasileirao-serie-a/jogo/29-11-2026/atletico-mg-vasco.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Vitória do Santos deixa São Paulo sem chance de ir à Libertadores",
-     "u": "https://www.gazetaesportiva.com/times/sao-paulo/vitoria-do-santos-deixa-sao-paulo-sem-chance-de-ir-a-libertadores/",
+     "t": "Tetracampeões da Libertadores são recebidos com festa na Academia de Futebol",
+     "u": "https://www.gazetaesportiva.com/todas-as-noticias/tetracampeoes-da-libertadores-sao-recebidos-com-festa-na-academia-de-futebol/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Natanael reage a vaias durante jogo do Atlético-MG e se defende: \"Nunca dei letrinha\"",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/11/30/natanael-reage-a-vaias-durante-jogo-do-atletico-mg-e-se-defende-nunca-dei-letrinha.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Franca anuncia Shaq Johnson para sequência do NBB 2026/27",
+     "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/11/30/franca-anuncia-shaq-johnson-para-sequencia-do-nbb-202627.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
-     "u": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
-     "f": "CBS Sports",
-     "alta": true
-    },
-    {
-     "t": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
-     "u": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines/",
+     "t": "Nuggets vs. Pistons prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
+     "u": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-time-2026-nba-picks-monday-november-30/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Week 12 gave us fantasy football leftovers on Sunday, but there are still key storylines to know",
-     "u": "https://sports.yahoo.com/fantasy/article/week-12-gave-us-fantasy-football-leftovers-on-sunday-but-there-are-still-key-storylines-to-know-032109835.html",
+     "t": "Arsenal, Manchester City and the absurd pursuit of referee conspiracies",
+     "u": "https://sports.yahoo.com/soccer/articles/arsenal-manchester-city-absurd-pursuit-153007618.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Liverpool left with one regret after spurning derby opportunity in Everton stalemate",
-     "u": "https://sports.yahoo.com/soccer/articles/liverpool-left-one-regret-spurning-152408994.html",
+     "t": "Use DraftKings promo code to get $150 bonus bets for Panthers-Buccaneers, Monday Night Football, NFL betting",
+     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-panthers-buccaneers-monday-night-football-nfl-betting/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Shedeur Sanders gets one more chance to prove he deserves a starting NFL job",
+     "u": "https://sports.yahoo.com/nfl/article/shedeur-sanders-gets-one-more-chance-to-prove-he-deserves-a-starting-nfl-job-154003320.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Hawks surpreendem campeões Knicks em pleno Madison Square Garden",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/new-york-knicks-atlanta-hawks-ao-minuto",
+     "t": "Brasileiros colocam Sérgio Conceição na corrida ao lugar de Leonardo Jardim no Flamengo",
+     "u": "https://www.record.pt/internacional/paises/brasil/detalhe/brasileiros-colocam-sergio-conceicao-na-corrida-ao-lugar-de-leonardo-jardim-no-flamengo",
      "f": "Record",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "As notas dos jogadores do FC Porto diante do Sporting: a brincar com coisas sérias",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/as-notas-dos-jogadores-do-fc-porto-diante-do-sporting-a-brincar-com-coisas-serias",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Nem Alcaraz impediu a Itália de manter a 'saladeira' para recorde de vitórias seguidas",
-     "u": "https://www.abola.pt/noticias/nem-alcaraz-impediu-a-italia-de-manter-a-saladeira-para-recorde-de-vitorias-seguidas-2026112922392250773",
+     "t": "Por quem vai torcer no clássico FC Porto-Sporting? A resposta de Marco Silva",
+     "u": "https://www.abola.pt/noticias/por-quem-vai-torcer-no-classico-fc-porto-sporting-a-resposta-de-marco-silva-2026112914011112547",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "VÍDEO: Sporting nem respira e Samu aumenta vantagem do FC Porto",
-     "u": "https://www.abola.pt/noticias/video-sporting-nem-respira-e-samu-aumenta-vantagem-do-fc-porto-2026112921025563801",
+     "t": "«Reencontros»: FC Porto mostra imagens do pré-clássico com o Sporting",
+     "u": "https://www.record.pt/multimedia/fotogalerias/detalhe/reencontros-fc-porto-mostra-imagens-do-pre-classico-com-o-sporting",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Avançado deixou poucas saudades no Benfica e renasce na Ligue 1",
+     "u": "https://www.abola.pt/noticias/avancado-deixou-poucas-saudades-no-benfica-e-renasce-na-ligue-1-2026112922390657878",
      "f": "A Bola",
      "alta": false
     }
@@ -113,27 +113,27 @@
    },
    "noticias": [
     {
+     "t": "El Barça amplía su ventaja en la Liga y ahora va a por el Atlético",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257164/barca-amplia-ventaja-liga-atletico.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
      "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "Duro comunicado del Manchester City contra el arbitraje ante el Arsenal",
-     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257121/duro-comunicado-manchester-city-arbitraje-arsenal.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Alcaraz solo no basta y España se queda otra vez sin Copa Davis en Italia",
-     "u": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004257134/alcaraz-no-basta-espana-queda-vez-copa-davis-italia.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
      "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "La tribuna de prensa del Spotify Camp Nou se llamará Tribuna Joaquim Maria Puyal",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "France score last-gasp try to stun South Africa and win Nations Championship",
-     "u": "https://www.theguardian.com/sport/2026/nov/29/south-africa-france-nations-championship-grand-final-rugby-union-match-report",
+     "t": "France score sensational last-gasp try to win Nations Championship",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+     "u": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "France beat Springboks to win Nations Championship in all-time classic",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+     "t": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "France beat Springboks in epic Nations Championship final",
-     "u": "https://www.skysports.com/rugby-union/france-vs-south-africa/report/111705",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "France score sensational last-gasp try to win Nations Championship",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "Meat-and-potatoes England revert to dispiriting type with defeat against All Blacks | Andy Bull",
+     "u": "https://www.theguardian.com/sport/2026/nov/28/meat-and-potatoes-england-revert-to-dispiriting-type-with-defeat-against-all-blacks",
+     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Los dos goles de Matías Soulé y el grito de Santi Castro en el gran triunfo de la Roma, que se acerca a la cima de la Serie A",
-     "u": "https://www.infobae.com/deportes/2026/11/29/los-dos-goles-de-matias-soule-y-el-grito-de-santi-castro-en-el-gran-triunfo-de-la-roma-que-se-acerca-a-la-cima-de-la-serie-a/",
+     "t": "La polémica maniobra de Leclerc contra Hamilton durante el GP de Qatar en medio de la crisis interna que vive Ferrari en la F1",
+     "u": "https://www.infobae.com/deportes/2026/11/30/la-polemica-maniobra-de-leclerc-contra-hamilton-durante-el-gp-de-qatar-en-medio-de-la-crisis-interna-que-vive-ferrari-en-la-f1/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La brutal autocrítica de Briatore sobre la labor de Alpine en el Gran Premio de Qatar de Fórmula 1",
-     "u": "https://www.infobae.com/deportes/2026/11/29/la-brutal-autocritica-de-briatore-sobre-la-labor-de-alpine-en-el-gran-premio-de-qatar-de-formula-1/",
+     "t": "Con un golazo de tiro libre, la selección argentina vence 1-0 a México por el pase a los octavos de final del Mundial Sub 17",
+     "u": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-se-enfrentara-a-mexico-por-el-pase-a-los-octavos-de-final-del-mundial-sub-17-hora-tv-y-todo-lo-que-hay-que-saber/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La marca histórica que consiguió Álvaro Montero en el arco de Boca",
-     "u": "https://www.ole.com.ar/boca-juniors/alvaro-montero-boca-gimnasia-arco-cero-imbatibilidad-torneo-clausura-partidos_0_e9YgLuGUUX.html",
+     "t": "Andrés Merlos: de árbitro cuestionado a presidente de la Liga Alvearense",
+     "u": "https://www.ole.com.ar/futbol-ascenso/andres-merlos-arbitro-pacifico-presidente-liga-alvearense-regional-amateur-federal_0_yPiJyyOmob.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "El uno por uno de la victoria de Boca vs. Gimnasia para avanzar a la semifinal",
-     "u": "https://www.ole.com.ar/boca-juniors/puntajes-jugadores-boca-partido-gimnasia-lp-torneo-clausura_0_K1zCK0MNZ6.html",
+     "t": "El récord de Bianchi que superó Arruabarrena con el pase de Boca a semis del Clausura",
+     "u": "https://www.ole.com.ar/boca-juniors/boca-torneo-clausura-vasco-arruabarrena-nuevo-record-carlos-bianchi_0_DliYLMAyJM.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Deux jours après la défaite face aux Spurs, Luka Doncic empêche les Los Angeles Lakers d'être à nouveau rattrapés par les Grizzlies",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Deux-jours-apres-la-defaite-face-aux-spurs-luka-doncic-empeche-les-los-angeles-lakers-d-etre-a-nouveau-rattrapes-par-les-grizzlies/1747393#at_medium=RSS_feeds",
+     "t": "Randal Kolo Muani présente ses excuses après son expulsion avec la Juventus en Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/Randal-kolo-muani-presente-ses-excuses-apres-son-expulsion-avec-la-juventus-en-serie-a/1747488#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Plombée par l'expulsion rapide de Randal Kolo Muani, la Juventus s'incline largement à Côme en Serie A",
-     "u": "https://www.lequipe.fr/Football/Actualites/Plombee-par-l-expulsion-rapide-de-randal-kolo-muani-la-juventus-s-incline-largement-a-come-en-serie-a/1747342#at_medium=RSS_feeds",
+     "t": "À quelle heure et sur quelle chaîne suivre le tirage des 32es de finale de la Coupe de France ?",
+     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-suivre-le-tirage-de-la-coupe-de-france-de-football/1747485#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,43 +253,43 @@
  ],
  "destaques": [
   {
-   "t": "Vasco vence, sonha com Libertadores e deixa Atlético-MG fora do G7",
-   "u": "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+   "t": "Manchester City enviará ofício à arbitragem inglesa após polêmicas em empate com o Arsenal",
+   "u": "https://www.gazetaesportiva.com/times/manchester-city/manchester-city-enviara-oficio-a-arbitragem-inglesa-apos-polemicas-em-empate-com-o-arsenal/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
-   "u": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
+   "t": "Nuggets vs. Pistons prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
+   "u": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-time-2026-nba-picks-monday-november-30/",
    "f": "CBS Sports",
-   "alta": true,
+   "alta": false,
    "pais": "US"
   },
   {
-   "t": "Hawks surpreendem campeões Knicks em pleno Madison Square Garden",
-   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/new-york-knicks-atlanta-hawks-ao-minuto",
+   "t": "Brasileiros colocam Sérgio Conceição na corrida ao lugar de Leonardo Jardim no Flamengo",
+   "u": "https://www.record.pt/internacional/paises/brasil/detalhe/brasileiros-colocam-sergio-conceicao-na-corrida-ao-lugar-de-leonardo-jardim-no-flamengo",
    "f": "Record",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
-   "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
-   "f": "Marca",
+   "t": "El Barça amplía su ventaja en la Liga y ahora va a por el Atlético",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257164/barca-amplia-ventaja-liga-atletico.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "France score last-gasp try to stun South Africa and win Nations Championship",
-   "u": "https://www.theguardian.com/sport/2026/nov/29/south-africa-france-nations-championship-grand-final-rugby-union-match-report",
-   "f": "The Guardian",
+   "t": "France score sensational last-gasp try to win Nations Championship",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC Sport",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Los dos goles de Matías Soulé y el grito de Santi Castro en el gran triunfo de la Roma, que se acerca a la cima de la Serie A",
-   "u": "https://www.infobae.com/deportes/2026/11/29/los-dos-goles-de-matias-soule-y-el-grito-de-santi-castro-en-el-gran-triunfo-de-la-roma-que-se-acerca-a-la-cima-de-la-serie-a/",
+   "t": "La polémica maniobra de Leclerc contra Hamilton durante el GP de Qatar en medio de la crisis interna que vive Ferrari en la F1",
+   "u": "https://www.infobae.com/deportes/2026/11/30/la-polemica-maniobra-de-leclerc-contra-hamilton-durante-el-gp-de-qatar-en-medio-de-la-crisis-interna-que-vive-ferrari-en-la-f1/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,10 +302,10 @@
    "pais": "IT"
   },
   {
-   "t": "Deux jours après la défaite face aux Spurs, Luka Doncic empêche les Los Angeles Lakers d'être à nouveau rattrapés par les Grizzlies",
-   "u": "https://www.lequipe.fr/Basket/Actualites/Deux-jours-apres-la-defaite-face-aux-spurs-luka-doncic-empeche-les-los-angeles-lakers-d-etre-a-nouveau-rattrapes-par-les-grizzlies/1747393#at_medium=RSS_feeds",
+   "t": "Randal Kolo Muani présente ses excuses après son expulsion avec la Juventus en Serie A",
+   "u": "https://www.lequipe.fr/Football/Actualites/Randal-kolo-muani-presente-ses-excuses-apres-son-expulsion-avec-la-juventus-en-serie-a/1747488#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": true,
+   "alta": false,
    "pais": "FR"
   }
  ],
