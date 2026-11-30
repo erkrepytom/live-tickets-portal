@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T21:50:07+00:00",
+ "atualizado": "2026-11-30T03:32:00+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,28 +11,28 @@
    },
    "noticias": [
     {
-     "t": "Corinthians x Grêmio - Campeonato Brasileiro 2026 - Ao vivo - globoesporte.com",
+     "t": "Vasco vence, sonha com Libertadores e deixa Atlético-MG fora do G7",
+     "u": "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Corinthians bate o Grêmio e praticamente garante permanência na Série A",
      "u": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/29-11-2026/corinthians-gremio.ghtml",
      "f": "ge",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Corinthians tem Yuri Alberto e Carrillo titulares contra o Grêmio; veja escalações",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-escalacao-gremio-brasileirao-2026/",
-     "f": "Gazeta Esportiva",
-     "alta": true
-    },
-    {
-     "t": "Corinthians goleia São Bento e avança à semifinal da Copa Paulista Feminina",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-goleia-sao-bento-e-avanca-a-semifinal-da-copa-paulista-feminina/",
-     "f": "Gazeta Esportiva",
-     "alta": true
-    },
-    {
-     "t": "Corinthians faz 9 a 0 no São Bento, vai à semifinal da Copa Paulista F e mantém chance de título em 2026",
-     "u": "https://ge.globo.com/sp/tem-esporte/futebol-feminino/noticia/2026/11/29/corinthians-goleia-o-sao-bento-e-vai-a-semifinal-da-copa-paulista-f.ghtml",
+     "t": "Vasco derrota o Atlético-MG, que sai vaiado da Arena MRV",
+     "u": "https://ge.globo.com/mg/futebol/brasileirao-serie-a/jogo/29-11-2026/atletico-mg-vasco.ghtml",
      "f": "ge",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Vitória do Santos deixa São Paulo sem chance de ir à Libertadores",
+     "u": "https://www.gazetaesportiva.com/times/sao-paulo/vitoria-do-santos-deixa-sao-paulo-sem-chance-de-ir-a-libertadores/",
+     "f": "Gazeta Esportiva",
+     "alta": false
     }
    ]
   },
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Serie A: Como thrash Juventus, Nico Paz works his magic again",
-     "u": "https://sports.yahoo.com/soccer/articles/serie-como-thrash-juventus-nico-214200159.html",
+     "t": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
+     "u": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
+     "f": "CBS Sports",
+     "alta": true
+    },
+    {
+     "t": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
+     "u": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Week 12 gave us fantasy football leftovers on Sunday, but there are still key storylines to know",
+     "u": "https://sports.yahoo.com/fantasy/article/week-12-gave-us-fantasy-football-leftovers-on-sunday-but-there-are-still-key-storylines-to-know-032109835.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass on 49ers-Seahawks, Browns-Raiders, NFL",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-49ers-seahawks-browns-raiders-nfl/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Manchester City find their fight in controversial 2-2 draw with Arsenal",
-     "u": "https://www.cbssports.com/soccer/news/manchester-city-draw-2-2-arsenal-premier-league-var-controversy/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Arsenal miss Declan Rice massively in sloppy, controversial draw against Manchester City",
-     "u": "https://sports.yahoo.com/soccer/articles/arsenal-miss-declan-rice-badly-183047560.html",
+     "t": "Liverpool left with one regret after spurning derby opportunity in Everton stalemate",
+     "u": "https://sports.yahoo.com/soccer/articles/liverpool-left-one-regret-spurning-152408994.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Samu duplicou vantagem do FC Porto no clássico contra o Sporting: lance válido por 7 centímetros",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/samu-duplicou-vantagem-do-fc-porto-no-classico-contra-o-sporting-lance-valido-por-7-centimetros",
-     "f": "Record",
-     "alta": true
-    },
-    {
-     "t": "Neemias Queta em ação: San Antonio Spurs-Boston Celtics ao minuto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-em-acao-san-antonio-spurs-boston-celtics-em-direto",
+     "t": "Hawks surpreendem campeões Knicks em pleno Madison Square Garden",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/new-york-knicks-atlanta-hawks-ao-minuto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Clássico: acompanhe o relato do FC Porto-Sporting em direto",
-     "u": "https://www.abola.pt/noticias/classico-acompanhe-o-relato-do-fc-porto-sporting-em-direto-2026112916433572124",
+     "t": "As notas dos jogadores do FC Porto diante do Sporting: a brincar com coisas sérias",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/as-notas-dos-jogadores-do-fc-porto-diante-do-sporting-a-brincar-com-coisas-serias",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Nem Alcaraz impediu a Itália de manter a 'saladeira' para recorde de vitórias seguidas",
+     "u": "https://www.abola.pt/noticias/nem-alcaraz-impediu-a-italia-de-manter-a-saladeira-para-recorde-de-vitorias-seguidas-2026112922392250773",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Os clubes estrangeiros que vão ver o FC Porto-Sporting no Dragão",
-     "u": "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
+     "t": "VÍDEO: Sporting nem respira e Samu aumenta vantagem do FC Porto",
+     "u": "https://www.abola.pt/noticias/video-sporting-nem-respira-e-samu-aumenta-vantagem-do-fc-porto-2026112921025563801",
      "f": "A Bola",
      "alta": false
     }
@@ -125,8 +125,8 @@
      "alta": false
     },
     {
-     "t": "¡Primer set para Italia!",
-     "u": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004256686/espana-italia-directo-copa-davis-final-partidos-alcaraz-jodar-vivo.html",
+     "t": "Alcaraz solo no basta y España se queda otra vez sin Copa Davis en Italia",
+     "u": "https://www.mundodeportivo.com/tenis/copa-davis/20261129/1004257134/alcaraz-no-basta-espana-queda-vez-copa-davis-italia.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -184,7 +184,7 @@
      "t": "Los dos goles de Matías Soulé y el grito de Santi Castro en el gran triunfo de la Roma, que se acerca a la cima de la Serie A",
      "u": "https://www.infobae.com/deportes/2026/11/29/los-dos-goles-de-matias-soule-y-el-grito-de-santi-castro-en-el-gran-triunfo-de-la-roma-que-se-acerca-a-la-cima-de-la-serie-a/",
      "f": "Infobae",
-     "alta": true
+     "alta": false
     },
     {
      "t": "La brutal autocrítica de Briatore sobre la labor de Alpine en el Gran Premio de Qatar de Fórmula 1",
@@ -193,14 +193,14 @@
      "alta": false
     },
     {
-     "t": "El 11 confirmado de Boca con un cambio para recibir a Gimnasia LP",
-     "u": "https://www.ole.com.ar/boca-juniors/equipo-11-formacion-confirmado-cambio-boca-gimnasia-clausura_0_tGQ9fhqFpi.html",
+     "t": "La marca histórica que consiguió Álvaro Montero en el arco de Boca",
+     "u": "https://www.ole.com.ar/boca-juniors/alvaro-montero-boca-gimnasia-arco-cero-imbatibilidad-torneo-clausura-partidos_0_e9YgLuGUUX.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Estudiantes, tras el dolor en la Libertadores: la cumbre decisiva para definir si el Cacique Medina sigue como DT",
-     "u": "https://www.ole.com.ar/estudiantes/estudiantes-copalibertadores-alexandermedina-juansebastianveron_0_V1QN9NaBUH.html",
+     "t": "El uno por uno de la victoria de Boca vs. Gimnasia para avanzar a la semifinal",
+     "u": "https://www.ole.com.ar/boca-juniors/puntajes-jugadores-boca-partido-gimnasia-lp-torneo-clausura_0_K1zCK0MNZ6.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Bundesliga : renversé par le Bayer Leverkusen, le Borussia Dortmund manque une occasion de distancer le Bayern Munich",
-     "u": "https://www.lequipe.fr/Football/Actualites/Bundesliga-renverse-par-le-bayer-leverkusen-le-borussia-dortmund-manque-une-occasion-de-distancer-le-bayern-munich/1747317#at_medium=RSS_feeds",
+     "t": "Deux jours après la défaite face aux Spurs, Luka Doncic empêche les Los Angeles Lakers d'être à nouveau rattrapés par les Grizzlies",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Deux-jours-apres-la-defaite-face-aux-spurs-luka-doncic-empeche-les-los-angeles-lakers-d-etre-a-nouveau-rattrapes-par-les-grizzlies/1747393#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Non retenu contre Arsenal, Rayan Cherki bientôt décalé à droite avec Manchester City ?",
-     "u": "https://www.lequipe.fr/Football/Actualites/Non-retenu-contre-arsenal-rayan-cherki-bientot-decale-a-droite-avec-manchester-city/1747320#at_medium=RSS_feeds",
+     "t": "Plombée par l'expulsion rapide de Randal Kolo Muani, la Juventus s'incline largement à Côme en Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/Plombee-par-l-expulsion-rapide-de-randal-kolo-muani-la-juventus-s-incline-largement-a-come-en-serie-a/1747342#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,24 +253,24 @@
  ],
  "destaques": [
   {
-   "t": "Corinthians x Grêmio - Campeonato Brasileiro 2026 - Ao vivo - globoesporte.com",
-   "u": "https://ge.globo.com/sp/futebol/brasileirao-serie-a/jogo/29-11-2026/corinthians-gremio.ghtml",
-   "f": "ge",
-   "alta": true,
+   "t": "Vasco vence, sonha com Libertadores e deixa Atlético-MG fora do G7",
+   "u": "https://www.gazetaesportiva.com/times/vasco/vasco-vence-sonha-com-libertadores-e-deixa-atletico-mg-fora-do-g7/",
+   "f": "Gazeta Esportiva",
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Serie A: Como thrash Juventus, Nico Paz works his magic again",
-   "u": "https://sports.yahoo.com/soccer/articles/serie-como-thrash-juventus-nico-214200159.html",
-   "f": "Yahoo Sports",
-   "alta": false,
+   "t": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
+   "u": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
+   "f": "CBS Sports",
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "Samu duplicou vantagem do FC Porto no clássico contra o Sporting: lance válido por 7 centímetros",
-   "u": "https://www.record.pt/multimedia/videos/detalhe/samu-duplicou-vantagem-do-fc-porto-no-classico-contra-o-sporting-lance-valido-por-7-centimetros",
+   "t": "Hawks surpreendem campeões Knicks em pleno Madison Square Garden",
+   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/new-york-knicks-atlanta-hawks-ao-minuto",
    "f": "Record",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
@@ -291,7 +291,7 @@
    "t": "Los dos goles de Matías Soulé y el grito de Santi Castro en el gran triunfo de la Roma, que se acerca a la cima de la Serie A",
    "u": "https://www.infobae.com/deportes/2026/11/29/los-dos-goles-de-matias-soule-y-el-grito-de-santi-castro-en-el-gran-triunfo-de-la-roma-que-se-acerca-a-la-cima-de-la-serie-a/",
    "f": "Infobae",
-   "alta": true,
+   "alta": false,
    "pais": "AR"
   },
   {
@@ -302,10 +302,10 @@
    "pais": "IT"
   },
   {
-   "t": "Bundesliga : renversé par le Bayer Leverkusen, le Borussia Dortmund manque une occasion de distancer le Bayern Munich",
-   "u": "https://www.lequipe.fr/Football/Actualites/Bundesliga-renverse-par-le-bayer-leverkusen-le-borussia-dortmund-manque-une-occasion-de-distancer-le-bayern-munich/1747317#at_medium=RSS_feeds",
+   "t": "Deux jours après la défaite face aux Spurs, Luka Doncic empêche les Los Angeles Lakers d'être à nouveau rattrapés par les Grizzlies",
+   "u": "https://www.lequipe.fr/Basket/Actualites/Deux-jours-apres-la-defaite-face-aux-spurs-luka-doncic-empeche-les-los-angeles-lakers-d-etre-a-nouveau-rattrapes-par-les-grizzlies/1747393#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": false,
+   "alta": true,
    "pais": "FR"
   }
  ],
