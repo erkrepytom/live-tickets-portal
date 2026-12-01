@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T15:42:55+00:00",
+ "atualizado": "2026-12-01T07:01:53+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Manchester City enviará ofício à arbitragem inglesa após polêmicas em empate com o Arsenal",
-     "u": "https://www.gazetaesportiva.com/times/manchester-city/manchester-city-enviara-oficio-a-arbitragem-inglesa-apos-polemicas-em-empate-com-o-arsenal/",
+     "t": "Brasil vence México e garante vaga no Mundial de basquete em 2027",
+     "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/brasil-vence-mexico-e-garante-vaga-no-mundial-de-basquete-em-2027/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Tetracampeões da Libertadores são recebidos com festa na Academia de Futebol",
-     "u": "https://www.gazetaesportiva.com/todas-as-noticias/tetracampeoes-da-libertadores-sao-recebidos-com-festa-na-academia-de-futebol/",
+     "t": "Brasil vence o México e garante vaga na Copa do Mundo de basquete de 2027",
+     "u": "https://ge.globo.com/basquete/noticia/2026/11/30/brasil-vence-o-mexico-e-garante-vaga-na-copa-do-mundo-de-basquete-de-2027.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Palmeiras é Campeão da Libertadores da América pela quarta vez",
+     "u": "https://ge.globo.com/blogs/completando-a-jogada/post/2026/11/30/palmeiras-e-campeao-da-libertadores-da-america-pela-quarta-vez.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Inter de Milão x Genoa: veja as prováveis escalações e onde assistir ao jogo da Copa da Itália",
+     "u": "https://www.gazetaesportiva.com/times/internazionale/inter-de-milao-x-genoa-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-da-copa-da-italia/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Natanael reage a vaias durante jogo do Atlético-MG e se defende: \"Nunca dei letrinha\"",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/11/30/natanael-reage-a-vaias-durante-jogo-do-atletico-mg-e-se-defende-nunca-dei-letrinha.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Franca anuncia Shaq Johnson para sequência do NBB 2026/27",
-     "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/11/30/franca-anuncia-shaq-johnson-para-sequencia-do-nbb-202627.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Nuggets vs. Pistons prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
-     "u": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-time-2026-nba-picks-monday-november-30/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Arsenal, Manchester City and the absurd pursuit of referee conspiracies",
-     "u": "https://sports.yahoo.com/soccer/articles/arsenal-manchester-city-absurd-pursuit-153007618.html",
+     "t": "Kolo banned, Napoli twist, Roma double swoop: morning news ☀️",
+     "u": "https://sports.yahoo.com/soccer/articles/kolo-banned-napoli-twist-roma-064600606.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Use DraftKings promo code to get $150 bonus bets for Panthers-Buccaneers, Monday Night Football, NFL betting",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-panthers-buccaneers-monday-night-football-nfl-betting/",
+     "t": "Use FanDuel promo code to get $250 bonus bets for Buccaneers vs. Panthers, NFL Week 12 Monday Night Football",
+     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-for-buccaneers-vs-panthers-nfl-week-12-monday-night-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Shedeur Sanders gets one more chance to prove he deserves a starting NFL job",
-     "u": "https://sports.yahoo.com/nfl/article/shedeur-sanders-gets-one-more-chance-to-prove-he-deserves-a-starting-nfl-job-154003320.html",
+     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Panthers vs. Buccaneers, NFL Monday Night Football",
+     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-panthers-vs-buccaneers-nfl-monday-night-football/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "‘Ignorant’ – Fans are stunned after Knicks’ official response on visiting Donald Trump at the White House",
+     "u": "https://sports.yahoo.com/nba/articles/ignorant-fans-stunned-knicks-official-064354900.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,20 +79,20 @@
    },
    "noticias": [
     {
-     "t": "Brasileiros colocam Sérgio Conceição na corrida ao lugar de Leonardo Jardim no Flamengo",
-     "u": "https://www.record.pt/internacional/paises/brasil/detalhe/brasileiros-colocam-sergio-conceicao-na-corrida-ao-lugar-de-leonardo-jardim-no-flamengo",
+     "t": "O interrogatório do Benfica-Famalicão, 4-0: Mais golos do que futebol",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-interrogatorio-do-benfica-famalicao-4-0-mais-golos-do-que-futebol",
      "f": "Record",
      "alta": true
     },
     {
-     "t": "Por quem vai torcer no clássico FC Porto-Sporting? A resposta de Marco Silva",
-     "u": "https://www.abola.pt/noticias/por-quem-vai-torcer-no-classico-fc-porto-sporting-a-resposta-de-marco-silva-2026112914011112547",
+     "t": "Os clubes estrangeiros que vão ver o FC Porto-Sporting no Dragão",
+     "u": "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "«Reencontros»: FC Porto mostra imagens do pré-clássico com o Sporting",
-     "u": "https://www.record.pt/multimedia/fotogalerias/detalhe/reencontros-fc-porto-mostra-imagens-do-pre-classico-com-o-sporting",
+     "t": "Mariana Machado: «Sporting e Benfica? A minha mãe até escondeu a proposta»",
+     "u": "https://www.record.pt/modalidades/atletismo/detalhe/mariana-machado-sporting-e-benfica-a-minha-mae-ate-escondeu-a-proposta",
      "f": "Record",
      "alta": false
     },
@@ -113,12 +113,6 @@
    },
    "noticias": [
     {
-     "t": "El Barça amplía su ventaja en la Liga y ahora va a por el Atlético",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257164/barca-amplia-ventaja-liga-atletico.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
      "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
      "f": "Marca",
@@ -131,8 +125,14 @@
      "alta": false
     },
     {
-     "t": "La tribuna de prensa del Spotify Camp Nou se llamará Tribuna Joaquim Maria Puyal",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
+     "t": "Y Julián Álvarez jugará finalmente en el Camp Nou",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257404/julian-alvarez-jugara-finalmente-camp-nou.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "Ya hay fecha y hora para el Barça-Real Sociedad",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
      "f": "Mundo Deportivo",
      "alta": false
     }
@@ -153,21 +153,21 @@
      "alta": false
     },
     {
+     "t": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
+     "u": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
      "t": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
      "u": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+     "t": "Ireland's Osborne a doubt for Six Nations start",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8083xypdr3o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "Meat-and-potatoes England revert to dispiriting type with defeat against All Blacks | Andy Bull",
-     "u": "https://www.theguardian.com/sport/2026/nov/28/meat-and-potatoes-england-revert-to-dispiriting-type-with-defeat-against-all-blacks",
-     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "La polémica maniobra de Leclerc contra Hamilton durante el GP de Qatar en medio de la crisis interna que vive Ferrari en la F1",
-     "u": "https://www.infobae.com/deportes/2026/11/30/la-polemica-maniobra-de-leclerc-contra-hamilton-durante-el-gp-de-qatar-en-medio-de-la-crisis-interna-que-vive-ferrari-en-la-f1/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Con un golazo de tiro libre, la selección argentina vence 1-0 a México por el pase a los octavos de final del Mundial Sub 17",
-     "u": "https://www.infobae.com/deportes/2026/11/30/la-seleccion-argentina-se-enfrentara-a-mexico-por-el-pase-a-los-octavos-de-final-del-mundial-sub-17-hora-tv-y-todo-lo-que-hay-que-saber/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Andrés Merlos: de árbitro cuestionado a presidente de la Liga Alvearense",
-     "u": "https://www.ole.com.ar/futbol-ascenso/andres-merlos-arbitro-pacifico-presidente-liga-alvearense-regional-amateur-federal_0_yPiJyyOmob.html",
+     "t": "Ricardo Centurión y su ácida cargada a México tras la victoria de Argentina en el Mundial Sub 17: \"Sigan mirando El Chavo\"",
+     "u": "https://www.ole.com.ar/seleccion/mundial-sub-17-cargada-centurion-argentina-mexico-4-1_0_3KQXPVfI31.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "El récord de Bianchi que superó Arruabarrena con el pase de Boca a semis del Clausura",
-     "u": "https://www.ole.com.ar/boca-juniors/boca-torneo-clausura-vasco-arruabarrena-nuevo-record-carlos-bianchi_0_DliYLMAyJM.html",
+     "t": "El ácido comentario de Ricardo Centurión con el que se burló de México tras el triunfo argentino en el Mundial Sub 17",
+     "u": "https://www.infobae.com/deportes/2026/12/01/el-acido-comentario-de-ricardo-centurion-con-el-que-se-burlo-de-mexico-tras-el-triunfo-argentino-en-el-mundial-sub-17/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Burla y empujón: la polémica reacción del arquero de Croacia tras el penal decisivo errado por Uruguay en el Mundial Sub 17",
+     "u": "https://www.infobae.com/deportes/2026/11/30/burla-y-empujon-la-polemica-reaccion-del-arquero-de-croacia-tras-el-penal-decisivo-errado-por-uruguay-en-el-mundial-sub-17/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "La pelea de Boca y Rosario Central por el día de la semifinal del Clausura",
+     "u": "https://www.ole.com.ar/futbol-primera/boca-rosariocentral-torneoclausura-gigantedearroyito-juanromanriquelme-gonzalobelloso-afa-semifinal_0_HkE8pw2BU2.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Randal Kolo Muani présente ses excuses après son expulsion avec la Juventus en Serie A",
-     "u": "https://www.lequipe.fr/Football/Actualites/Randal-kolo-muani-presente-ses-excuses-apres-son-expulsion-avec-la-juventus-en-serie-a/1747488#at_medium=RSS_feeds",
+     "t": "Les New York Knicks ne devraient pas se rendre à la Maison Blanche en décembre pour célébrer leur titre de champion NBA",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Les-new-york-knicks-ne-devraient-pas-se-rendre-a-la-maison-blanche-en-decembre-pour-celebrer-leur-titre-de-champion-nba/1747635#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "À quelle heure et sur quelle chaîne suivre le tirage des 32es de finale de la Coupe de France ?",
-     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-suivre-le-tirage-de-la-coupe-de-france-de-football/1747485#at_medium=RSS_feeds",
+     "t": "Milizac, le petit voisin du Stade Brestois qui va se frotter au PSG en Coupe de France",
+     "u": "https://www.lequipe.fr/Football/Actualites/Milizac-le-petit-voisin-du-stade-brestois-qui-va-se-frotter-au-psg-en-coupe-de-france/1747636#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,30 +253,30 @@
  ],
  "destaques": [
   {
-   "t": "Manchester City enviará ofício à arbitragem inglesa após polêmicas em empate com o Arsenal",
-   "u": "https://www.gazetaesportiva.com/times/manchester-city/manchester-city-enviara-oficio-a-arbitragem-inglesa-apos-polemicas-em-empate-com-o-arsenal/",
+   "t": "Brasil vence México e garante vaga no Mundial de basquete em 2027",
+   "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/brasil-vence-mexico-e-garante-vaga-no-mundial-de-basquete-em-2027/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Nuggets vs. Pistons prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
-   "u": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-time-2026-nba-picks-monday-november-30/",
-   "f": "CBS Sports",
+   "t": "Kolo banned, Napoli twist, Roma double swoop: morning news ☀️",
+   "u": "https://sports.yahoo.com/soccer/articles/kolo-banned-napoli-twist-roma-064600606.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Brasileiros colocam Sérgio Conceição na corrida ao lugar de Leonardo Jardim no Flamengo",
-   "u": "https://www.record.pt/internacional/paises/brasil/detalhe/brasileiros-colocam-sergio-conceicao-na-corrida-ao-lugar-de-leonardo-jardim-no-flamengo",
+   "t": "O interrogatório do Benfica-Famalicão, 4-0: Mais golos do que futebol",
+   "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-interrogatorio-do-benfica-famalicao-4-0-mais-golos-do-que-futebol",
    "f": "Record",
    "alta": true,
    "pais": "PT"
   },
   {
-   "t": "El Barça amplía su ventaja en la Liga y ahora va a por el Atlético",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257164/barca-amplia-ventaja-liga-atletico.html",
-   "f": "Mundo Deportivo",
+   "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
+   "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
@@ -288,9 +288,9 @@
    "pais": "GB"
   },
   {
-   "t": "La polémica maniobra de Leclerc contra Hamilton durante el GP de Qatar en medio de la crisis interna que vive Ferrari en la F1",
-   "u": "https://www.infobae.com/deportes/2026/11/30/la-polemica-maniobra-de-leclerc-contra-hamilton-durante-el-gp-de-qatar-en-medio-de-la-crisis-interna-que-vive-ferrari-en-la-f1/",
-   "f": "Infobae",
+   "t": "Ricardo Centurión y su ácida cargada a México tras la victoria de Argentina en el Mundial Sub 17: \"Sigan mirando El Chavo\"",
+   "u": "https://www.ole.com.ar/seleccion/mundial-sub-17-cargada-centurion-argentina-mexico-4-1_0_3KQXPVfI31.html",
+   "f": "Olé",
    "alta": false,
    "pais": "AR"
   },
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Randal Kolo Muani présente ses excuses après son expulsion avec la Juventus en Serie A",
-   "u": "https://www.lequipe.fr/Football/Actualites/Randal-kolo-muani-presente-ses-excuses-apres-son-expulsion-avec-la-juventus-en-serie-a/1747488#at_medium=RSS_feeds",
+   "t": "Les New York Knicks ne devraient pas se rendre à la Maison Blanche en décembre pour célébrer leur titre de champion NBA",
+   "u": "https://www.lequipe.fr/Basket/Actualites/Les-new-york-knicks-ne-devraient-pas-se-rendre-a-la-maison-blanche-en-decembre-pour-celebrer-leur-titre-de-champion-nba/1747635#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
