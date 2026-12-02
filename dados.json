@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T07:01:53+00:00",
+ "atualizado": "2026-12-02T04:40:12+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,14 @@
    },
    "noticias": [
     {
-     "t": "Brasil vence México e garante vaga no Mundial de basquete em 2027",
-     "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/brasil-vence-mexico-e-garante-vaga-no-mundial-de-basquete-em-2027/",
+     "t": "Santos sofre virada do Botafogo e está eliminado na primeira fase da Copinha F",
+     "u": "https://www.gazetaesportiva.com/times/santos/santos-sofre-virada-do-botafogo-e-esta-eliminado-na-primeira-fase-da-copinha-f/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Brasil vence o México e garante vaga na Copa do Mundo de basquete de 2027",
-     "u": "https://ge.globo.com/basquete/noticia/2026/11/30/brasil-vence-o-mexico-e-garante-vaga-na-copa-do-mundo-de-basquete-de-2027.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Palmeiras é Campeão da Libertadores da América pela quarta vez",
-     "u": "https://ge.globo.com/blogs/completando-a-jogada/post/2026/11/30/palmeiras-e-campeao-da-libertadores-da-america-pela-quarta-vez.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Inter de Milão x Genoa: veja as prováveis escalações e onde assistir ao jogo da Copa da Itália",
-     "u": "https://www.gazetaesportiva.com/times/internazionale/inter-de-milao-x-genoa-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-da-copa-da-italia/",
+     "t": "Santos x Botafogo: veja onde assistir ao jogo pela última rodada do Brasileirão",
+     "u": "https://www.gazetaesportiva.com/times/santos/santos-x-botafogo-onde-assistir-brasileirao-38-rodada/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -45,26 +33,26 @@
    },
    "noticias": [
     {
-     "t": "Kolo banned, Napoli twist, Roma double swoop: morning news ☀️",
-     "u": "https://sports.yahoo.com/soccer/articles/kolo-banned-napoli-twist-roma-064600606.html",
+     "t": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "u": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Knicks vs. Bulls prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 1 from proven model",
+     "u": "https://www.cbssports.com/betting/news/knicks-bulls-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-1/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "PGA Champions Skechers Cup a star-studded team event with worldwide flavor",
+     "u": "https://sports.yahoo.com/golf/articles/pga-champions-skechers-cup-star-042546530.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Use FanDuel promo code to get $250 bonus bets for Buccaneers vs. Panthers, NFL Week 12 Monday Night Football",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-for-buccaneers-vs-panthers-nfl-week-12-monday-night-football/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Panthers vs. Buccaneers, NFL Monday Night Football",
-     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-panthers-vs-buccaneers-nfl-monday-night-football/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "‘Ignorant’ – Fans are stunned after Knicks’ official response on visiting Donald Trump at the White House",
-     "u": "https://sports.yahoo.com/nba/articles/ignorant-fans-stunned-knicks-official-064354900.html",
+     "t": "Rob Manfred attempts to explain why lockout is actually about competitive balance as clock strikes 12:01 on MLB's CBA",
+     "u": "https://sports.yahoo.com/mlb/article/rob-manfred-attempts-to-explain-why-lockout-is-actually-about-competitive-balance-as-clock-strikes-1201-on-mlbs-cba-042529329.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +67,27 @@
    },
    "noticias": [
     {
-     "t": "O interrogatório do Benfica-Famalicão, 4-0: Mais golos do que futebol",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-interrogatorio-do-benfica-famalicao-4-0-mais-golos-do-que-futebol",
-     "f": "Record",
-     "alta": true
-    },
-    {
-     "t": "Os clubes estrangeiros que vão ver o FC Porto-Sporting no Dragão",
-     "u": "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
+     "t": "Taça de Itália: Inter vence Vitinha graças a penálti falhado na compensação",
+     "u": "https://www.abola.pt/noticias/taca-de-italia-inter-vence-vitinha-gracas-a-penalti-falhado-na-compensacao-2026120121172558518",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Mariana Machado: «Sporting e Benfica? A minha mãe até escondeu a proposta»",
-     "u": "https://www.record.pt/modalidades/atletismo/detalhe/mariana-machado-sporting-e-benfica-a-minha-mae-ate-escondeu-a-proposta",
+     "t": "Nem tudo no futebol é posse: FC Porto é apenas a 5.ª equipa com mais bola mas lidera vários parâmetros ofensivos",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/nem-tudo-no-futebol-e-posse-fc-porto-e-apenas-a-5-equipa-com-mais-bola-mas-lidera-varios-parametros-ofensivos",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Avançado deixou poucas saudades no Benfica e renasce na Ligue 1",
-     "u": "https://www.abola.pt/noticias/avancado-deixou-poucas-saudades-no-benfica-e-renasce-na-ligue-1-2026112922390657878",
+     "t": "Seca de Gonçalo Ramos motiva críticas em Itália: «Uma pedra no sapato»",
+     "u": "https://www.abola.pt/noticias/seca-de-goncalo-ramos-motiva-criticas-em-italia-uma-pedra-no-sapato-2026120117594794557",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Extremos do FC Porto mantêm o ritmo elevado",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/extremos-do-fc-porto-mantem-o-ritmo-elevado",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -113,6 +101,18 @@
    },
    "noticias": [
     {
+     "t": "'Barça Team': Julián visita el Spotify Camp Nou y debate sobre Vinicius",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257932/barca-team-julian-visita-spotify-camp-nou-debate-sobre-vinicius.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "El probable once del Barça ante el Atlético",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257902/flick-probo-once-cambio-recibir-atletico.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
      "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
      "f": "Marca",
@@ -122,18 +122,6 @@
      "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
      "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Y Julián Álvarez jugará finalmente en el Camp Nou",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257404/julian-alvarez-jugara-finalmente-camp-nou.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Ya hay fecha y hora para el Barça-Real Sociedad",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html",
-     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,27 +135,27 @@
    },
    "noticias": [
     {
-     "t": "France score sensational last-gasp try to win Nations Championship",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
-     "u": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+     "t": "South Africa chief believes Nations Championship is ‘biggest thing’ for rugby since pro era",
+     "u": "https://www.theguardian.com/sport/2026/dec/01/south-africa-chief-nations-championship-biggest-thing-for-rugby-union",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
-     "u": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-     "f": "The Guardian",
+     "t": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
+     "u": "https://www.skysports.com/football/news/12040/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+     "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Ireland's Osborne a doubt for Six Nations start",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8083xypdr3o?at_medium=RSS&at_campaign=rss",
+     "t": "Have England made most of lengthy World Cup qualification?",
+     "u": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+     "u": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -181,26 +169,26 @@
    },
    "noticias": [
     {
-     "t": "Ricardo Centurión y su ácida cargada a México tras la victoria de Argentina en el Mundial Sub 17: \"Sigan mirando El Chavo\"",
-     "u": "https://www.ole.com.ar/seleccion/mundial-sub-17-cargada-centurion-argentina-mexico-4-1_0_3KQXPVfI31.html",
+     "t": "Surgió en River, ganó la Libertadores con Palmeiras y reveló su vínculo con Boca antes de la final de Recopa Sudamericana",
+     "u": "https://www.infobae.com/deportes/2026/12/02/surgio-en-river-gano-la-libertadores-con-palmeiras-y-revelo-su-vinculo-con-boca-antes-de-la-final-de-recopa-sudamericana/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Boca y Platense ya están en la Libertadores 2027: por qué la Copa Argentina no define el cupo",
+     "u": "https://www.ole.com.ar/copa-argentina/boca-platense-cupos-libertadores-copa-argentina-2027_0_3iO5PtPPaB.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "El ácido comentario de Ricardo Centurión con el que se burló de México tras el triunfo argentino en el Mundial Sub 17",
-     "u": "https://www.infobae.com/deportes/2026/12/01/el-acido-comentario-de-ricardo-centurion-con-el-que-se-burlo-de-mexico-tras-el-triunfo-argentino-en-el-mundial-sub-17/",
+     "t": "Cómo funciona el nuevo VAR “a pedido” que probarán en el fútbol de Inglaterra durante 15 partidos",
+     "u": "https://www.infobae.com/deportes/2026/12/01/como-funciona-el-nuevo-var-a-pedido-que-probara-inglaterra-durante-15-partidos/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Burla y empujón: la polémica reacción del arquero de Croacia tras el penal decisivo errado por Uruguay en el Mundial Sub 17",
-     "u": "https://www.infobae.com/deportes/2026/11/30/burla-y-empujon-la-polemica-reaccion-del-arquero-de-croacia-tras-el-penal-decisivo-errado-por-uruguay-en-el-mundial-sub-17/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "La pelea de Boca y Rosario Central por el día de la semifinal del Clausura",
-     "u": "https://www.ole.com.ar/futbol-primera/boca-rosariocentral-torneoclausura-gigantedearroyito-juanromanriquelme-gonzalobelloso-afa-semifinal_0_HkE8pw2BU2.html",
+     "t": "Video: los hijos de Messi y Suárez festejaron el Día del Mate en Inter Miami",
+     "u": "https://www.ole.com.ar/futbol-internacional/video-hijos-thiago-messi-benjamin-suarez-dia-mate_0_VlzmDO1ZB8.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "Les New York Knicks ne devraient pas se rendre à la Maison Blanche en décembre pour célébrer leur titre de champion NBA",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Les-new-york-knicks-ne-devraient-pas-se-rendre-a-la-maison-blanche-en-decembre-pour-celebrer-leur-titre-de-champion-nba/1747635#at_medium=RSS_feeds",
+     "t": "L'Inter Milan remporte son huitième de finale contre le Genoa grâce à un but de Benjamin Pavard",
+     "u": "https://www.lequipe.fr/Football/Actualites/L-inter-milan-remporte-son-huitieme-de-finale-contre-le-genoa-grace-a-un-but-de-benjamin-pavard/1747854#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Milizac, le petit voisin du Stade Brestois qui va se frotter au PSG en Coupe de France",
-     "u": "https://www.lequipe.fr/Football/Actualites/Milizac-le-petit-voisin-du-stade-brestois-qui-va-se-frotter-au-psg-en-coupe-de-france/1747636#at_medium=RSS_feeds",
+     "t": "« J'ai la boule au ventre » : les anciens Français de Manchester United déplorent la situation actuelle des Red Devils, avant-derniers de Premier Leag",
+     "u": "https://www.lequipe.fr/Football/Article/-la-culture-ce-n-est-pas-seulement-des-mots-et-des-discours-les-anciens-francais-de-manchester-united-deplorent-la-situation-actuelle-des-red-devils/1747769#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,44 +241,44 @@
  ],
  "destaques": [
   {
-   "t": "Brasil vence México e garante vaga no Mundial de basquete em 2027",
-   "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/brasil-vence-mexico-e-garante-vaga-no-mundial-de-basquete-em-2027/",
+   "t": "Santos sofre virada do Botafogo e está eliminado na primeira fase da Copinha F",
+   "u": "https://www.gazetaesportiva.com/times/santos/santos-sofre-virada-do-botafogo-e-esta-eliminado-na-primeira-fase-da-copinha-f/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Kolo banned, Napoli twist, Roma double swoop: morning news ☀️",
-   "u": "https://sports.yahoo.com/soccer/articles/kolo-banned-napoli-twist-roma-064600606.html",
-   "f": "Yahoo Sports",
+   "t": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+   "u": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "O interrogatório do Benfica-Famalicão, 4-0: Mais golos do que futebol",
-   "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/o-interrogatorio-do-benfica-famalicao-4-0-mais-golos-do-que-futebol",
-   "f": "Record",
-   "alta": true,
+   "t": "Taça de Itália: Inter vence Vitinha graças a penálti falhado na compensação",
+   "u": "https://www.abola.pt/noticias/taca-de-italia-inter-vence-vitinha-gracas-a-penalti-falhado-na-compensacao-2026120121172558518",
+   "f": "A Bola",
+   "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
-   "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
-   "f": "Marca",
+   "t": "'Barça Team': Julián visita el Spotify Camp Nou y debate sobre Vinicius",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257932/barca-team-julian-visita-spotify-camp-nou-debate-sobre-vinicius.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "France score sensational last-gasp try to win Nations Championship",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC Sport",
+   "t": "South Africa chief believes Nations Championship is ‘biggest thing’ for rugby since pro era",
+   "u": "https://www.theguardian.com/sport/2026/dec/01/south-africa-chief-nations-championship-biggest-thing-for-rugby-union",
+   "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Ricardo Centurión y su ácida cargada a México tras la victoria de Argentina en el Mundial Sub 17: \"Sigan mirando El Chavo\"",
-   "u": "https://www.ole.com.ar/seleccion/mundial-sub-17-cargada-centurion-argentina-mexico-4-1_0_3KQXPVfI31.html",
-   "f": "Olé",
+   "t": "Surgió en River, ganó la Libertadores con Palmeiras y reveló su vínculo con Boca antes de la final de Recopa Sudamericana",
+   "u": "https://www.infobae.com/deportes/2026/12/02/surgio-en-river-gano-la-libertadores-con-palmeiras-y-revelo-su-vinculo-con-boca-antes-de-la-final-de-recopa-sudamericana/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
@@ -302,8 +290,8 @@
    "pais": "IT"
   },
   {
-   "t": "Les New York Knicks ne devraient pas se rendre à la Maison Blanche en décembre pour célébrer leur titre de champion NBA",
-   "u": "https://www.lequipe.fr/Basket/Actualites/Les-new-york-knicks-ne-devraient-pas-se-rendre-a-la-maison-blanche-en-decembre-pour-celebrer-leur-titre-de-champion-nba/1747635#at_medium=RSS_feeds",
+   "t": "L'Inter Milan remporte son huitième de finale contre le Genoa grâce à un but de Benjamin Pavard",
+   "u": "https://www.lequipe.fr/Football/Actualites/L-inter-milan-remporte-son-huitieme-de-finale-contre-le-genoa-grace-a-un-but-de-benjamin-pavard/1747854#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
