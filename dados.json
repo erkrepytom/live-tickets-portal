@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T04:40:12+00:00",
+ "atualizado": "2026-12-03T05:14:26+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,14 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Santos sofre virada do Botafogo e está eliminado na primeira fase da Copinha F",
-     "u": "https://www.gazetaesportiva.com/times/santos/santos-sofre-virada-do-botafogo-e-esta-eliminado-na-primeira-fase-da-copinha-f/",
+     "t": "Santos provoca Atlético-MG após vaga na Libertadores: “Não é pro teu bico”",
+     "u": "https://www.gazetaesportiva.com/times/santos/santos-provoca-atletico-mg-apos-vaga-na-libertadores-nao-e-pro-teu-bico/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Santos x Botafogo: veja onde assistir ao jogo pela última rodada do Brasileirão",
-     "u": "https://www.gazetaesportiva.com/times/santos/santos-x-botafogo-onde-assistir-brasileirao-38-rodada/",
+     "t": "Algoz do Atlético-MG, Boca conquista Copa Argentina e chega a três títulos em menos de um mês",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/03/algoz-do-atletico-mg-boca-conquista-copa-argentina-e-chega-a-tres-titulos-em-menos-de-um-mes.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Bahia bate o Atlético-MG e garante vaga direta na fase de grupos da Libertadores",
+     "u": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/jogo/02-12-2026/bahia-atletico-mg.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Adversário do Palmeiras, Toluca vence Cruz Azul e sai na frente na semifinal do Mexicano",
+     "u": "https://www.gazetaesportiva.com/times/toluca-fc/adversario-do-palmeiras-toluca-vence-cruz-azul-sai-na-frente-na-semifinal-do-mexicano/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -33,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "u": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+     "t": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+     "u": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
+     "f": "CBS Sports",
+     "alta": true
+    },
+    {
+     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Nuggets-76ers, Virginia-Kentucky, NBA on Wednesday",
+     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-nuggets-76ers-virginia-kentucky-nba-wednesday/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Knicks vs. Bulls prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 1 from proven model",
-     "u": "https://www.cbssports.com/betting/news/knicks-bulls-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-1/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "PGA Champions Skechers Cup a star-studded team event with worldwide flavor",
-     "u": "https://sports.yahoo.com/golf/articles/pga-champions-skechers-cup-star-042546530.html",
+     "t": "Boston Celtics sting Charlotte Hornets, 105-99, in gritty win",
+     "u": "https://sports.yahoo.com/nba/articles/boston-celtics-sting-charlotte-hornets-045809442.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Rob Manfred attempts to explain why lockout is actually about competitive balance as clock strikes 12:01 on MLB's CBA",
-     "u": "https://sports.yahoo.com/mlb/article/rob-manfred-attempts-to-explain-why-lockout-is-actually-about-competitive-balance-as-clock-strikes-1201-on-mlbs-cba-042529329.html",
+     "t": "Americas Football Round Up: Final Round Madness in Brazil as Botafogo Are Relegated",
+     "u": "https://sports.yahoo.com/soccer/articles/americas-football-round-final-round-050125921.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -67,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Taça de Itália: Inter vence Vitinha graças a penálti falhado na compensação",
-     "u": "https://www.abola.pt/noticias/taca-de-italia-inter-vence-vitinha-gracas-a-penalti-falhado-na-compensacao-2026120121172558518",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Nem tudo no futebol é posse: FC Porto é apenas a 5.ª equipa com mais bola mas lidera vários parâmetros ofensivos",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/nem-tudo-no-futebol-e-posse-fc-porto-e-apenas-a-5-equipa-com-mais-bola-mas-lidera-varios-parametros-ofensivos",
+     "t": "Neemias Queta em ação: siga o Boston Celtics-Charlotte Hornets, em direto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-em-acao-siga-o-boston-celtics-charlotte-hornets-em-direto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Seca de Gonçalo Ramos motiva críticas em Itália: «Uma pedra no sapato»",
-     "u": "https://www.abola.pt/noticias/seca-de-goncalo-ramos-motiva-criticas-em-italia-uma-pedra-no-sapato-2026120117594794557",
+     "t": "Philadelphia 76ers-Denver Nuggets, em direto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/philadelphia-76ers-denver-nuggets-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Lúcio Rocha: «Vencer a Champions pelo Benfica seria um sonho tornado realidade»",
+     "u": "https://www.abola.pt/noticias/lucio-rocha-vencer-a-champions-pelo-benfica-seria-um-sonho-tornado-realidade-2026120215174618489",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Extremos do FC Porto mantêm o ritmo elevado",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/extremos-do-fc-porto-mantem-o-ritmo-elevado",
-     "f": "Record",
+     "t": "Lúcio Rocha aponta a nova vitória do Benfica na Champions",
+     "u": "https://www.abola.pt/video/lucio-rocha-aponta-a-nova-vitoria-do-benfica-na-champions-2026120213031862395",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -101,26 +113,26 @@
    },
    "noticias": [
     {
-     "t": "'Barça Team': Julián visita el Spotify Camp Nou y debate sobre Vinicius",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257932/barca-team-julian-visita-spotify-camp-nou-debate-sobre-vinicius.html",
+     "t": "Horario, canal y dónde ver por TV el FC Barcelona - Atlético",
+     "u": "https://www.mundodeportivo.com/horarios/futbol/20261129/1004257065/horario-canal-ver-tv-fc-barcelona-atletico-madrid-laliga-ea-sports.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "El probable once del Barça ante el Atlético",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257902/flick-probo-once-cambio-recibir-atletico.html",
+     "t": "El 1x1 del FC Barcelona ante el Atlético de Madrid",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258504/1x1-fc-barcelona-atletico-madrid.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Las dos estrellas del fútbol español brillarán también en Madring y en la Fórmula 1",
-     "u": "https://www.marca.com/motor/formula1/gp-espana/2026/11/26/dos-estrellas-futbol-espanol-brillaran-tambien-madring-formula-1.html",
+     "t": "El grupo Gasol rompe con la Liga F tras la denuncia del Real Madrid",
+     "u": "https://www.marca.com/futbol/futbol-femenino/primera-division/2026/12/02/gasol16-ventures-fortified-partners-rompen-liga-f.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "La RFEF confirma que España jugará en Mestalla contra Francia",
-     "u": "https://www.marca.com/futbol/nations-league/2026/11/26/rfef-confirma-espana-jugara-mestalla-francia.html",
+     "t": "De conquistar 13 Ligas consecutivas y tumbar al Bayern en Champions… al descenso",
+     "u": "https://www.marca.com/futbol/2026/12/02/conquistar-13-ligas-consecutivas-tumbar-bayern-champions-descens-video.html",
      "f": "Marca",
      "alta": false
     }
@@ -135,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "South Africa chief believes Nations Championship is ‘biggest thing’ for rugby since pro era",
-     "u": "https://www.theguardian.com/sport/2026/dec/01/south-africa-chief-nations-championship-biggest-thing-for-rugby-union",
+     "t": "MLB players and owners are officially at war: baseball’s battle of the century explained",
+     "u": "https://www.theguardian.com/sport/2026/dec/02/mlb-players-owners-lockout-baseball-cba",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
-     "u": "https://www.skysports.com/football/news/12040/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
-     "f": "Sky Sports",
+     "t": "Max Verstappen to race Daytona 24 Hours after wrapping up F1 season",
+     "u": "https://www.theguardian.com/sport/2026/dec/02/max-verstappen-to-race-daytona-24-hours-after-wrapping-up-f1-season",
+     "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Have England made most of lengthy World Cup qualification?",
-     "u": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+     "t": "Revamped Allianz could reignite bid to host men's Rugby World Cup",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cqwy0x2pe17no?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
-     "u": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
-     "f": "The Guardian",
+     "t": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+     "u": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -169,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Surgió en River, ganó la Libertadores con Palmeiras y reveló su vínculo con Boca antes de la final de Recopa Sudamericana",
-     "u": "https://www.infobae.com/deportes/2026/12/02/surgio-en-river-gano-la-libertadores-con-palmeiras-y-revelo-su-vinculo-con-boca-antes-de-la-final-de-recopa-sudamericana/",
+     "t": "Show de Neymar en la TV brasileña: explicó una por una sus curiosas lesiones y suspensiones en la fecha de Carnaval",
+     "u": "https://www.infobae.com/deportes/2026/12/02/show-de-neymar-en-la-tv-brasilena-explico-una-por-una-sus-curiosas-lesiones-y-suspensiones-en-la-fecha-de-carnaval/",
+     "f": "Infobae",
+     "alta": true
+    },
+    {
+     "t": "Boca Juniors logró su estrella 77 e igualó una marca histórica de River Plate: así quedó la tabla de títulos del fútbol argentino",
+     "u": "https://www.infobae.com/deportes/2026/12/03/boca-juniors-logro-su-estrella-77-e-igualo-una-marca-historica-de-river-plate-asi-quedo-la-tabla-de-titulos-del-futbol-argentino/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Boca y Platense ya están en la Libertadores 2027: por qué la Copa Argentina no define el cupo",
-     "u": "https://www.ole.com.ar/copa-argentina/boca-platense-cupos-libertadores-copa-argentina-2027_0_3iO5PtPPaB.html",
+     "t": "Tremenda definición del descenso en Brasil: bajaron Internacional y Botafogo",
+     "u": "https://www.ole.com.ar/futbol-internacional/brasileirao-internacional-botafogo-gremio-mirassol-corinthians-descensos_0_7aN2v9jFli.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Cómo funciona el nuevo VAR “a pedido” que probarán en el fútbol de Inglaterra durante 15 partidos",
-     "u": "https://www.infobae.com/deportes/2026/12/01/como-funciona-el-nuevo-var-a-pedido-que-probara-inglaterra-durante-15-partidos/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Video: los hijos de Messi y Suárez festejaron el Día del Mate en Inter Miami",
-     "u": "https://www.ole.com.ar/futbol-internacional/video-hijos-thiago-messi-benjamin-suarez-dia-mate_0_VlzmDO1ZB8.html",
+     "t": "El mundo habla de Boca: así reaccionó la prensa internacional al tricampeonato",
+     "u": "https://www.ole.com.ar/boca-juniors/boca-copa-argentina-tricampeon-dijeron-mundo-reaccion_0_C8oxIgCcps.html",
      "f": "Olé",
      "alta": false
     }
@@ -203,14 +215,14 @@
    },
    "noticias": [
     {
-     "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
-     "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
+     "t": "Spalletti cittadino onorario di Napoli, c'è anche De Laurentiis: \"Un lavoro fatto tutti insieme\"",
+     "u": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/07-12-2023/a-spalletti-la-cittadinanza-onoraria-di-napoli-con-de-laurentiis.shtml",
      "f": "La Gazzetta dello Sport",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Juve-Napoli, in Serie A arriva la body cam: indossata da un bianconero per il riscaldamento",
-     "u": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/07-12-2023/juve-napoli-body-cam-su-un-bianconero-per-il-riscaldamento.shtml",
+     "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
+     "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
      "f": "La Gazzetta dello Sport",
      "alta": false
     }
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "L'Inter Milan remporte son huitième de finale contre le Genoa grâce à un but de Benjamin Pavard",
-     "u": "https://www.lequipe.fr/Football/Actualites/L-inter-milan-remporte-son-huitieme-de-finale-contre-le-genoa-grace-a-un-but-de-benjamin-pavard/1747854#at_medium=RSS_feeds",
+     "t": "Premier League : Bradley Barcola délivre Liverpool, Manchester City se relance avec Rayan Cherki sur le banc, Chelsea renversant",
+     "u": "https://www.lequipe.fr/Football/Actualites/Premier-league-bradley-barcola-delivre-liverpool-manchester-city-se-relance-avec-rayan-cherki-sur-le-banc-chelsea-renversant/1748058#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "« J'ai la boule au ventre » : les anciens Français de Manchester United déplorent la situation actuelle des Red Devils, avant-derniers de Premier Leag",
-     "u": "https://www.lequipe.fr/Football/Article/-la-culture-ce-n-est-pas-seulement-des-mots-et-des-discours-les-anciens-francais-de-manchester-united-deplorent-la-situation-actuelle-des-red-devils/1747769#at_medium=RSS_feeds",
+     "t": "Steve Hansen, ancien sélectionneur des All Blacks, débriefe le Championnat des nations : « La France va découvrir un degré de pression plus élevé »",
+     "u": "https://www.lequipe.fr/Rugby/Article/Steve-hansen-ancien-selectionneur-des-all-blacks-debriefe-le-championnat-des-nations-la-france-va-decouvrir-un-degre-de-pression-plus-eleve/1748013#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,57 +253,57 @@
  ],
  "destaques": [
   {
-   "t": "Santos sofre virada do Botafogo e está eliminado na primeira fase da Copinha F",
-   "u": "https://www.gazetaesportiva.com/times/santos/santos-sofre-virada-do-botafogo-e-esta-eliminado-na-primeira-fase-da-copinha-f/",
+   "t": "Santos provoca Atlético-MG após vaga na Libertadores: “Não é pro teu bico”",
+   "u": "https://www.gazetaesportiva.com/times/santos/santos-provoca-atletico-mg-apos-vaga-na-libertadores-nao-e-pro-teu-bico/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-   "u": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+   "t": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+   "u": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
    "f": "CBS Sports",
-   "alta": false,
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "Taça de Itália: Inter vence Vitinha graças a penálti falhado na compensação",
-   "u": "https://www.abola.pt/noticias/taca-de-italia-inter-vence-vitinha-gracas-a-penalti-falhado-na-compensacao-2026120121172558518",
-   "f": "A Bola",
+   "t": "Neemias Queta em ação: siga o Boston Celtics-Charlotte Hornets, em direto",
+   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-em-acao-siga-o-boston-celtics-charlotte-hornets-em-direto",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "'Barça Team': Julián visita el Spotify Camp Nou y debate sobre Vinicius",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257932/barca-team-julian-visita-spotify-camp-nou-debate-sobre-vinicius.html",
+   "t": "Horario, canal y dónde ver por TV el FC Barcelona - Atlético",
+   "u": "https://www.mundodeportivo.com/horarios/futbol/20261129/1004257065/horario-canal-ver-tv-fc-barcelona-atletico-madrid-laliga-ea-sports.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "South Africa chief believes Nations Championship is ‘biggest thing’ for rugby since pro era",
-   "u": "https://www.theguardian.com/sport/2026/dec/01/south-africa-chief-nations-championship-biggest-thing-for-rugby-union",
+   "t": "MLB players and owners are officially at war: baseball’s battle of the century explained",
+   "u": "https://www.theguardian.com/sport/2026/dec/02/mlb-players-owners-lockout-baseball-cba",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Surgió en River, ganó la Libertadores con Palmeiras y reveló su vínculo con Boca antes de la final de Recopa Sudamericana",
-   "u": "https://www.infobae.com/deportes/2026/12/02/surgio-en-river-gano-la-libertadores-con-palmeiras-y-revelo-su-vinculo-con-boca-antes-de-la-final-de-recopa-sudamericana/",
+   "t": "Show de Neymar en la TV brasileña: explicó una por una sus curiosas lesiones y suspensiones en la fecha de Carnaval",
+   "u": "https://www.infobae.com/deportes/2026/12/02/show-de-neymar-en-la-tv-brasilena-explico-una-por-una-sus-curiosas-lesiones-y-suspensiones-en-la-fecha-de-carnaval/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
-   "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
-   "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
+   "t": "Spalletti cittadino onorario di Napoli, c'è anche De Laurentiis: \"Un lavoro fatto tutti insieme\"",
+   "u": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/07-12-2023/a-spalletti-la-cittadinanza-onoraria-di-napoli-con-de-laurentiis.shtml",
    "f": "La Gazzetta dello Sport",
-   "alta": false,
+   "alta": true,
    "pais": "IT"
   },
   {
-   "t": "L'Inter Milan remporte son huitième de finale contre le Genoa grâce à un but de Benjamin Pavard",
-   "u": "https://www.lequipe.fr/Football/Actualites/L-inter-milan-remporte-son-huitieme-de-finale-contre-le-genoa-grace-a-un-but-de-benjamin-pavard/1747854#at_medium=RSS_feeds",
+   "t": "Premier League : Bradley Barcola délivre Liverpool, Manchester City se relance avec Rayan Cherki sur le banc, Chelsea renversant",
+   "u": "https://www.lequipe.fr/Football/Actualites/Premier-league-bradley-barcola-delivre-liverpool-manchester-city-se-relance-avec-rayan-cherki-sur-le-banc-chelsea-renversant/1748058#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
