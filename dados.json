@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T06:06:18+00:00",
+ "atualizado": "2026-12-04T15:02:28+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Jornal espanhol chama episódio entre Grêmio e Mirassol de \"vergonha do futebol mundial\"",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/04/jornal-espanhol-chama-episodio-entre-gremio-e-mirassol-de-vergonha-do-futebol-mundial.ghtml",
+     "t": "Palmeiras bate R$ 1 bilhão em receita acumulada até outubro: veja balanço financeiro",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/04/palmeiras-bate-r-1-bilhao-em-receita-acumulada-ate-outubro-veja-balanco-financeiro.ghtml",
      "f": "ge",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Matheus Pereira valoriza recuperação do Cruzeiro, mira títulos e alfineta Atlético-MG",
-     "u": "https://www.gazetaesportiva.com/times/cruzeiro/matheus-pereira-cruzeiro-titulos-provocacao-atletico-mg/",
+     "t": "McLaren tem bom ritmo e Norris lidera segundo treino livre para o GP de Abu Dhabi de Fórmula 1",
+     "u": "https://www.gazetaesportiva.com/motor/formula-1/mclaren-tem-bom-ritmo-e-norris-lidera-segundo-treino-livre-para-o-gp-de-abu-dhabi-de-formula-1/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Palmeiras x Atlético-MG: saiba onde assistir à final da Copa do Brasil sub-20",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-x-atletico-mg-saiba-onde-assistir-a-final-da-copa-do-brasil-sub-20/",
+     "t": "Santos volta à Libertadores após seis anos; relembre última participação",
+     "u": "https://www.gazetaesportiva.com/times/santos/santos-volta-a-libertadores-apos-seis-anos-relembre-ultima-participacao/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Com Bayern de Munique em crise por Musiala, Bundesliga vive maior equilíbrio em mais de 30 anos",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-alemao/noticia/2026/12/04/com-bayern-de-munique-em-crise-por-musiala-bundesliga-vive-maior-equilibrio-em-mais-de-30-anos.ghtml",
+     "t": "Eduardo Baptista e executivo Fabinho Soldado inauguram barca de saídas do Inter para 2027",
+     "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/04/eduardo-baptista-e-executivo-fabinho-soldado-inauguram-barca-de-saidas-do-inter-para-2027.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Kolo Muani penalty, Douglas Luiz rocket power Juventus past Sassuolo in Coppa Italia",
-     "u": "https://sports.yahoo.com/soccer/articles/kolo-muani-penalty-douglas-luiz-054024687.html",
+     "t": "Fantasy Football Top 5 Underrated NFL DFS GPP Plays for Week 13: Stack Jordan Love Against the Saints",
+     "u": "https://sports.yahoo.com/fantasy/articles/fantasy-football-top-5-underrated-145132747.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "NFL DFS, Chiefs vs. Rams: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-chiefs-rams-daily-fantasy-picks-fanduel-draftkings-tnf-lineup-advice-thursday-night-football/",
+     "t": "The logistics behind an AC Milan away game: Inside the team's journey from Milan",
+     "u": "https://www.cbssports.com/soccer/news/the-logistics-behind-an-ac-milan-away-game-inside-the-teams-journey-from-milan/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Use FanDuel promo code to get $200 bonus bets by targeting Chiefs-Rams picks, NFL Thursday Night Football",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-chiefs-rams-picks-nfl-thursday-night-football/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "49ers made one of the best moves of the NFL season",
-     "u": "https://sports.yahoo.com/nfl/articles/49ers-made-one-best-moves-055540506.html",
+     "t": "Norris bounces back to outpace Verstappen in second Abu Dhabi practice",
+     "u": "https://sports.yahoo.com/f1/articles/norris-bounces-back-outpace-verstappen-144822761.html",
      "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Chiefs' defense shuts down Rams; college football championship picks; MLB offseason grades",
+     "u": "https://www.cbssports.com/nfl/news/chiefs-defense-rams-nfl-tnf-college-football-championship-picks-mlb-offseason-grades/",
+     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Ex-Chelsea e Arsenal alega engano com medicação da mulher para evitar suspensão",
-     "u": "https://www.abola.pt/noticias/ex-chelsea-e-arsenal-alega-engano-com-medicacao-da-mulher-para-evitar-suspensao-2026120315554028950",
+     "t": "Do Porto a Liverpool, Jota recordado no dia em que faria 30 anos",
+     "u": "https://www.abola.pt/noticias/jota-recordado-no-dia-em-que-faria-30-anos-2026120409392874135",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Sporting: dores musculares voltam a travar Nuno Santos",
-     "u": "https://www.abola.pt/noticias/sporting-dores-musculares-voltam-a-travar-nuno-santos-2026120322452109985",
+     "t": "João Henriques e o jogo com o Benfica: «Relvado vai estar em condições»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/nacional/detalhe/joao-henriques-relvado-vai-estar-em-condicoes",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Fórmula 1 disponibiliza mais bilhetes para GP de Portugal: venda arranca a 10 de dezembro",
+     "u": "https://www.record.pt/modalidades/detalhe/formula-1-disponibiliza-mais-bilhetes-para-gp-de-portugal-venda-arranca-a-10-de-dezembro",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Paulo Fonseca quer reação mas sem revolução: o onze do Sporting para hoje",
+     "u": "https://www.abola.pt/noticias/paulo-fonseca-quer-reacao-mas-sem-revolucao-no-onze-do-sporting-fotos-2026120320205491242",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Relvado da Choupana preocupa Benfica",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/relvado-da-choupana-preocupa-benfica",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "André Villas-Boas vê o bloqueio do Benfica à centralização como \"fruto da necessidade de afirmação política\"",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/andre-villas-boas-ve-o-bloqueio-do-benfica-a-centralizacao-como-fruto-da-necessidade-de-afirmacao-politica",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -113,26 +113,26 @@
    },
    "noticias": [
     {
-     "t": "'Barça Team': \"El FC Barcelona no tiene rival en la Liga\" y lesión de Lamine",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258794/barca-team-barca-no-rival-liga.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "El grupo Gasol rompe con la Liga F tras la denuncia del Real Madrid",
-     "u": "https://www.marca.com/futbol/futbol-femenino/primera-division/2026/12/02/gasol16-ventures-fortified-partners-rompen-liga-f.html",
+     "t": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
+     "u": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "El Barça y Hansi Flick, referentes para la NBA y Jordi Fernández: “Es la juventud que tienen y el nivel al que juegan”",
-     "u": "https://www.mundodeportivo.com/baloncesto/nba/20261204/1004259004/barca-hansi-flick-referentes-nba-jordi-fernandez-juventud-nivel-juegan.html",
+     "t": "Lando Norris reta a Max Verstappen y Aston Martin sufre otro problema",
+     "u": "https://www.mundodeportivo.com/motor/f1/20261204/1004259207/lando-norris-reta-max-verstappen-aston-martin-sufre-problema.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "De conquistar 13 Ligas consecutivas y tumbar al Bayern en Champions… al descenso",
-     "u": "https://www.marca.com/futbol/2026/12/02/conquistar-13-ligas-consecutivas-tumbar-bayern-champions-descens-video.html",
+     "t": "Luis Díaz explica los motivos por los que eligió al Bayern por delante del Barça",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259136/luis-diaz-explica-motivos-eligio-bayern-delante-barca.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "El Hezonja post Madrid: del poder del perro a sufrir el lado oscuro de la NBA",
+     "u": "https://www.marca.com/baloncesto/nba/2026/12/04/hezonja-post-madrid-perro-sufrir-lado-oscuro-nba.html",
      "f": "Marca",
      "alta": false
     }
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "England tour of South Africa: Venues, dates and squads",
-     "u": "https://www.skysports.com/cricket/news/12040/13619744/england-cricket-tour-of-south-africa-venues-dates-and-squads-with-three-test-matches-and-three-one-day-internationals-live-on-sky-sports",
+     "t": "Bavuma and Ngidi back in South Africa Test squad for England series",
+     "u": "https://www.skysports.com/cricket/news/12040/13619926/south-africa-vs-england-temba-bavuma-and-lungi-ngidi-back-in-proteas-test-squad-for-three-match-series",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Hamilton wants Ferrari to engage with his plan to avoid clashes with Leclerc in 2027",
-     "u": "https://www.theguardian.com/sport/2026/dec/03/hamilton-wants-ferrari-to-engage-with-his-plan-to-avoid-clashes-with-leclerc-in-2027",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "I can do better when racing Leclerc, says Hamilton",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+     "t": "Norris heads Verstappen in Abu Dhabi practice",
+     "u": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Climate crisis is factor behind shock drop in children’s activity levels, warns Sport England",
-     "u": "https://www.theguardian.com/sport/2026/dec/03/climate-crisis-factor-behind-shock-drop-childrens-activity-levels-sport-england",
-     "f": "The Guardian",
+     "t": "Bronze: World Cup qualification a higher priority than 150th England cap",
+     "u": "https://www.skysports.com/football/news/12040/13619979/lucy-bronze-world-cup-qualification-a-higher-priority-than-150th-england-cap",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "England unthinkable without 150-cap Bronze",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
+     "t": "Franco Colapinto tuvo un primer sin complicaciones en una jornada auspiciosa para Alpine en el Gran Premio de Abu Dhabi de Fórmula 1",
+     "u": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
      "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Mundial Sub 17: Argentina le ganó 4-2 a Croacia en un partido electrizante y jugará los cuartos de final contra España",
-     "u": "https://www.infobae.com/deportes/2026/12/03/mundial-sub-17-argentina-buscara-el-pase-a-cuartos-de-final-ante-croacia/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "EN VIVO: Franco Colapinto, a qué hora y por dónde ver las prácticas libres 1 y 2 de la Fórmula 1 en Abu Dhabi",
-     "u": "https://www.ole.com.ar/autos/vivo-franco-colapinto-ver-practicas-libres-1-2-formula-1-abu-dhabi_0_TGC2ERbJwe.html",
+     "t": "La decisión de Inter Miami con Galarza Fonda y cuál es la postura de River",
+     "u": "https://www.ole.com.ar/river-plate/river-plate-matias-galarza-fonda-podria-seguir-inter-miami-mls-pase_0_7PzWImON6t.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Comenzaron las críticas para Mastantuono en Italia: del \"demasiado predecible\" al \"bajón en el nivel\"",
-     "u": "https://www.ole.com.ar/futbol-internacional/criticas-italia-mastantuono-fiorentina_0_h03vKlWIGn.html",
+     "t": "Los titulares de Boca que están observación para la semi ante Rosario Central",
+     "u": "https://www.ole.com.ar/boca-juniors/titulares-boca-observacion-semi-rosario-central_0_q2kKWf82UR.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Tottenham freiné par Fulham en Premier League",
-     "u": "https://www.lequipe.fr/Football/Actualites/Tottenham-freine-par-fulham-en-premier-league/1748331#at_medium=RSS_feeds",
+     "t": "Côtes dans les vignes d'Épernay et chemins blancs vers Verdun : le départ du Tour de France 2028 s'annonce explosif",
+     "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Cotes-dans-les-vignes-d-epernay-et-chemins-blancs-vers-verdun-le-depart-du-tour-de-france-2028-s-annonce-explosif/1748430#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "« C'est assez incompréhensible » : pourquoi le Nantais Loan Merrifield, qui brille à la Coupe du monde U17 avec la France, n'a toujours pas lancé sa c",
-     "u": "https://www.lequipe.fr/Football/Actualites/Pourquoi-le-nantais-loan-merrifield-qui-brille-a-la-coupe-du-monde-u17-avec-la-france-n-a-toujours-pas-lance-sa-carriere-pro/1748020#at_medium=RSS_feeds",
+     "t": "Battue par la Corée du Sud, l'équipe de France ne disputera pas les demi-finales de la Coupe du monde par équipes mixtes",
+     "u": "https://www.lequipe.fr/Tennis-de-table/Actualites/Battue-par-la-coree-du-sud-l-equipe-de-france-ne-disputera-pas-les-demi-finales-de-la-coupe-du-monde-par-equipes-mixtes/1748438#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,43 +253,43 @@
  ],
  "destaques": [
   {
-   "t": "Jornal espanhol chama episódio entre Grêmio e Mirassol de \"vergonha do futebol mundial\"",
-   "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/04/jornal-espanhol-chama-episodio-entre-gremio-e-mirassol-de-vergonha-do-futebol-mundial.ghtml",
+   "t": "Palmeiras bate R$ 1 bilhão em receita acumulada até outubro: veja balanço financeiro",
+   "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/04/palmeiras-bate-r-1-bilhao-em-receita-acumulada-ate-outubro-veja-balanco-financeiro.ghtml",
    "f": "ge",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Kolo Muani penalty, Douglas Luiz rocket power Juventus past Sassuolo in Coppa Italia",
-   "u": "https://sports.yahoo.com/soccer/articles/kolo-muani-penalty-douglas-luiz-054024687.html",
+   "t": "Fantasy Football Top 5 Underrated NFL DFS GPP Plays for Week 13: Stack Jordan Love Against the Saints",
+   "u": "https://sports.yahoo.com/fantasy/articles/fantasy-football-top-5-underrated-145132747.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Ex-Chelsea e Arsenal alega engano com medicação da mulher para evitar suspensão",
-   "u": "https://www.abola.pt/noticias/ex-chelsea-e-arsenal-alega-engano-com-medicacao-da-mulher-para-evitar-suspensao-2026120315554028950",
+   "t": "Do Porto a Liverpool, Jota recordado no dia em que faria 30 anos",
+   "u": "https://www.abola.pt/noticias/jota-recordado-no-dia-em-que-faria-30-anos-2026120409392874135",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "'Barça Team': \"El FC Barcelona no tiene rival en la Liga\" y lesión de Lamine",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258794/barca-team-barca-no-rival-liga.html",
-   "f": "Mundo Deportivo",
+   "t": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
+   "u": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "England tour of South Africa: Venues, dates and squads",
-   "u": "https://www.skysports.com/cricket/news/12040/13619744/england-cricket-tour-of-south-africa-venues-dates-and-squads-with-three-test-matches-and-three-one-day-internationals-live-on-sky-sports",
+   "t": "Bavuma and Ngidi back in South Africa Test squad for England series",
+   "u": "https://www.skysports.com/cricket/news/12040/13619926/south-africa-vs-england-temba-bavuma-and-lungi-ngidi-back-in-proteas-test-squad-for-three-match-series",
    "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
-   "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
+   "t": "Franco Colapinto tuvo un primer sin complicaciones en una jornada auspiciosa para Alpine en el Gran Premio de Abu Dhabi de Fórmula 1",
+   "u": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Tottenham freiné par Fulham en Premier League",
-   "u": "https://www.lequipe.fr/Football/Actualites/Tottenham-freine-par-fulham-en-premier-league/1748331#at_medium=RSS_feeds",
+   "t": "Côtes dans les vignes d'Épernay et chemins blancs vers Verdun : le départ du Tour de France 2028 s'annonce explosif",
+   "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Cotes-dans-les-vignes-d-epernay-et-chemins-blancs-vers-verdun-le-depart-du-tour-de-france-2028-s-annonce-explosif/1748430#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
