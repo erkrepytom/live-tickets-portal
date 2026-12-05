@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T04:28:29+00:00",
+ "atualizado": "2026-12-05T14:29:57+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
+     "t": "Morre Vavá, aos 97 anos, campeão do Gelo com o Atlético-MG",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/05/morre-vava-aos-97-anos-campeao-do-gelo-com-o-atletico-mg.ghtml",
+     "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "Estêvão marca, Chelsea vence o Liverpool e segue em ascensão na Premier League",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/05-12-2026/Chelsea-Liverpool.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
      "t": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
      "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-perde-para-o-atletico-mg-nos-penaltis-e-fica-com-o-vice-da-copa-do-brasil-sub-20/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "É campeão! Atlético-MG vence Palmeiras nos pênaltis e conquista a Copa do Brasil Sub-20",
-     "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-do-brasil-sub-20/jogo/04-12-2026/palmeiras-atletico-mg.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Santos inicia conversas por Danilo, do Botafogo, para disputa da Libertadores",
-     "u": "https://www.gazetaesportiva.com/times/santos/santos-inicia-conversas-por-danilo-do-botafogo-para-disputa-da-libertadores/",
+     "t": "Corinthians recebe proposta milionária do Napoli pelo volante André",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-napoli-andre-volante-15-milhoes-euros/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Entenda próximos passos do pedido de inquérito do Botafogo contra Grêmio x Mirassol",
-     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/05/entenda-proximos-passos-do-pedido-de-inquerito-do-botafogo-contra-gremio-x-mirassol.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "See Hawks troll LeBron James, 76ers in NBA Cup quarterfinals win",
-     "u": "https://sports.yahoo.com/nba/articles/see-hawks-troll-lebron-james-041435433.html",
+     "t": "New Mexico’s Jason Eck makes his case for Lobos playoff hopes: 'We deserve to be playing in that College Football Playoff'",
+     "u": "https://sports.yahoo.com/college-football/article/new-mexicos-jason-eck-makes-his-case-for-lobos-playoff-hopes-we-deserve-to-be-playing-in-that-college-football-playoff-142845314.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Spurs vs. Mavericks prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 4 from proven model",
-     "u": "https://www.cbssports.com/betting/news/spurs-mavericks-prediction-odds-time-2026-nba-cup-quarterfinal-picks-best-bets-friday-december-4/",
+     "t": "Celtics vs. Pistons prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 5 from proven model",
+     "u": "https://www.cbssports.com/betting/news/celtics-pistons-prediction-odds-time-2026-nba-cup-quarterfinal-picks-saturday-december-5/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Rockland football falls to Amesbury in MIAA Division 7 Super Bowl",
-     "u": "https://sports.yahoo.com/high-school-sports/articles/rockland-football-falls-amesbury-miaa-040258431.html",
+     "t": "Use FanDuel promo code to get $200 bonus bets by targeting Georgia vs. Texas, college football on Saturday",
+     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-georgia-vs-texas-college-football-saturday/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "New Mexico wins Mountain West Conference championship 30-27 after NDSU misses late field goal",
+     "u": "https://sports.yahoo.com/college-football/articles/mexico-wins-mountain-west-conference-141452502.html",
      "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "North Dakota State vs. New Mexico prediction, odds: 2026 Mountain West Championship Game picks by proven model",
-     "u": "https://www.cbssports.com/betting/news/north-dakota-state-new-mexico-prediction-odds-time-2026-mountain-west-championship-game-picks-best-bets/",
-     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Klay Thompson sobe ao pódio dos triplos na história da NBA",
-     "u": "https://www.abola.pt/noticias/klay-thompson-sobe-ao-podio-dos-triplos-na-historia-da-nba-2026120416385207883",
+     "t": "Internacional brasileiro é o melhor marcador da história do Benfica",
+     "u": "https://www.abola.pt/noticias/internacional-brasileiro-e-o-melhor-marcador-da-historia-do-benfica-2026120512092017861",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Dallas Mavericks-San Antonio Spurs, em direto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/dallas-mavericks-san-antonio-spurs-em-direto",
+     "t": "Chelsea-Liverpool, em direto",
+     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261205-110444-chelsea-liverpool-em-direto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "41 remates, mais de 5 golos esperados, apenas um golo: o resumo do Bayern-Paderborn",
-     "u": "https://www.abola.pt/video/41-remates-mais-de-5-golos-esperados-apenas-um-golo-o-resumo-do-bayern-paderborn-2026120421341424558",
+     "t": "FC Porto quer quebrar invencibilidade do Sporting na Rocha",
+     "u": "https://www.abola.pt/noticias/fc-porto-quer-quebrar-invencibilidade-do-sporting-na-rocha-2026120512302088896",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Fresneda: «Erros fazem parte do futebol e da vida...»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/fresneda-erros-fazem-parte-do-futebol-e-da-vida",
+     "t": "O onze do Benfica para o jogo com o Nacional",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/20261205-142050-o-onze-do-benfica-para-o-jogo-com-o-nacional",
      "f": "Record",
      "alta": false
     }
@@ -119,14 +119,14 @@
      "alta": false
     },
     {
-     "t": "Así queda el cuadro de la Champions de fútbol sala con Barça y ElPozo en cuartos",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259331/asi-queda-cuadro-champions-futbol-sala-barca-elpozo-cuartos.html",
+     "t": "Chelsea - Liverpool, en directo",
+     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261205/1004257452/chelsea-liverpool-directo-premier-league.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "7-1: Catela guía al Barça a cuartos de la Champions",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259328/7-1-catela-guia-barca-cuartos-champions.html",
+     "t": "Real Madrid TV, contra Deco",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259422/real-madrid-tv-deco.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -147,26 +147,26 @@
    },
    "noticias": [
     {
-     "t": "Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
-     "u": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
-     "f": "The Guardian",
-     "alta": true
-    },
-    {
-     "t": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
-     "u": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+     "t": "Chelsea v Liverpool: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Norris heads Verstappen in Abu Dhabi practice",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+     "t": "F1 season finale, big Premier League derbies and NFL action – follow with us",
+     "u": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Toone's England comeback a show of character",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "England unthinkable without 150-cap Bronze",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+     "t": "One game from Brazil - can Republic of Ireland reach World Cup?",
+     "u": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     }
@@ -181,8 +181,8 @@
    },
    "noticias": [
     {
-     "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
-     "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
+     "t": "Franco Colapinto avanzó con lo justo a la Q2 de la clasificación del Gran Premio de Abu Dhabi de Fórmula 1",
+     "u": "https://www.infobae.com/deportes/2026/12/05/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-abu-dhabi-hora-tv-y-lo-que-hay-que-saber/",
      "f": "Infobae",
      "alta": true
     },
@@ -190,17 +190,17 @@
      "t": "Franco Colapinto tuvo un primer día sin complicaciones en una jornada auspiciosa para Alpine en el Gran Premio de Abu Dhabi de Fórmula 1",
      "u": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
      "f": "Infobae",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "EN VIVO: Franco Colapinto en el GP de Abu Dhabi de Fórmula 1, cuándo y por dónde ver la FP3 y la qualy",
-     "u": "https://www.ole.com.ar/autos/vivo-franco-colapinto-gp-abu-dhabi-ver-fp3-qualy_0_dcjoln92oB.html",
+     "t": "Rosario Central vs. Boca, por las semifinales del Torneo Clausura: posibles formaciones, horario y TV",
+     "u": "https://www.ole.com.ar/futbol-primera/rosario-central-vs-boca-semifinales-torneo-clausura-posibles-formaciones-horario-tv_0_1cQHDiojge.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Finde top de fútbol: semis del clausura, partidos calientes en el ascenso y más...",
-     "u": "https://www.ole.com.ar/agenda-deportiva/agenda-futbol-internacional-primera-federal-primeranacional_0_GEQ8O0igHs.html",
+     "t": "La trasfondo del pase frustrado de Di María a Boca: \"Lo normal era a ir, pero...\"",
+     "u": "https://www.ole.com.ar/boca-juniors/di-maria-iba-jugar-boca-viejo-conocido-xeneize-recomendo-cosa_0_bdxgsOxste.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Le propriétaire de Liverpool a proposé 4 milliards de dollars pour racheter un club de NHL",
-     "u": "https://www.lequipe.fr/Football/Actualites/Le-proprietaire-de-liverpool-a-propose-4-milliards-de-dollars-pour-racheter-un-club-de-nhl/1748577#at_medium=RSS_feeds",
+     "t": "Les supporters de Manchester United bloquent le bus des joueurs avant le match contre Coventry en Premier League",
+     "u": "https://www.lequipe.fr/Football/Actualites/Les-supporters-de-manchester-united-bloquent-le-bus-des-joueurs-avant-le-match-contre-coventry-en-premier-league/1748626#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Malgré l'expulsion de Mayulu, le PSG aligne face à Toulouse une 10e victoire d'affilée en Ligue 1",
-     "u": "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
+     "t": "L'équipe de France disqualifiée du relais 4 x 100 m 4 nages mixte, Béryl Gastaldello en finale du 50 m nage libre aux Mondiaux de Pékin",
+     "u": "https://www.lequipe.fr/Natation/Actualites/L-equipe-de-france-disqualifiee-du-relais-4-x-100-m-4-nages-mixte-beryl-gastaldello-en-finale-du-50-m-nage-libre-aux-mondiaux-de-pekin/1748632#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,22 +253,22 @@
  ],
  "destaques": [
   {
-   "t": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
-   "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-perde-para-o-atletico-mg-nos-penaltis-e-fica-com-o-vice-da-copa-do-brasil-sub-20/",
-   "f": "Gazeta Esportiva",
-   "alta": false,
+   "t": "Morre Vavá, aos 97 anos, campeão do Gelo com o Atlético-MG",
+   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/05/morre-vava-aos-97-anos-campeao-do-gelo-com-o-atletico-mg.ghtml",
+   "f": "ge",
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "See Hawks troll LeBron James, 76ers in NBA Cup quarterfinals win",
-   "u": "https://sports.yahoo.com/nba/articles/see-hawks-troll-lebron-james-041435433.html",
+   "t": "New Mexico’s Jason Eck makes his case for Lobos playoff hopes: 'We deserve to be playing in that College Football Playoff'",
+   "u": "https://sports.yahoo.com/college-football/article/new-mexicos-jason-eck-makes-his-case-for-lobos-playoff-hopes-we-deserve-to-be-playing-in-that-college-football-playoff-142845314.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Klay Thompson sobe ao pódio dos triplos na história da NBA",
-   "u": "https://www.abola.pt/noticias/klay-thompson-sobe-ao-podio-dos-triplos-na-historia-da-nba-2026120416385207883",
+   "t": "Internacional brasileiro é o melhor marcador da história do Benfica",
+   "u": "https://www.abola.pt/noticias/internacional-brasileiro-e-o-melhor-marcador-da-historia-do-benfica-2026120512092017861",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
@@ -281,15 +281,15 @@
    "pais": "ES"
   },
   {
-   "t": "Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
-   "u": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
+   "t": "Chelsea v Liverpool: Premier League – live",
+   "u": "https://www.theguardian.com/football/live/2026/dec/05/chelsea-v-liverpool-premier-league-live-score-updates",
    "f": "The Guardian",
-   "alta": true,
+   "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
-   "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
+   "t": "Franco Colapinto avanzó con lo justo a la Q2 de la clasificación del Gran Premio de Abu Dhabi de Fórmula 1",
+   "u": "https://www.infobae.com/deportes/2026/12/05/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-abu-dhabi-hora-tv-y-lo-que-hay-que-saber/",
    "f": "Infobae",
    "alta": true,
    "pais": "AR"
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Le propriétaire de Liverpool a proposé 4 milliards de dollars pour racheter un club de NHL",
-   "u": "https://www.lequipe.fr/Football/Actualites/Le-proprietaire-de-liverpool-a-propose-4-milliards-de-dollars-pour-racheter-un-club-de-nhl/1748577#at_medium=RSS_feeds",
+   "t": "Les supporters de Manchester United bloquent le bus des joueurs avant le match contre Coventry en Premier League",
+   "u": "https://www.lequipe.fr/Football/Actualites/Les-supporters-de-manchester-united-bloquent-le-bus-des-joueurs-avant-le-match-contre-coventry-en-premier-league/1748626#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
