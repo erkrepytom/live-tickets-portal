@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T22:36:12+00:00",
+ "atualizado": "2026-12-05T04:28:29+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Grêmio x Mirassol: Botafogo entra com pedido de instauração de inquérito no STJD",
-     "u": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/12/04/gremio-x-mirassol-botafogo-entra-com-pedido-de-instauracao-de-inquerito-no-stjd.ghtml",
-     "f": "ge",
-     "alta": true
+     "t": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-perde-para-o-atletico-mg-nos-penaltis-e-fica-com-o-vice-da-copa-do-brasil-sub-20/",
+     "f": "Gazeta Esportiva",
+     "alta": false
     },
     {
-     "t": "Palmeiras x Atlético-MG - Copa do Brasil Sub-20 2026 - Ao vivo - globoesporte.com",
+     "t": "É campeão! Atlético-MG vence Palmeiras nos pênaltis e conquista a Copa do Brasil Sub-20",
      "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-do-brasil-sub-20/jogo/04-12-2026/palmeiras-atletico-mg.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Ex-Palmeiras brilha, Sporting vence Marítimo, mas pode deixar G3 do Português",
-     "u": "https://www.gazetaesportiva.com/times/sporting-por/ex-palmeiras-brilha-sporting-vence-maritimo-mas-pode-deixar-g3-do-portugues/",
+     "t": "Santos inicia conversas por Danilo, do Botafogo, para disputa da Libertadores",
+     "u": "https://www.gazetaesportiva.com/times/santos/santos-inicia-conversas-por-danilo-do-botafogo-para-disputa-da-libertadores/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Bayern bate Paderborn e torce por tropeço de Dortmund para assumir liderança do Alemão",
-     "u": "https://www.gazetaesportiva.com/campeonatos/bundesliga/bayern-bate-paderborn-e-torce-por-tropeco-de-dortmund-para-assumir-lideranca-do-alemao/",
-     "f": "Gazeta Esportiva",
+     "t": "Entenda próximos passos do pedido de inquérito do Botafogo contra Grêmio x Mirassol",
+     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/05/entenda-proximos-passos-do-pedido-de-inquerito-do-botafogo-contra-gremio-x-mirassol.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "How to watch Serie A: Frosinone host Inter on Saturday; AC Milan to face Parma at San Siro",
-     "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-frosinone-inter-ac-milan-parma-at-san-siro/",
+     "t": "See Hawks troll LeBron James, 76ers in NBA Cup quarterfinals win",
+     "u": "https://sports.yahoo.com/nba/articles/see-hawks-troll-lebron-james-041435433.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Spurs vs. Mavericks prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 4 from proven model",
+     "u": "https://www.cbssports.com/betting/news/spurs-mavericks-prediction-odds-time-2026-nba-cup-quarterfinal-picks-best-bets-friday-december-4/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Robertson, Bentancur And Maddison To Start | 4-2-3-1 Tottenham Hotspur Predicted Lineup Vs Arsenal",
-     "u": "https://sports.yahoo.com/soccer/articles/robertson-bentancur-maddison-start-4-222000443.html",
+     "t": "Rockland football falls to Amesbury in MIAA Division 7 Super Bowl",
+     "u": "https://sports.yahoo.com/high-school-sports/articles/rockland-football-falls-amesbury-miaa-040258431.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Paris Saint-Germain player ratings vs Toulouse: Ferran Torres and Nuno Mendes impress as champions cruise in the pink city",
-     "u": "https://sports.yahoo.com/soccer/articles/paris-saint-germain-player-ratings-221934202.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "NCAA's new transfer dashboard shows the FBS portal got safer, but moving up rarely means more playing time",
-     "u": "https://www.cbssports.com/college-football/news/ncaa-transfer-dashboard-portal-playing-time/",
+     "t": "North Dakota State vs. New Mexico prediction, odds: 2026 Mountain West Championship Game picks by proven model",
+     "u": "https://www.cbssports.com/betting/news/north-dakota-state-new-mexico-prediction-odds-time-2026-mountain-west-championship-game-picks-best-bets/",
      "f": "CBS Sports",
      "alta": false
     }
@@ -79,28 +79,28 @@
    },
    "noticias": [
     {
-     "t": "O momento em que Eduardo Quaresma vê vermelho direto por protestos no Sporting-Marítimo",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/o-momento-em-que-eduardo-quaresma-ve-vermelho-direto-por-protestos-no-sporting-maritimo",
-     "f": "Record",
-     "alta": true
-    },
-    {
-     "t": "Eduardo Quaresma perdeu a cabeça nos protestos e foi expulso em cima do intervalo do Sporting-Marítimo",
-     "u": "https://www.record.pt/multimedia/fotogalerias/detalhe/eduardo-quaresma-perdeu-a-cabeca-nos-protestos-e-foi-expulso-em-cima-do-intervalo-do-sporting-maritimo",
-     "f": "Record",
-     "alta": true
-    },
-    {
-     "t": "Reviravoltas, expulsão e emoção: as melhores imagens do Sporting-Marítimo",
-     "u": "https://www.abola.pt/galeria/reviravoltas-expulsao-e-emocao-as-melhores-imagens-do-sporting-maritimo-2026120420122616778",
+     "t": "Klay Thompson sobe ao pódio dos triplos na história da NBA",
+     "u": "https://www.abola.pt/noticias/klay-thompson-sobe-ao-podio-dos-triplos-na-historia-da-nba-2026120416385207883",
      "f": "A Bola",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Sporting quer sobrinho do rei de Espanha para a vaga de Kiko Costa",
-     "u": "https://www.abola.pt/noticias/sporting-quer-sobrinho-do-rei-de-espanha-para-a-vaga-de-kiko-costa-2026120418431307015",
+     "t": "Dallas Mavericks-San Antonio Spurs, em direto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/dallas-mavericks-san-antonio-spurs-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "41 remates, mais de 5 golos esperados, apenas um golo: o resumo do Bayern-Paderborn",
+     "u": "https://www.abola.pt/video/41-remates-mais-de-5-golos-esperados-apenas-um-golo-o-resumo-do-bayern-paderborn-2026120421341424558",
      "f": "A Bola",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Fresneda: «Erros fazem parte do futebol e da vida...»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/fresneda-erros-fazem-parte-do-futebol-e-da-vida",
+     "f": "Record",
+     "alta": false
     }
    ]
   },
@@ -147,14 +147,14 @@
    },
    "noticias": [
     {
-     "t": "F1 season finale, big Premier League derbies and NFL action – follow with us",
-     "u": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
+     "t": "Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
+     "u": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
      "f": "The Guardian",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
-     "u": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+     "t": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+     "u": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
      "f": "The Guardian",
      "alta": false
     },
@@ -181,16 +181,10 @@
    },
    "noticias": [
     {
-     "t": "El polémico me gusta de una figura del Manchester City contra Maresca que aumentó la polémica en Inglaterra",
-     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/rayan-cherki-polemico-megusta-publicacion-enzo-maresca-manchestercity-like_0_ROocDA38R6.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Botafogo fue a la Justicia deportiva para seguir en la Serie A",
-     "u": "https://www.ole.com.ar/futbol-internacional/botafogo-seriea-stjd-gremio-mirassol-renatoportaluppi_0_4UZkBkDZX3.html",
-     "f": "Olé",
-     "alta": false
+     "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
+     "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
+     "f": "Infobae",
+     "alta": true
     },
     {
      "t": "Franco Colapinto tuvo un primer día sin complicaciones en una jornada auspiciosa para Alpine en el Gran Premio de Abu Dhabi de Fórmula 1",
@@ -199,9 +193,15 @@
      "alta": false
     },
     {
-     "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
-     "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
-     "f": "Infobae",
+     "t": "EN VIVO: Franco Colapinto en el GP de Abu Dhabi de Fórmula 1, cuándo y por dónde ver la FP3 y la qualy",
+     "u": "https://www.ole.com.ar/autos/vivo-franco-colapinto-gp-abu-dhabi-ver-fp3-qualy_0_dcjoln92oB.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Finde top de fútbol: semis del clausura, partidos calientes en el ascenso y más...",
+     "u": "https://www.ole.com.ar/agenda-deportiva/agenda-futbol-internacional-primera-federal-primeranacional_0_GEQ8O0igHs.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Malgré l'expulsion de Mayulu, le PSG aligne face à Toulouse une 10e victoire d'affilée en Ligue 1",
-     "u": "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
+     "t": "Le propriétaire de Liverpool a proposé 4 milliards de dollars pour racheter un club de NHL",
+     "u": "https://www.lequipe.fr/Football/Actualites/Le-proprietaire-de-liverpool-a-propose-4-milliards-de-dollars-pour-racheter-un-club-de-nhl/1748577#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Piégée à Bologne, l'AS Rome essuie sa première défaite de la saison en Serie A",
-     "u": "https://www.lequipe.fr/Football/Actualites/Piegee-a-bologne-l-as-rome-essuie-sa-premiere-defaite-de-la-saison-en-serie-a/1748562#at_medium=RSS_feeds",
+     "t": "Malgré l'expulsion de Mayulu, le PSG aligne face à Toulouse une 10e victoire d'affilée en Ligue 1",
+     "u": "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,24 +253,24 @@
  ],
  "destaques": [
   {
-   "t": "Grêmio x Mirassol: Botafogo entra com pedido de instauração de inquérito no STJD",
-   "u": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/12/04/gremio-x-mirassol-botafogo-entra-com-pedido-de-instauracao-de-inquerito-no-stjd.ghtml",
-   "f": "ge",
-   "alta": true,
+   "t": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
+   "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-perde-para-o-atletico-mg-nos-penaltis-e-fica-com-o-vice-da-copa-do-brasil-sub-20/",
+   "f": "Gazeta Esportiva",
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "How to watch Serie A: Frosinone host Inter on Saturday; AC Milan to face Parma at San Siro",
-   "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-frosinone-inter-ac-milan-parma-at-san-siro/",
-   "f": "CBS Sports",
+   "t": "See Hawks troll LeBron James, 76ers in NBA Cup quarterfinals win",
+   "u": "https://sports.yahoo.com/nba/articles/see-hawks-troll-lebron-james-041435433.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "O momento em que Eduardo Quaresma vê vermelho direto por protestos no Sporting-Marítimo",
-   "u": "https://www.record.pt/multimedia/videos/detalhe/o-momento-em-que-eduardo-quaresma-ve-vermelho-direto-por-protestos-no-sporting-maritimo",
-   "f": "Record",
-   "alta": true,
+   "t": "Klay Thompson sobe ao pódio dos triplos na história da NBA",
+   "u": "https://www.abola.pt/noticias/klay-thompson-sobe-ao-podio-dos-triplos-na-historia-da-nba-2026120416385207883",
+   "f": "A Bola",
+   "alta": false,
    "pais": "PT"
   },
   {
@@ -281,17 +281,17 @@
    "pais": "ES"
   },
   {
-   "t": "F1 season finale, big Premier League derbies and NFL action – follow with us",
-   "u": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
+   "t": "Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
+   "u": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
    "f": "The Guardian",
-   "alta": false,
+   "alta": true,
    "pais": "GB"
   },
   {
-   "t": "El polémico me gusta de una figura del Manchester City contra Maresca que aumentó la polémica en Inglaterra",
-   "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/rayan-cherki-polemico-megusta-publicacion-enzo-maresca-manchestercity-like_0_ROocDA38R6.html",
-   "f": "Olé",
-   "alta": false,
+   "t": "Boca Juniors goleó a Independiente y River Plate sufrió una dura derrota ante Talleres por las semifinales del Torneo de Reserva",
+   "u": "https://www.infobae.com/deportes/2026/12/04/boca-juniors-goleo-a-independiente-y-river-plate-sufrio-una-dura-derrota-ante-talleres-por-las-semifinales-del-torneo-de-reserva/",
+   "f": "Infobae",
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Malgré l'expulsion de Mayulu, le PSG aligne face à Toulouse une 10e victoire d'affilée en Ligue 1",
-   "u": "https://www.lequipe.fr/Football/Actualites/Malgre-l-expulsion-de-mayulu-le-psg-aligne-une-10e-victoire-d-affilee-en-ligue-1/1748557#at_medium=RSS_feeds",
+   "t": "Le propriétaire de Liverpool a proposé 4 milliards de dollars pour racheter un club de NHL",
+   "u": "https://www.lequipe.fr/Football/Actualites/Le-proprietaire-de-liverpool-a-propose-4-milliards-de-dollars-pour-racheter-un-club-de-nhl/1748577#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
