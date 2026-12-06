@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T22:22:50+00:00",
+ "atualizado": "2026-12-06T04:01:44+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Gabigol abre o jogo sobre permanência no Santos: “Tenho que estar no Cruzeiro dia 2”",
-     "u": "https://www.gazetaesportiva.com/times/santos/gabigol-abre-o-jogo-sobre-permanencia-no-santos-tenho-que-estar-no-cruzeiro-dia-2/",
+     "t": "Inglaterra e Itália se classificam para Copa do Mundo feminina de 2027",
+     "u": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo-feminina/inglaterra-e-italia-se-classificam-para-copa-do-mundo-feminina-de-2027/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Andrey Santos comemora permanência de Robert Renan no Vasco: \"Me espera?\"",
-     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/05/andrey-santos-comemora-permanencia-de-robert-renan-no-vasco-me-espera.ghtml",
+     "t": "Abel diz ter visto DVD de Renato e brinca com comparação a CR7 antes de Grêmio x Palmeiras",
+     "u": "https://www.gazetaesportiva.com/campeonatos/copa-do-brasil/abel-brinca-renato-gaucho-comparacao-cr7/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Paul George aponta dedo na cara de torcedor e protagoniza climão na NBA; veja vídeo",
+     "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/05/paul-george-aponta-dedo-na-cara-de-torcedor-e-protagoniza-climao-na-nba-veja-video.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Veja as fotos de Brentford x Manchester City pelo Campeonato Inglês",
-     "u": "https://www.gazetaesportiva.com/times/manchester-city/veja-as-fotos-de-brentford-x-manchester-city-pelo-campeonato-ingles/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Raphinha faz dois e chega a 100 gols pelo Barcelona em goleada sobre o Celta",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/05-12-2026/barcelona-celta-de-vigo.ghtml",
+     "t": "Grêmio x Palmeiras: Renato tenta igualar Abel em títulos e melhorar histórico em finais",
+     "u": "https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/05/gremio-x-palmeiras-renato-tenta-igualar-abel-em-titulos-e-melhorar-historico-em-finais.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Liverpool's Bradley Barcola could face further FA punishment as new footage shows Chelsea red card fury",
-     "u": "https://sports.yahoo.com/soccer/articles/liverpools-bradley-barcola-could-face-220514143.html",
+     "t": "Celtics defeat shorthanded Pistons, 117-103, and advance to NBA Cup Semifinals",
+     "u": "https://sports.yahoo.com/nba/articles/celtics-defeat-shorthanded-pistons-117-034111486.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Celtics vs. Pistons prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 5 from proven model",
-     "u": "https://www.cbssports.com/betting/news/celtics-pistons-prediction-odds-time-spread-2026-nba-cup-quarterfinal-picks-saturday-december-5/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Texans vs. Steelers prediction, odds, time: NFL Week 13 'Sunday Night Football' picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/texans-steelers-prediction-odds-time-nfl-week-13-sunday-night-football-picks/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Manchester City 1 Brentford 1: A familiar tale emerges as City shoot themselves in the foot",
-     "u": "https://sports.yahoo.com/soccer/articles/manchester-city-1-brentford-1-220900249.html",
+     "t": "Celtics rally to knock Pistons out of NBA Cup",
+     "u": "https://sports.yahoo.com/nba/articles/celtics-rally-knock-pistons-nba-034104066.html",
      "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Canada claim Concacaf W Championship after lopsided victory over Jamaica, win first title since 2010",
+     "u": "https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Grizzlies vs. Blazers prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 5 from advanced model",
+     "u": "https://www.cbssports.com/betting/news/grizzlies-blazers-prediction-odds-time-spread-2026-nba-cup-quarterfinal-picks-friday-december-5-2026/",
+     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
+     "t": "Sporting volta a golear Beitar Riga e defronta Benfica nos 'quartos' da Champions",
+     "u": "https://www.record.pt/futebol/futsal/uefa-futsal-champions-league/detalhe/sporting-volta-a-golear-beitar-riga-e-defronta-benfica-nos-quartos-da-champions",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Sporting cumpriu 'protocolo' e marca encontro com o Benfica na Champions",
+     "u": "https://www.abola.pt/noticias/sporting-cumpriu-protocolo-e-marca-encontro-com-o-benfica-na-champions-2026120522015954975",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
      "t": "Implacável: Barcelona goleia Celta de Vigo e mantém-se firme na liderança da La Liga",
      "u": "https://www.record.pt/internacional/paises/espanha/detalhe/20261205-112804-barcelona-celta-de-vigo-em-direto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Benfica quebra barreira dos 100 pontos em Braga e não larga o FC Porto",
-     "u": "https://www.record.pt/modalidades/basquetebol/detalhe/20261205-121012-sp-braga-benfica-em-direto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Atenção, FC Porto: correu tudo mal ao Liverpool em Londres (crónica)",
-     "u": "https://www.abola.pt/noticias/atencao-fc-porto-correu-tudo-mal-ao-liverpool-em-londres-cronica-2026120515082864781",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Farioli muda uma peça face ao clássico: eis o onze do FC Porto nos Açores",
-     "u": "https://www.abola.pt/noticias/farioli-muda-uma-peca-face-ao-classico-eis-o-onze-do-fc-porto-nos-acores-2026120508084796207",
+     "t": "Dono do Cruzeiro nega saída de Artur Jorge para o Flamengo: «Não é barato...»",
+     "u": "https://www.abola.pt/noticias/dono-do-cruzeiro-nega-saida-de-artur-jorge-para-o-flamengo-nao-e-barato-2026120522390117395",
      "f": "A Bola",
      "alta": false
     }
@@ -119,14 +119,14 @@
      "alta": false
     },
     {
-     "t": "¡Tiempo de descuento en el Spotify Camp nou!",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004257624/barcelona-celta-vigo-directo-laliga-ea-sports-futbol-primera-division.html",
+     "t": "El 1x1 del FC Barcelona ante el Celta",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259542/1x1-fc-barcelona-celta.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "100 goles de Raphinha con el Barça tras otro doblete",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259653/100-goles-raphinha-barca-doblete.html",
+     "t": "Sigue la fiesta del Barça en la Liga y Raphinha alcanza sus 100 goles",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259669/sigue-fiesta-barca-liga-raphinha-alcanza-100-goles.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -153,12 +153,6 @@
      "alta": false
     },
     {
-     "t": "Brentford 1-1 Manchester City: Premier League – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
      "t": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
      "u": "https://www.theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report",
      "f": "The Guardian",
@@ -167,6 +161,12 @@
     {
      "t": "200 days until Women's World Cup 2027: What shape are England in?",
      "u": "https://www.skysports.com/football/news/12040/13619847/england-verdict-200-days-until-the-start-of-world-cup-2027-in-brazil-how-are-the-lionesses-shaping-up",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Ireland seal 2027 Women's World Cup spot",
+     "u": "https://www.skysports.com/football/news/12040/13620577/womens-world-cup-anna-patten-and-emily-murphy-send-ireland-through",
      "f": "Sky Sports",
      "alta": false
     }
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
+     "t": "El insólito blooper del Manchester City a los 87 minutos que le quitó la victoria en la Premier League",
+     "u": "https://www.infobae.com/deportes/2026/12/05/el-insolito-blooper-del-manchester-city-a-los-87-minutos-que-le-quito-la-victoria-en-la-premier-league/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "Franco Colapinto largará 13° la última carrera del año de la Fórmula 1 en el Gran Premio de Abu Dhabi",
      "u": "https://www.infobae.com/deportes/2026/12/05/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-abu-dhabi-hora-tv-y-lo-que-hay-que-saber/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Barcelona volvió a ganar y extendió sus increíbles números en LaLiga",
-     "u": "https://www.ole.com.ar/futbol-internacional/espana/barcelona-celta-vigo-liga-gavi-increibles-numeros_0_uA1EbqmIxs.html",
+     "t": "EN VIVO: Franco Colapinto en el GP de Abu Dhabi de la F1, cuándo y por dónde ver la carrera",
+     "u": "https://www.ole.com.ar/autos/vivo-franco-colapinto-gp-abu-dhabi-f1-ver-carrera-formula-1_0_ITr341aUfC.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Escándalo en Manchester United por una violenta protesta de los fanáticos contra el plantel que puso en riesgo el partido por Premier League",
-     "u": "https://www.infobae.com/deportes/2026/12/05/escandalo-en-el-manchester-united-los-fanaticos-impidieron-la-salida-del-micro-a-3-horas-del-partido-y-mauricio-pochettino-intervino/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "El llamativo apodo que recibió Santi Espíndola en Inglaterra a horas de su primer clásico",
-     "u": "https://www.ole.com.ar/futbol-primera/espindola-river-apodo-inglaterra-independiente-semifinal-torneo-clausura_0_G9WO9yjexg.html",
+     "t": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente",
+     "u": "https://www.ole.com.ar/futbol-primera/river-independiente-rosario-central-boca-claves-semifinales-torneo-clausura-superclasico_0_kNhWvZA14V.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Manchester City freiné à Brentford, Cherki est entré en fin de match",
-     "u": "https://www.lequipe.fr/Football/Actualites/Manchester-city-freine-a-brentford-cherki-est-entre-en-fin-de-match/1748754#at_medium=RSS_feeds",
+     "t": "Les notes de France-Maroc : Joseph éblouit pour sa première, Picaud-Inconnu intransigeante dans son but",
+     "u": "https://www.lequipe.fr/Football/Article/Les-notes-de-france-maroc-joseph-eblouit-pour-sa-premiere-picaud-inconnu-intransigeante-dans-son-but/1748780#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Boulogne-sur-Mer conserve son titre de champion de France face à Clermont, Boulogne-Billancourt sacré chez les femmes",
-     "u": "https://www.lequipe.fr/Tennis/Actualites/Boulogne-sur-mer-conserve-son-titre-de-champion-de-france-face-a-clermont-boulogne-billancourt-sacre-chez-les-femmes/1748742#at_medium=RSS_feeds",
+     "t": "Toujours en difficulté, Naples s'incline à domicile contre Lecce en Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/Toujours-en-difficulte-naples-s-incline-a-domicile-contre-lecce-en-serie-a/1748778#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,22 +253,22 @@
  ],
  "destaques": [
   {
-   "t": "Gabigol abre o jogo sobre permanência no Santos: “Tenho que estar no Cruzeiro dia 2”",
-   "u": "https://www.gazetaesportiva.com/times/santos/gabigol-abre-o-jogo-sobre-permanencia-no-santos-tenho-que-estar-no-cruzeiro-dia-2/",
+   "t": "Inglaterra e Itália se classificam para Copa do Mundo feminina de 2027",
+   "u": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo-feminina/inglaterra-e-italia-se-classificam-para-copa-do-mundo-feminina-de-2027/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Liverpool's Bradley Barcola could face further FA punishment as new footage shows Chelsea red card fury",
-   "u": "https://sports.yahoo.com/soccer/articles/liverpools-bradley-barcola-could-face-220514143.html",
+   "t": "Celtics defeat shorthanded Pistons, 117-103, and advance to NBA Cup Semifinals",
+   "u": "https://sports.yahoo.com/nba/articles/celtics-defeat-shorthanded-pistons-117-034111486.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Implacável: Barcelona goleia Celta de Vigo e mantém-se firme na liderança da La Liga",
-   "u": "https://www.record.pt/internacional/paises/espanha/detalhe/20261205-112804-barcelona-celta-de-vigo-em-direto",
+   "t": "Sporting volta a golear Beitar Riga e defronta Benfica nos 'quartos' da Champions",
+   "u": "https://www.record.pt/futebol/futsal/uefa-futsal-champions-league/detalhe/sporting-volta-a-golear-beitar-riga-e-defronta-benfica-nos-quartos-da-champions",
    "f": "Record",
    "alta": false,
    "pais": "PT"
@@ -288,8 +288,8 @@
    "pais": "GB"
   },
   {
-   "t": "Franco Colapinto largará 13° la última carrera del año de la Fórmula 1 en el Gran Premio de Abu Dhabi",
-   "u": "https://www.infobae.com/deportes/2026/12/05/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-abu-dhabi-hora-tv-y-lo-que-hay-que-saber/",
+   "t": "El insólito blooper del Manchester City a los 87 minutos que le quitó la victoria en la Premier League",
+   "u": "https://www.infobae.com/deportes/2026/12/05/el-insolito-blooper-del-manchester-city-a-los-87-minutos-que-le-quito-la-victoria-en-la-premier-league/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Manchester City freiné à Brentford, Cherki est entré en fin de match",
-   "u": "https://www.lequipe.fr/Football/Actualites/Manchester-city-freine-a-brentford-cherki-est-entre-en-fin-de-match/1748754#at_medium=RSS_feeds",
+   "t": "Les notes de France-Maroc : Joseph éblouit pour sa première, Picaud-Inconnu intransigeante dans son but",
+   "u": "https://www.lequipe.fr/Football/Article/Les-notes-de-france-maroc-joseph-eblouit-pour-sa-premiere-picaud-inconnu-intransigeante-dans-son-but/1748780#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
