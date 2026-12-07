@@ -1,31 +1,10 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "afiliado": "",
  "idiomas": {
   "pt": {
    "catalogo_parceiro": "",
    "eventos": [
-    {
-     "nome": "GP de Abu Dhabi de Fórmula 1",
-     "data": "2026-12-06",
-     "data_texto": "domingo, 6 de dezembro de 2026",
-     "local": "Yas Marina Circuit",
-     "cidade": "Abu Dhabi",
-     "pais": "Emirados Árabes Unidos",
-     "competicao": "Formula 1",
-     "times": [],
-     "ingressos": "",
-     "guia": "https://mytickets.tours/eventos/gp-abu-dhabi-f1-2026-12-06/",
-     "como_chegar": [
-      "O circuito fica na Ilha Yas, a cerca de 30 minutos de carro do centro de Abu Dhabi.",
-      "No fim de semana da corrida a organização costuma oferecer ônibus. Confira no site oficial do GP."
-     ],
-     "dicas": [
-      "Arquibancadas perto de curvas lentas mostram mais ultrapassagens.",
-      "Confira se o ingresso vale para um dia ou para o fim de semana inteiro.",
-      "Leve protetor auricular."
-     ]
-    },
     {
      "nome": "FC Barcelona x Manchester City",
      "data": "2026-12-08",
@@ -408,27 +387,6 @@
    "catalogo_parceiro": "",
    "eventos": [
     {
-     "nome": "Formula 1 Abu Dhabi Grand Prix",
-     "data": "2026-12-06",
-     "data_texto": "Sunday, December 6, 2026",
-     "local": "Yas Marina Circuit",
-     "cidade": "Abu Dhabi",
-     "pais": "United Arab Emirates",
-     "competicao": "Formula 1",
-     "times": [],
-     "ingressos": "",
-     "guia": "https://mytickets.tours/en/events/gp-abu-dhabi-f1-2026-12-06/",
-     "como_chegar": [
-      "The circuit is on Yas Island, about 30 minutes by car from central Abu Dhabi.",
-      "Organizers usually run shuttle buses on race weekend. Check the official GP site."
-     ],
-     "dicas": [
-      "Grandstands near slow corners show more overtakes.",
-      "Check whether the ticket covers one day or the whole weekend.",
-      "Bring ear protection."
-     ]
-    },
-    {
      "nome": "FC Barcelona vs Manchester City",
      "data": "2026-12-08",
      "data_texto": "Tuesday, December 8, 2026",
@@ -809,27 +767,6 @@
   "es": {
    "catalogo_parceiro": "",
    "eventos": [
-    {
-     "nome": "GP de Abu Dabi de Fórmula 1",
-     "data": "2026-12-06",
-     "data_texto": "domingo, 6 de diciembre de 2026",
-     "local": "Yas Marina Circuit",
-     "cidade": "Abu Dabi",
-     "pais": "Emiratos Árabes Unidos",
-     "competicao": "Formula 1",
-     "times": [],
-     "ingressos": "",
-     "guia": "https://mytickets.tours/es/eventos/gp-abu-dhabi-f1-2026-12-06/",
-     "como_chegar": [
-      "El circuito está en la isla Yas, a unos 30 minutos en coche del centro de Abu Dabi.",
-      "El fin de semana de carrera la organización suele ofrecer autobuses. Consulta la web oficial del GP."
-     ],
-     "dicas": [
-      "Las tribunas cerca de curvas lentas muestran más adelantamientos.",
-      "Comprueba si la entrada vale para un día o para todo el fin de semana.",
-      "Lleva protección para los oídos."
-     ]
-    },
     {
      "nome": "FC Barcelona vs Manchester City",
      "data": "2026-12-08",

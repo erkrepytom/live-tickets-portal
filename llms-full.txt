@@ -13,15 +13,6 @@ Site languages: Portuguese (https://mytickets.tours/), English (https://myticket
 
 ## Events
 
-### Formula 1 Abu Dhabi Grand Prix
-
-- Date: Sunday, December 6, 2026, 14:00 local time
-- Venue: Yas Marina Circuit, Yas Island, Abu Dhabi, United Arab Emirates
-- Competition: Formula 1
-- About: The final round of the Formula 1 season, a race that starts at dusk and finishes under the Yas Marina floodlights.
-- Getting there: The circuit is on Yas Island, about 30 minutes by car from central Abu Dhabi. Organizers usually run shuttle buses on race weekend. Check the official GP site.
-- Guide pages: pt-BR https://mytickets.tours/eventos/gp-abu-dhabi-f1-2026-12-06/, en https://mytickets.tours/en/events/gp-abu-dhabi-f1-2026-12-06/, es https://mytickets.tours/es/eventos/gp-abu-dhabi-f1-2026-12-06/
-
 ### FC Barcelona vs Manchester City
 
 - Date: Tuesday, December 8, 2026, 21:00 local time
@@ -133,4 +124,4 @@ Site languages: Portuguese (https://mytickets.tours/), English (https://myticket
 - Affiliate disclosure and legal notice | MyTickets Tours: https://mytickets.tours/en/affiliate-disclosure/
 
 Contact: email@mytickets.tours. Editor: Everton Bras.
-Updated: 2026-12-06
+Updated: 2026-12-07

@@ -4,14 +4,6 @@ Catálogo completo do parceiro:
 
 ## Eventos com página
 
-### GP de Abu Dhabi de Fórmula 1
-- Data: domingo, 6 de dezembro de 2026
-- Local: Yas Marina Circuit, Abu Dhabi, Emirados Árabes Unidos (Formula 1)
-- Ingressos: 
-- Guia no site: https://mytickets.tours/eventos/gp-abu-dhabi-f1-2026-12-06/
-- O circuito fica na Ilha Yas, a cerca de 30 minutos de carro do centro de Abu Dhabi.
-- No fim de semana da corrida a organização costuma oferecer ônibus. Confira no site oficial do GP.
-
 ### FC Barcelona x Manchester City
 - Data: terça, 8 de dezembro de 2026
 - Local: Camp Nou, Barcelona, Espanha (UEFA Champions League)

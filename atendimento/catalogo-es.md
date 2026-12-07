@@ -4,14 +4,6 @@ Catálogo completo del socio:
 
 ## Eventos con página
 
-### GP de Abu Dabi de Fórmula 1
-- Fecha: domingo, 6 de diciembre de 2026
-- Recinto: Yas Marina Circuit, Abu Dabi, Emiratos Árabes Unidos (Formula 1)
-- Entradas: 
-- Guía en el sitio: https://mytickets.tours/es/eventos/gp-abu-dhabi-f1-2026-12-06/
-- El circuito está en la isla Yas, a unos 30 minutos en coche del centro de Abu Dabi.
-- El fin de semana de carrera la organización suele ofrecer autobuses. Consulta la web oficial del GP.
-
 ### FC Barcelona vs Manchester City
 - Fecha: martes, 8 de diciembre de 2026
 - Recinto: Camp Nou, Barcelona, España (UEFA Champions League)

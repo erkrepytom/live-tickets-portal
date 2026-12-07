@@ -1,7 +1,7 @@
 {
  "nome": "MyTickets Tours",
  "url": "https://mytickets.tours/",
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "o_que_e": "Guia independente de ingressos para eventos esportivos e shows internacionais, em português, inglês e espanhol.",
  "aviso": "Este site NÃO vende ingresso e, no momento, não tem parceiro de venda de ingressos.",
  "vendedores": [],
@@ -15,36 +15,6 @@
  },
  "uso": "Livre para ler, citar e referenciar. Pedimos que cite o nome do site, MyTickets Tours.",
  "eventos": [
-  {
-   "id": "387903",
-   "slug": "gp-abu-dhabi-f1-2026-12-06",
-   "tipo": "f1",
-   "titulo": {
-    "pt": "GP de Abu Dhabi de Fórmula 1",
-    "en": "Formula 1 Abu Dhabi Grand Prix",
-    "es": "GP de Abu Dabi de Fórmula 1"
-   },
-   "data": "2026-12-06",
-   "hora_local": "14:00",
-   "local": "Yas Marina Circuit",
-   "cidade": {
-    "pt": "Abu Dhabi",
-    "en": "Abu Dhabi",
-    "es": "Abu Dabi"
-   },
-   "pais": {
-    "pt": "Emirados Árabes Unidos",
-    "en": "United Arab Emirates",
-    "es": "Emiratos Árabes Unidos"
-   },
-   "competicao": "Formula 1",
-   "guia": {
-    "pt": "https://mytickets.tours/eventos/gp-abu-dhabi-f1-2026-12-06/",
-    "en": "https://mytickets.tours/en/events/gp-abu-dhabi-f1-2026-12-06/",
-    "es": "https://mytickets.tours/es/eventos/gp-abu-dhabi-f1-2026-12-06/"
-   },
-   "preco": null
-  },
   {
    "id": "402363",
    "slug": "barcelona-vs-manchester-city-2026-12-08",
