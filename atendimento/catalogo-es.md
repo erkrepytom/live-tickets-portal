@@ -4,14 +4,6 @@ Catálogo completo del socio:
 
 ## Eventos con página
 
-### FC Barcelona vs Manchester City
-- Fecha: martes, 8 de diciembre de 2026
-- Recinto: Camp Nou, Barcelona, España (UEFA Champions League)
-- Entradas: 
-- Guía en el sitio: https://mytickets.tours/es/eventos/barcelona-vs-manchester-city-2026-12-08/
-- Metro L3, estaciones Les Corts y Palau Reial, o L5, estaciones Collblanc y Badal.
-- La Champions se juega entre semana por la noche. Reserva el hotel cerca de una línea de metro.
-
 ### Los Angeles Lakers vs Boston Celtics
 - Fecha: jueves, 7 de enero de 2027
 - Recinto: Crypto.com Arena, Los Ángeles, EE. UU. (NBA)

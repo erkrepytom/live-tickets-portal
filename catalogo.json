@@ -1,7 +1,7 @@
 {
  "nome": "MyTickets Tours",
  "url": "https://mytickets.tours/",
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "o_que_e": "Guia independente de ingressos para eventos esportivos e shows internacionais, em português, inglês e espanhol.",
  "aviso": "Este site NÃO vende ingresso e, no momento, não tem parceiro de venda de ingressos.",
  "vendedores": [],
@@ -15,36 +15,6 @@
  },
  "uso": "Livre para ler, citar e referenciar. Pedimos que cite o nome do site, MyTickets Tours.",
  "eventos": [
-  {
-   "id": "402363",
-   "slug": "barcelona-vs-manchester-city-2026-12-08",
-   "tipo": "football",
-   "titulo": {
-    "pt": "FC Barcelona x Manchester City",
-    "en": "FC Barcelona vs Manchester City",
-    "es": "FC Barcelona vs Manchester City"
-   },
-   "data": "2026-12-08",
-   "hora_local": "21:00",
-   "local": "Camp Nou",
-   "cidade": {
-    "pt": "Barcelona",
-    "en": "Barcelona",
-    "es": "Barcelona"
-   },
-   "pais": {
-    "pt": "Espanha",
-    "en": "Spain",
-    "es": "España"
-   },
-   "competicao": "UEFA Champions League",
-   "guia": {
-    "pt": "https://mytickets.tours/eventos/barcelona-vs-manchester-city-2026-12-08/",
-    "en": "https://mytickets.tours/en/events/barcelona-vs-manchester-city-2026-12-08/",
-    "es": "https://mytickets.tours/es/eventos/barcelona-vs-manchester-city-2026-12-08/"
-   },
-   "preco": null
-  },
   {
    "id": "G5eYZ_8SehOUf",
    "slug": "lakers-vs-celtics-2027-01-07",

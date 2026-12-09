@@ -1,103 +1,91 @@
 {
  "": {
-  "h": "09b53e5d6ec87c9f",
-  "d": "2026-12-08"
+  "h": "3c96e6fa545bf5c7",
+  "d": "2026-12-09"
  },
  "afiliados-e-aviso-legal/": {
   "h": "69d38420023429f5",
   "d": "2026-11-06"
  },
  "alertas-de-golpe/": {
-  "h": "1add7111a025b30e",
-  "d": "2026-12-07"
+  "h": "75f367086c2c838f",
+  "d": "2026-12-09"
  },
  "alertas-de-golpe/cinco-golpes-comuns-em-shows-e-finais/": {
-  "h": "100fdec926864fd5",
-  "d": "2026-12-07"
+  "h": "cb361653587aa44e",
+  "d": "2026-12-09"
  },
  "alertas-de-golpe/como-reconhecer-um-site-falso-de-ingressos/": {
-  "h": "960fcc7aef08000b",
-  "d": "2026-12-07"
+  "h": "0c795880d37a6bcb",
+  "d": "2026-12-09"
  },
  "basquete/": {
-  "h": "b67efee592d20627",
-  "d": "2026-11-14"
+  "h": "e87d0bb6801ba5c8",
+  "d": "2026-12-09"
  },
  "cidades/sao-paulo/": {
-  "h": "42cbfde3c1cdd9bb",
-  "d": "2026-11-14"
+  "h": "1160641810b08c17",
+  "d": "2026-12-09"
  },
  "como-funciona/": {
   "h": "87e0ce5c5e16a4c9",
   "d": "2026-11-06"
  },
  "competicoes/nba/": {
-  "h": "efff26f1d427c42c",
-  "d": "2026-11-14"
- },
- "competicoes/uefa-champions-league/": {
-  "h": "3cbcccb7f1ba9088",
-  "d": "2026-11-14"
+  "h": "36bbb47a69c1bc63",
+  "d": "2026-12-09"
  },
  "en/": {
-  "h": "2e3af8bfdf87d167",
-  "d": "2026-12-08"
+  "h": "3d57d2aa63a39309",
+  "d": "2026-12-09"
  },
  "en/affiliate-disclosure/": {
   "h": "999e7aa6d2219b3c",
   "d": "2026-11-06"
  },
  "en/basketball/": {
-  "h": "8b1a34bcb02baad6",
-  "d": "2026-11-14"
+  "h": "65c7703c3660f104",
+  "d": "2026-12-09"
  },
  "en/cities/sao-paulo/": {
-  "h": "84f80fe4e658d4d9",
-  "d": "2026-11-14"
+  "h": "0de6c62151c6d5ec",
+  "d": "2026-12-09"
  },
  "en/competitions/nba/": {
-  "h": "67eb1c66f9ed05f1",
-  "d": "2026-11-14"
- },
- "en/competitions/uefa-champions-league/": {
-  "h": "96f84a5964dba5e1",
-  "d": "2026-11-14"
+  "h": "468026d1bb74c908",
+  "d": "2026-12-09"
  },
  "en/concerts/": {
-  "h": "f828829f9863bd1d",
-  "d": "2026-11-14"
- },
- "en/events/barcelona-vs-manchester-city-2026-12-08/": {
-  "h": "3e43315b767dbf48",
-  "d": "2026-12-07"
+  "h": "cd4c8c84a353c771",
+  "d": "2026-12-09"
  },
  "en/events/celine-dion-paris-2027-05-14/": {
   "h": "1635ba624fd37a7d",
   "d": "2026-11-14"
  },
  "en/events/final-australian-open-2027-01-31/": {
-  "h": "ea4da8621dfce4fe",
-  "d": "2026-12-07"
+  "h": "5072e9dbb9092d24",
+  "d": "2026-12-09"
  },
  "en/events/final-champions-league-2027-06-05/": {
-  "h": "7841097726a0fdb7",
-  "d": "2026-12-07"
+  "h": "5bc965c860d7986f",
+  "d": "2026-12-09"
  },
  "en/events/foo-fighters-sao-paulo-2027-02-20/": {
   "h": "d7b67e090763dcdf",
   "d": "2026-11-06"
  },
  "en/events/knicks-vs-nuggets-2027-01-11/": {
-  "h": "80293fb3984d2c3e",
-  "d": "2026-12-07"
+  "h": "d325027f8e417a27",
+  "d": "2026-12-09"
  },
  "en/events/lakers-vs-celtics-2027-01-07/": {
-  "h": "ecfcfc1689dc23bc",
-  "d": "2026-12-07"
+  "h": "493fce50bfd9878c",
+  "d": "2026-12-09"
  },
  "en/events/nba-manchester-pelicans-vs-spurs-2027-01-17/": {
-  "h": "6e99e8472efc1be8",
-  "d": "2026-12-07"
+  "h": "850b225df1785c2e",
+  "d": "2026-12-09"
  },
  "en/events/u2-cidade-do-mexico-2027-02-23/": {
   "h": "8d07f3b5848f7104",
@@ -107,17 +95,13 @@
   "h": "e560ae6c39aedce7",
   "d": "2026-11-06"
  },
- "en/football/": {
-  "h": "9e7f01ce4833ae06",
-  "d": "2026-11-18"
- },
  "en/guides/barcelona-tickets-camp-nou/": {
-  "h": "15c3e5d9c98bbbdc",
-  "d": "2026-11-06"
+  "h": "63e68e81884b2c89",
+  "d": "2026-12-09"
  },
  "en/guides/buy-tickets-europe-safely/": {
-  "h": "d7ef0810b292530c",
-  "d": "2026-12-07"
+  "h": "d804b9dbc4b3225b",
+  "d": "2026-12-09"
  },
  "en/how-it-works/": {
   "h": "128b7dd1dad20e5a",
@@ -128,96 +112,88 @@
   "d": "2026-11-06"
  },
  "en/scam-alerts/": {
-  "h": "5a9b107155cbf745",
-  "d": "2026-12-07"
+  "h": "35cc5ab4ec6971d3",
+  "d": "2026-12-09"
  },
  "en/scam-alerts/five-common-scams-at-concerts-and-finals/": {
-  "h": "817978188545b7a5",
-  "d": "2026-12-07"
+  "h": "cf41244814ce94e4",
+  "d": "2026-12-09"
  },
  "en/scam-alerts/how-to-spot-a-fake-ticket-site/": {
-  "h": "e4c90c3cca85370d",
-  "d": "2026-12-07"
+  "h": "2d5442a76d4ff274",
+  "d": "2026-12-09"
  },
  "en/videos/": {
-  "h": "537c6f30afc5aa33",
-  "d": "2026-11-18"
+  "h": "6fee27f198925f5d",
+  "d": "2026-12-09"
  },
  "es/": {
-  "h": "51b40a620512a1d3",
-  "d": "2026-12-08"
+  "h": "32ddf24cd3fde9d2",
+  "d": "2026-12-09"
  },
  "es/afiliados-y-aviso-legal/": {
   "h": "b9573637d2c09d65",
   "d": "2026-11-06"
  },
  "es/alertas-de-estafas/": {
-  "h": "22acd8ca028b730c",
-  "d": "2026-12-07"
+  "h": "3aaa766fb2ce3758",
+  "d": "2026-12-09"
  },
  "es/alertas-de-estafas/cinco-estafas-comunes-en-conciertos-y-finales/": {
-  "h": "6035fab0d94848b0",
-  "d": "2026-12-07"
+  "h": "8482f8410612c670",
+  "d": "2026-12-09"
  },
  "es/alertas-de-estafas/como-reconocer-un-sitio-falso-de-entradas/": {
-  "h": "8db3ffb3e174dde5",
-  "d": "2026-12-07"
+  "h": "502c1848cc6d8ffd",
+  "d": "2026-12-09"
  },
  "es/baloncesto/": {
-  "h": "33a7dbcbaf0b7928",
-  "d": "2026-11-14"
+  "h": "0ddbeca900e21ef5",
+  "d": "2026-12-09"
  },
  "es/ciudades/sao-paulo/": {
-  "h": "13f0840dfc5f478f",
-  "d": "2026-11-14"
+  "h": "bc865b8d0920f485",
+  "d": "2026-12-09"
  },
  "es/como-funciona/": {
   "h": "681ba47a11f2e19a",
   "d": "2026-11-06"
  },
  "es/competiciones/nba/": {
-  "h": "58ec3b7b6c621e0d",
-  "d": "2026-11-14"
- },
- "es/competiciones/uefa-champions-league/": {
-  "h": "e3689983269b7bf8",
-  "d": "2026-11-14"
+  "h": "e969214fc6078940",
+  "d": "2026-12-09"
  },
  "es/conciertos/": {
-  "h": "76315231880d5c16",
-  "d": "2026-11-14"
- },
- "es/eventos/barcelona-vs-manchester-city-2026-12-08/": {
-  "h": "108744d998663f7a",
-  "d": "2026-12-07"
+  "h": "d6aeaf9d7929f22b",
+  "d": "2026-12-09"
  },
  "es/eventos/celine-dion-paris-2027-05-14/": {
   "h": "8fbebc16093e4aba",
   "d": "2026-11-14"
  },
  "es/eventos/final-australian-open-2027-01-31/": {
-  "h": "2fe37033105a386a",
-  "d": "2026-12-07"
+  "h": "d2c94a9428ad1a61",
+  "d": "2026-12-09"
  },
  "es/eventos/final-champions-league-2027-06-05/": {
-  "h": "8af9451a958e04d9",
-  "d": "2026-12-07"
+  "h": "9acf3a058f57abaf",
+  "d": "2026-12-09"
  },
  "es/eventos/foo-fighters-sao-paulo-2027-02-20/": {
   "h": "93b86b97e15677f6",
   "d": "2026-11-06"
  },
  "es/eventos/knicks-vs-nuggets-2027-01-11/": {
-  "h": "07c88838e4c52b28",
-  "d": "2026-12-07"
+  "h": "c5213b1dd7f92f14",
+  "d": "2026-12-09"
  },
  "es/eventos/lakers-vs-celtics-2027-01-07/": {
-  "h": "b19e8cec4fca8b8a",
-  "d": "2026-12-07"
+  "h": "a279daf7110f3624",
+  "d": "2026-12-09"
  },
  "es/eventos/nba-manchester-pelicans-vs-spurs-2027-01-17/": {
-  "h": "4c91defdc25c6a31",
-  "d": "2026-12-07"
+  "h": "8737d21dca57a5ee",
+  "d": "2026-12-09"
  },
  "es/eventos/u2-cidade-do-mexico-2027-02-23/": {
   "h": "bc375a94b5c1247d",
@@ -227,57 +203,49 @@
   "h": "28216bf7e1e93354",
   "d": "2026-11-06"
  },
- "es/futbol/": {
-  "h": "a287425dc33ccf6e",
-  "d": "2026-11-18"
- },
  "es/guias/comprar-entradas-europa-sin-riesgo/": {
-  "h": "d1b76121419444e4",
-  "d": "2026-12-07"
+  "h": "85ca08dfe5dc5498",
+  "d": "2026-12-09"
  },
  "es/guias/entradas-barcelona-camp-nou/": {
-  "h": "40e5717181afb347",
-  "d": "2026-11-06"
+  "h": "979183905b575e18",
+  "d": "2026-12-09"
  },
  "es/privacidad/": {
   "h": "554d9ea6eaa22e4b",
   "d": "2026-11-06"
  },
  "es/videos/": {
-  "h": "777cd9e064adc98e",
-  "d": "2026-11-18"
- },
- "eventos/barcelona-vs-manchester-city-2026-12-08/": {
-  "h": "a42c7c2f7eec10ac",
-  "d": "2026-12-07"
+  "h": "14c9fe0300ba6d5e",
+  "d": "2026-12-09"
  },
  "eventos/celine-dion-paris-2027-05-14/": {
   "h": "99263107c5581890",
   "d": "2026-11-14"
  },
  "eventos/final-australian-open-2027-01-31/": {
-  "h": "4d4c9ea84bf83d73",
-  "d": "2026-12-07"
+  "h": "bcb17bc4fc72e0d0",
+  "d": "2026-12-09"
  },
  "eventos/final-champions-league-2027-06-05/": {
-  "h": "50578208fe05247f",
-  "d": "2026-12-07"
+  "h": "62794e9c3b2e918a",
+  "d": "2026-12-09"
  },
  "eventos/foo-fighters-sao-paulo-2027-02-20/": {
   "h": "5ddc15581eea8320",
   "d": "2026-11-06"
  },
  "eventos/knicks-vs-nuggets-2027-01-11/": {
-  "h": "ea48570ef81e3187",
-  "d": "2026-12-07"
+  "h": "ae5f4a10f9f1f676",
+  "d": "2026-12-09"
  },
  "eventos/lakers-vs-celtics-2027-01-07/": {
-  "h": "49d6d6a5b1fb75d2",
-  "d": "2026-12-07"
+  "h": "67f9adea479efcd3",
+  "d": "2026-12-09"
  },
  "eventos/nba-manchester-pelicans-vs-spurs-2027-01-17/": {
-  "h": "3ae933388f2c9fc5",
-  "d": "2026-12-07"
+  "h": "34fb80fb2f2f1a4a",
+  "d": "2026-12-09"
  },
  "eventos/u2-cidade-do-mexico-2027-02-23/": {
   "h": "a01ef64ca68358e1",
@@ -287,28 +255,24 @@
   "h": "75e0d2c6ba84af85",
   "d": "2026-11-06"
  },
- "futebol/": {
-  "h": "377787fabd34f6f5",
-  "d": "2026-11-18"
- },
  "guias/comprar-ingressos-europa-sem-risco/": {
-  "h": "5a4e9a5913f188a8",
-  "d": "2026-12-07"
+  "h": "67802b163ac37372",
+  "d": "2026-12-09"
  },
  "guias/ingresso-barcelona-camp-nou/": {
-  "h": "0b51b7fb56e00e02",
-  "d": "2026-11-06"
+  "h": "078459d79dac4e2a",
+  "d": "2026-12-09"
  },
  "privacidade/": {
   "h": "76bfcbd18865107b",
   "d": "2026-11-06"
  },
  "shows/": {
-  "h": "71c5190d9b936006",
-  "d": "2026-11-14"
+  "h": "41a6e198fe91ae5d",
+  "d": "2026-12-09"
  },
  "videos/": {
-  "h": "00a7abba5980b95a",
-  "d": "2026-11-18"
+  "h": "c3bb3ac0cadd399a",
+  "d": "2026-12-09"
  }
 }

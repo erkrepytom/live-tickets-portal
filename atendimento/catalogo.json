@@ -1,34 +1,10 @@
 {
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "afiliado": "",
  "idiomas": {
   "pt": {
    "catalogo_parceiro": "",
    "eventos": [
-    {
-     "nome": "FC Barcelona x Manchester City",
-     "data": "2026-12-08",
-     "data_texto": "terça, 8 de dezembro de 2026",
-     "local": "Camp Nou",
-     "cidade": "Barcelona",
-     "pais": "Espanha",
-     "competicao": "UEFA Champions League",
-     "times": [
-      "FC Barcelona",
-      "Manchester City"
-     ],
-     "ingressos": "",
-     "guia": "https://mytickets.tours/eventos/barcelona-vs-manchester-city-2026-12-08/",
-     "como_chegar": [
-      "Metrô L3, estações Les Corts e Palau Reial, ou L5, estações Collblanc e Badal.",
-      "Jogos de Champions são à noite em dia útil. Reserve o hotel perto de uma linha de metrô."
-     ],
-     "dicas": [
-      "Setores laterais dão a melhor visão do campo inteiro.",
-      "Setores altos costumam ter o menor preço.",
-      "Em grupo, compre os lugares no mesmo pedido para sentarem juntos."
-     ]
-    },
     {
      "nome": "Los Angeles Lakers x Boston Celtics",
      "data": "2027-01-07",
@@ -387,30 +363,6 @@
    "catalogo_parceiro": "",
    "eventos": [
     {
-     "nome": "FC Barcelona vs Manchester City",
-     "data": "2026-12-08",
-     "data_texto": "Tuesday, December 8, 2026",
-     "local": "Camp Nou",
-     "cidade": "Barcelona",
-     "pais": "Spain",
-     "competicao": "UEFA Champions League",
-     "times": [
-      "FC Barcelona",
-      "Manchester City"
-     ],
-     "ingressos": "",
-     "guia": "https://mytickets.tours/en/events/barcelona-vs-manchester-city-2026-12-08/",
-     "como_chegar": [
-      "Metro L3 to Les Corts or Palau Reial, or L5 to Collblanc or Badal.",
-      "Champions League games are on weeknights. Book a hotel near a metro line."
-     ],
-     "dicas": [
-      "Side sections give the best view of the whole pitch.",
-      "Upper tiers are usually the cheapest.",
-      "For a group, buy all seats in one order so you sit together."
-     ]
-    },
-    {
      "nome": "Los Angeles Lakers vs Boston Celtics",
      "data": "2027-01-07",
      "data_texto": "Thursday, January 7, 2027",
@@ -767,30 +719,6 @@
   "es": {
    "catalogo_parceiro": "",
    "eventos": [
-    {
-     "nome": "FC Barcelona vs Manchester City",
-     "data": "2026-12-08",
-     "data_texto": "martes, 8 de diciembre de 2026",
-     "local": "Camp Nou",
-     "cidade": "Barcelona",
-     "pais": "España",
-     "competicao": "UEFA Champions League",
-     "times": [
-      "FC Barcelona",
-      "Manchester City"
-     ],
-     "ingressos": "",
-     "guia": "https://mytickets.tours/es/eventos/barcelona-vs-manchester-city-2026-12-08/",
-     "como_chegar": [
-      "Metro L3, estaciones Les Corts y Palau Reial, o L5, estaciones Collblanc y Badal.",
-      "La Champions se juega entre semana por la noche. Reserva el hotel cerca de una línea de metro."
-     ],
-     "dicas": [
-      "Los laterales dan la mejor vista de todo el campo.",
-      "Los sectores altos suelen ser los más baratos.",
-      "En grupo, compra todos los asientos en el mismo pedido para sentarse juntos."
-     ]
-    },
     {
      "nome": "Los Angeles Lakers vs Boston Celtics",
      "data": "2027-01-07",

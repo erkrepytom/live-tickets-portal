@@ -13,16 +13,6 @@ Site languages: Portuguese (https://mytickets.tours/), English (https://myticket
 
 ## Events
 
-### FC Barcelona vs Manchester City
-
-- Date: Tuesday, December 8, 2026, 21:00 local time
-- Venue: Camp Nou, C. d'Arístides Maillol, 12, Barcelona, Spain
-- Competition: UEFA Champions League
-- Teams: FC Barcelona vs Manchester City
-- About: Champions League night at Camp Nou: Barcelona host Manchester City.
-- Getting there: Metro L3 to Les Corts or Palau Reial, or L5 to Collblanc or Badal. Champions League games are on weeknights. Book a hotel near a metro line.
-- Guide pages: pt-BR https://mytickets.tours/eventos/barcelona-vs-manchester-city-2026-12-08/, en https://mytickets.tours/en/events/barcelona-vs-manchester-city-2026-12-08/, es https://mytickets.tours/es/eventos/barcelona-vs-manchester-city-2026-12-08/
-
 ### Los Angeles Lakers vs Boston Celtics
 
 - Date: Thursday, January 7, 2027, 19:00 local time
@@ -111,9 +101,7 @@ Site languages: Portuguese (https://mytickets.tours/), English (https://myticket
 
 - NBA and basketball tickets 2027: https://mytickets.tours/en/basketball/ (3 events)
 - International concerts tickets 2027: https://mytickets.tours/en/concerts/ (4 events)
-- Football tickets 2026/2027: https://mytickets.tours/en/football/ (2 events)
 - NBA tickets 2027: https://mytickets.tours/en/competitions/nba/ (3 events)
-- UEFA Champions League tickets 2026/2027: https://mytickets.tours/en/competitions/uefa-champions-league/ (2 events)
 - Tickets in São Paulo: https://mytickets.tours/en/cities/sao-paulo/ (2 events)
 
 ## Safety and trust
@@ -124,4 +112,4 @@ Site languages: Portuguese (https://mytickets.tours/), English (https://myticket
 - Affiliate disclosure and legal notice | MyTickets Tours: https://mytickets.tours/en/affiliate-disclosure/
 
 Contact: email@mytickets.tours. Editor: Everton Bras.
-Updated: 2026-12-08
+Updated: 2026-12-09
