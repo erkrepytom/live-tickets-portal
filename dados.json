@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T02:44:59+00:00",
+ "atualizado": "2026-12-09T16:59:55+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Atlético-MG oficializa saída de Paulo Bracks do departamento de futebol",
-     "u": "https://www.gazetaesportiva.com/times/atletico-mg/atletico-mg-oficializa-saida-de-paulo-bracks-do-departamento-de-futebol/",
+     "t": "Saliba solta-se no futebol-ténis antes do duelo do Arsenal com o Real Madrid; confira o lance",
+     "u": "https://www.gazetaesportiva.com/times/arsenal/saliba-solta-se-no-futebol-tenis-antes-do-duelo-do-arsenal-com-o-real-madrid-confira-o-lance/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Raphinha é decisivo no final, e Barcelona vence o Manchester City",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/jogo/08-12-2026/barcelona-Manchestercity.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Resumo da Central: Arsenal reforça investida por jovem do Vasco, e Cruzeiro negocia com Cristiane",
-     "u": "https://ge.globo.com/futebol/central-do-mercado/noticia/2026/12/08/resumo-da-central-arsenal-intensifica-investida-por-jovem-do-vasco-e-cruzeiro-negocia-com-cristiane.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Possível rival do Palmeiras, PSG empata e perde chance de liderar a Champions",
-     "u": "https://www.gazetaesportiva.com/campeonatos/champions-league/psg-empata-aston-villa-champions-copa-intercontinental/",
+     "t": "Destaque do Fluminense, Martinelli desperta interesse de equipes da Inglaterra e Itália",
+     "u": "https://www.gazetaesportiva.com/times/fluminense/martinelli-fluminense-interesse-cinco-clubes-europeus/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Torcida do Flamengo elege gol de Pedro contra o Fluminense como o mais bonito de 2026; veja votação",
+     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/09/torcida-do-flamengo-elege-gol-de-pedro-contra-o-fluminense-como-o-mais-bonito-de-2026-veja-votacao.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Vasco negocia com Charly Alcaraz, ex-Flamengo",
+     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/09/vasco-negocia-com-charly-alcaraz-ex-flamengo.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "What to watch in UEFA Champions League on Wednesday: Arsenal vs. Real Madrid, Como back in action, more",
-     "u": "https://www.cbssports.com/soccer/news/what-to-watch-in-uefa-champions-league-on-wednesday-arsenal-vs-real-madrid-como-back-in-action-more/",
+     "t": "Arsenal vs. Real Madrid prediction, how to watch, live stream: Champions League prediction, odds, lineups",
+     "u": "https://www.cbssports.com/soccer/news/arsenal-vs-real-madrid-prediction-how-to-watch-live-stream-champions-league-prediction-odds-lineups/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Manchester City reminded of Rodri's excellence in Champions League loss to Barcelona",
-     "u": "https://www.cbssports.com/soccer/news/manchester-city-reminded-of-rodris-excellence-in-champions-league-loss-to-barcelona/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Celtics advance to NBA Cup Finals with big win over Hawks",
-     "u": "https://sports.yahoo.com/nba/articles/celtics-advance-nba-cup-finals-023118646.html",
+     "t": "NFL’s Super Bowl LXI announcement during MNF has MAGA raging: ‘I won’t watch’",
+     "u": "https://sports.yahoo.com/nfl/articles/nfl-super-bowl-lxi-announcement-104217074.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Bruins vs. Panthers Score, Live Updates, Highlights From NHL Game",
-     "u": "https://sports.yahoo.com/nhl/articles/bruins-vs-panthers-score-live-230001857.html",
+     "t": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+     "u": "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Fantasy Football Playoff Preview: Passing game schedule breakdown and analysis",
+     "u": "https://sports.yahoo.com/fantasy/article/fantasy-football-playoff-preview-passing-game-schedule-breakdown-and-analysis-165457537.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Mourinho e o Arsenal-Real Madrid: «São sete anos de Arteta no Arsenal contra cinco meses nossos»",
-     "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/mourinho-e-o-arsenal-real-madrid-sao-sete-anos-de-arteta-no-arsenal-contra-cinco-meses-nossos",
-     "f": "Record",
-     "alta": false
+     "t": "Sporting eliminado na Youth League",
+     "u": "https://www.abola.pt/noticias/sporting-eliminado-na-youth-league-2026120915541377758",
+     "f": "A Bola",
+     "alta": true
     },
     {
-     "t": "Neemias Queta em ação: siga o Atlanta Hawks-Boston Celtics, em direto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-em-acao-siga-o-atlanta-hawks-boston-celtics-em-direto",
+     "t": "Sporting morre na praia e cai na fase de liga da Youth League",
+     "u": "https://www.record.pt/internacional/competicoes-de-clubes/liga-jovem-da-uefa/detalhe/sporting-morre-na-praia-e-cai-na-fase-de-liga-da-youth-league",
      "f": "Record",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "A «Gabri dependência», o Liverpool pós-Klopp e o tabu em Inglaterra: tudo o que disse Francesco Farioli",
-     "u": "https://www.abola.pt/noticias/a-gabri-dependencia-o-liverpool-pos-klopp-e-o-tabu-em-inglaterra-tudo-o-que-disse-francesco-farioli-2026120819560677715",
+     "t": "Sporting com cartada decisiva na Champions",
+     "u": "https://www.abola.pt/noticias/sporting-com-cartada-decisiva-na-champions-2026120915265899115",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "FC Porto com missão difícil: será desta que quebra a maldição em Inglaterra?",
-     "u": "https://www.abola.pt/noticias/fc-porto-com-missao-dificil-sera-desta-que-quebra-a-maldicao-em-inglaterra-2026120614185233308",
-     "f": "A Bola",
+     "t": "Susana Santos: «A tecnologia é importante, mas fundamental é o treino. Sem ele não há resultados»",
+     "u": "https://www.record.pt/modalidades/atletismo/detalhe/susana-santos-a-tecnologia-e-importante-mas-fundamental-e-o-treino-sem-ele-nao-ha-resultados",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -125,8 +125,8 @@
      "alta": false
     },
     {
-     "t": "Maresca: \"El Barça es candidato a ganar la Champions, un equipazo\"",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260806/maresca-barca-candidato-ganar-champions-equipazo.html",
+     "t": "Arsenal - Real Madrid: Prueba de nivel en el Emirates",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -147,14 +147,14 @@
    },
    "noticias": [
     {
-     "t": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+     "t": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "New York Knicks owner James Dolan presents Donald Trump NBA championship ring",
-     "u": "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan",
+     "t": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+     "u": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
      "f": "The Guardian",
      "alta": false
     },
@@ -165,9 +165,9 @@
      "alta": false
     },
     {
-     "t": "Raphinha fires Barcelona to statement victory over Man City",
-     "u": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
-     "f": "Sky Sports",
+     "t": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,14 +181,8 @@
    },
    "noticias": [
     {
-     "t": "Borussia Dortmund vs. Inter, por la Champions League: hora, cómo ver y posibles formaciones",
-     "u": "https://www.ole.com.ar/futbol-internacional/champions/borussia-dortmund-vs-inter-lautaro-martinez-champions-league-hora-ver-tv-online_0_EfvXGzY5bi.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "El Manchester City de Enzo Fernández cayó 2-1 en su visita al Barcelona por la Champions League: la agenda completa",
-     "u": "https://www.infobae.com/deportes/2026/12/08/el-manchester-city-de-enzo-fernandez-ante-barcelona-sera-uno-de-los-partidos-estelares-en-el-cierre-del-ano-de-la-champions-league-la-agenda-completa/",
+     "t": "El insólito choque del micro del Real Madrid contra un hotel antes del partido con Arsenal por la Champions League",
+     "u": "https://www.infobae.com/deportes/2026/12/09/el-insolito-choque-del-micro-del-real-madrid-contra-un-hotel-antes-del-partido-con-arsenal-por-la-champions-league/",
      "f": "Infobae",
      "alta": false
     },
@@ -199,8 +193,14 @@
      "alta": false
     },
     {
-     "t": "Dos jugadores del Chelsea llevaron 12 mujeres a un hotel e intervino la policía",
-     "u": "https://www.ole.com.ar/futbol-internacional/colepalmer-morganrogers-chelsea-londres-premierleague-policia_0_XHXBaZ0iBb.html",
+     "t": "Todo sobre el mercado de Boca: Flores, Di Lollo, Jagger, Delgado y las necesidades del Vasco",
+     "u": "https://www.ole.com.ar/boca-juniors/rodolfoarruabarrena-juanromanriquelme-lautarodilollo-mercadodepases-leonelflores-miltondelgado-leandroparedes-boca_0_N5DuNV3ngb.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Una tarde de fútbol con Riquelme, Arruabarrena y los primeros pasos del Boca 2027",
+     "u": "https://www.ole.com.ar/boca-juniors/torneoproyeccion-vascoarruabarrena-juanromanriquelme-bocapredio-talleres-amrmokhtar-diegomarkic_0_bAdVOpRz3k.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "McLaren demande un réexamen de la pénalité infligée à Lando Norris après le Grand Prix d'Abu Dhabi",
-     "u": "https://www.lequipe.fr/Formule-1/Actualites/Mclaren-demande-un-reexamen-de-la-penalite-infligee-a-lando-norris-apres-le-grand-prix-d-abu-dhabi/1749477#at_medium=RSS_feeds",
+     "t": "Dylan Harper et Keldon Johnson incertains pour la finale de NBA Cup face aux Celtics",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Dylan-harper-et-keldon-johnson-incertains-pour-la-finale-de-nba-cup-face-aux-celtics/1749559#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Manchester United et Leipzig dos à dos en Ligue des champions",
-     "u": "https://www.lequipe.fr/Football/Actualites/Manchester-united-et-leipzig-dos-a-dos-en-ligue-des-champions/1749448#at_medium=RSS_feeds",
+     "t": "La Ligue 1 de retour sur beIN Sports : combien ça va coûter ?",
+     "u": "https://www.lequipe.fr/Football/Video/Ligue-1-la-ligue-1-de-retour-sur-bein-sports-combien-ca-va-couter/20247312#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,24 +253,24 @@
  ],
  "destaques": [
   {
-   "t": "Atlético-MG oficializa saída de Paulo Bracks do departamento de futebol",
-   "u": "https://www.gazetaesportiva.com/times/atletico-mg/atletico-mg-oficializa-saida-de-paulo-bracks-do-departamento-de-futebol/",
+   "t": "Saliba solta-se no futebol-ténis antes do duelo do Arsenal com o Real Madrid; confira o lance",
+   "u": "https://www.gazetaesportiva.com/times/arsenal/saliba-solta-se-no-futebol-tenis-antes-do-duelo-do-arsenal-com-o-real-madrid-confira-o-lance/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "What to watch in UEFA Champions League on Wednesday: Arsenal vs. Real Madrid, Como back in action, more",
-   "u": "https://www.cbssports.com/soccer/news/what-to-watch-in-uefa-champions-league-on-wednesday-arsenal-vs-real-madrid-como-back-in-action-more/",
+   "t": "Arsenal vs. Real Madrid prediction, how to watch, live stream: Champions League prediction, odds, lineups",
+   "u": "https://www.cbssports.com/soccer/news/arsenal-vs-real-madrid-prediction-how-to-watch-live-stream-champions-league-prediction-odds-lineups/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Mourinho e o Arsenal-Real Madrid: «São sete anos de Arteta no Arsenal contra cinco meses nossos»",
-   "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/mourinho-e-o-arsenal-real-madrid-sao-sete-anos-de-arteta-no-arsenal-contra-cinco-meses-nossos",
-   "f": "Record",
-   "alta": false,
+   "t": "Sporting eliminado na Youth League",
+   "u": "https://www.abola.pt/noticias/sporting-eliminado-na-youth-league-2026120915541377758",
+   "f": "A Bola",
+   "alta": true,
    "pais": "PT"
   },
   {
@@ -281,16 +281,16 @@
    "pais": "ES"
   },
   {
-   "t": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-   "u": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+   "t": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+   "u": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
    "f": "BBC Sport",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Borussia Dortmund vs. Inter, por la Champions League: hora, cómo ver y posibles formaciones",
-   "u": "https://www.ole.com.ar/futbol-internacional/champions/borussia-dortmund-vs-inter-lautaro-martinez-champions-league-hora-ver-tv-online_0_EfvXGzY5bi.html",
-   "f": "Olé",
+   "t": "El insólito choque del micro del Real Madrid contra un hotel antes del partido con Arsenal por la Champions League",
+   "u": "https://www.infobae.com/deportes/2026/12/09/el-insolito-choque-del-micro-del-real-madrid-contra-un-hotel-antes-del-partido-con-arsenal-por-la-champions-league/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "McLaren demande un réexamen de la pénalité infligée à Lando Norris après le Grand Prix d'Abu Dhabi",
-   "u": "https://www.lequipe.fr/Formule-1/Actualites/Mclaren-demande-un-reexamen-de-la-penalite-infligee-a-lando-norris-apres-le-grand-prix-d-abu-dhabi/1749477#at_medium=RSS_feeds",
+   "t": "Dylan Harper et Keldon Johnson incertains pour la finale de NBA Cup face aux Celtics",
+   "u": "https://www.lequipe.fr/Basket/Actualites/Dylan-harper-et-keldon-johnson-incertains-pour-la-finale-de-nba-cup-face-aux-celtics/1749559#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
