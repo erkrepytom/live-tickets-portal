@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:59:55+00:00",
+ "atualizado": "2026-12-10T06:57:30+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,15 @@
    },
    "noticias": [
     {
-     "t": "Saliba solta-se no futebol-ténis antes do duelo do Arsenal com o Real Madrid; confira o lance",
-     "u": "https://www.gazetaesportiva.com/times/arsenal/saliba-solta-se-no-futebol-tenis-antes-do-duelo-do-arsenal-com-o-real-madrid-confira-o-lance/",
+     "t": "Com gol no fim, Dortmund vira sobre a Inter e entra no G8 da Champions",
+     "u": "https://www.gazetaesportiva.com/times/borussia-dortmund/com-gol-no-fim-dortmund-vira-sobre-a-inter-e-entra-no-g8-da-champions/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Destaque do Fluminense, Martinelli desperta interesse de equipes da Inglaterra e Itália",
-     "u": "https://www.gazetaesportiva.com/times/fluminense/martinelli-fluminense-interesse-cinco-clubes-europeus/",
+     "t": "Franca perde para time argentino na estreia da Champions League das Américas",
+     "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/franca-perde-para-time-argentino-na-estreia-da-champions-league-das-americas/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Torcida do Flamengo elege gol de Pedro contra o Fluminense como o mais bonito de 2026; veja votação",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/09/torcida-do-flamengo-elege-gol-de-pedro-contra-o-fluminense-como-o-mais-bonito-de-2026-veja-votacao.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Vasco negocia com Charly Alcaraz, ex-Flamengo",
-     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/09/vasco-negocia-com-charly-alcaraz-ex-flamengo.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +33,26 @@
    },
    "noticias": [
     {
-     "t": "Arsenal vs. Real Madrid prediction, how to watch, live stream: Champions League prediction, odds, lineups",
-     "u": "https://www.cbssports.com/soccer/news/arsenal-vs-real-madrid-prediction-how-to-watch-live-stream-champions-league-prediction-odds-lineups/",
+     "t": "Arsenal's new set piece mediocrity contributes to Real Madrid thrashing in Champions League",
+     "u": "https://www.cbssports.com/soccer/news/arsenals-new-set-piece-mediocrity-contributes-to-real-madrid-thrashing-in-champions-league/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NFL’s Super Bowl LXI announcement during MNF has MAGA raging: ‘I won’t watch’",
-     "u": "https://sports.yahoo.com/nfl/articles/nfl-super-bowl-lxi-announcement-104217074.html",
+     "t": "WATCH: Real Madrid star Kylian Mbappe scores stunning goal against Arsenal in Champions League",
+     "u": "https://www.cbssports.com/soccer/news/watch-real-madrid-star-kylian-mbappe-scores-stunning-goal-against-arsenal-in-champions-league/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "UEFA Champions League Matchday 6 Day Two: Three Key Takeaways As Arsenal’s Struggles Continue",
+     "u": "https://sports.yahoo.com/soccer/articles/uefa-champions-league-matchday-6-062643742.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
-     "u": "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Fantasy Football Playoff Preview: Passing game schedule breakdown and analysis",
-     "u": "https://sports.yahoo.com/fantasy/article/fantasy-football-playoff-preview-passing-game-schedule-breakdown-and-analysis-165457537.html",
+     "t": "'Too much of a mountain!' Viktor Gyokeres rues Real Madrid sucker punch and makes bold Champions League promise",
+     "u": "https://sports.yahoo.com/soccer/articles/too-much-mountain-viktor-gyokeres-064034534.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +67,26 @@
    },
    "noticias": [
     {
-     "t": "Sporting eliminado na Youth League",
-     "u": "https://www.abola.pt/noticias/sporting-eliminado-na-youth-league-2026120915541377758",
-     "f": "A Bola",
-     "alta": true
-    },
-    {
-     "t": "Sporting morre na praia e cai na fase de liga da Youth League",
-     "u": "https://www.record.pt/internacional/competicoes-de-clubes/liga-jovem-da-uefa/detalhe/sporting-morre-na-praia-e-cai-na-fase-de-liga-da-youth-league",
+     "t": "Gráfico interativo: os milhões que Sporting e FC Porto (e todos os outros clubes) já arrecadaram na Champions esta época",
+     "u": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/grafico-interativo-os-milhoes-que-sporting-e-fc-porto-ja-arrecadaram-na-liga-dos-campeoes-esta-epoca",
      "f": "Record",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Sporting com cartada decisiva na Champions",
-     "u": "https://www.abola.pt/noticias/sporting-com-cartada-decisiva-na-champions-2026120915265899115",
+     "t": "Barcelona recua e veta conferência de imprensa de Dani Alves em Camp Nou",
+     "u": "https://www.abola.pt/noticias/barcelona-recua-e-veta-conferencia-de-imprensa-de-dani-alves-em-camp-nou-2026120923260392139",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Susana Santos: «A tecnologia é importante, mas fundamental é o treino. Sem ele não há resultados»",
-     "u": "https://www.record.pt/modalidades/atletismo/detalhe/susana-santos-a-tecnologia-e-importante-mas-fundamental-e-o-treino-sem-ele-nao-ha-resultados",
+     "t": "Benfica e Sporting estão lá, mas vai ficar surpreendido com o melhor goleador mundial em 2026 (fotos)",
+     "u": "https://www.abola.pt/noticias/benfica-e-sporting-estao-la-mas-vai-ficar-surpreendido-com-o-melhor-goleador-mundial-em-2026-fotos-2026120821351531869",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "As notas dos jogadores do FC Porto frente ao Liverpool: apareceu Anfield no final do deserto",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/as-notas-dos-jogadores-do-fc-porto-frente-ao-liverpool-com-pepe-a-marcar-tudo-se-alinhou",
      "f": "Record",
      "alta": false
     }
@@ -119,14 +107,14 @@
      "alta": false
     },
     {
-     "t": "Así queda la clasificación de la Champions con el Barça ya líder provisional",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260734/asi-queda-clasificacion-champions.html",
+     "t": "La FIFA sólo hizo una exigencia al Barça para el Spotify Camp Nou de cara al Mundial-2030",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261018/fifa-hizo-exigencia-barca-mundial-2030-spotify-camp-nou.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Arsenal - Real Madrid: Prueba de nivel en el Emirates",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html",
+     "t": "2-4: El Real Madrid aleja los fantasmas ganando al Arsenal",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261206/real-madrid-aleja-fantasmas-ganando-arsenal.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -147,27 +135,27 @@
    },
    "noticias": [
     {
-     "t": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+     "t": "Arsenal handed Champions League lesson by rampant Real Madrid",
+     "u": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+     "u": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-     "u": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+     "t": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
+     "u": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
-     "u": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+     "t": "England forced into rethink as South Africa Test warm-up plans go awry",
+     "u": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
      "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,26 +169,26 @@
    },
    "noticias": [
     {
-     "t": "El insólito choque del micro del Real Madrid contra un hotel antes del partido con Arsenal por la Champions League",
-     "u": "https://www.infobae.com/deportes/2026/12/09/el-insolito-choque-del-micro-del-real-madrid-contra-un-hotel-antes-del-partido-con-arsenal-por-la-champions-league/",
+     "t": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027",
+     "u": "https://www.infobae.com/deportes/2026/12/09/las-tres-figuras-del-futbol-local-que-pidio-arruabarrena-para-reforzar-el-plantel-de-boca-juniors-de-cara-a-la-libertadores-2027/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Una estrella del fútbol mundial reveló que estuvo muy cerca de jugar en Boca: “Tengo hasta una foto con la remera y todo”",
-     "u": "https://www.infobae.com/deportes/2026/12/09/una-estrella-del-futbol-mundial-revelo-que-estuvo-muy-cerca-de-jugar-en-boca-tengo-hasta-una-foto-con-la-remera-y-todo/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Todo sobre el mercado de Boca: Flores, Di Lollo, Jagger, Delgado y las necesidades del Vasco",
-     "u": "https://www.ole.com.ar/boca-juniors/rodolfoarruabarrena-juanromanriquelme-lautarodilollo-mercadodepases-leonelflores-miltondelgado-leandroparedes-boca_0_N5DuNV3ngb.html",
+     "t": "Video: luego de la victoria ante el Arsenal, ¡el Real Madrid se olvidó a un jugador en el estadio!",
+     "u": "https://www.ole.com.ar/futbol-internacional/champions/realmadrid-deanhuijsen-olvido-estadio-arsenal-micro-insolito_0_0ceE3eBT8V.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Una tarde de fútbol con Riquelme, Arruabarrena y los primeros pasos del Boca 2027",
-     "u": "https://www.ole.com.ar/boca-juniors/torneoproyeccion-vascoarruabarrena-juanromanriquelme-bocapredio-talleres-amrmokhtar-diegomarkic_0_bAdVOpRz3k.html",
+     "t": "De la asistencia de taco de Lautaro Martínez al error de Julián Álvarez que provocó el empate del Atlético: las perlitas de la Champions League",
+     "u": "https://www.infobae.com/deportes/2026/12/09/de-la-asistencia-de-taco-de-lautaro-martinez-al-error-de-julian-alvarez-que-provoco-el-empate-del-atletico-las-perlitas-de-la-champions-league/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Los líderes Scaloneta son decisivos en el fútbol argentino",
+     "u": "https://www.ole.com.ar/opinion/rosario-central-torneo-clausura-final-river-angel-dimaria-nicolas-otamendi_0_StNFfTmBUo.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "Dylan Harper et Keldon Johnson incertains pour la finale de NBA Cup face aux Celtics",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Dylan-harper-et-keldon-johnson-incertains-pour-la-finale-de-nba-cup-face-aux-celtics/1749559#at_medium=RSS_feeds",
+     "t": "Auteur d'un doublé, dont un but sublime, sur la pelouse d'Arsenal, Kylian Mbappé a encore montré qu'il était indispensable au Real Madrid",
+     "u": "https://www.lequipe.fr/Football/Article/Auteur-d-un-double-dont-un-but-sublime-sur-la-pelouse-d-arsenal-kylian-mbappe-a-encore-montre-qu-il-etait-indispensable-au-real-madrid/1749759#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "La Ligue 1 de retour sur beIN Sports : combien ça va coûter ?",
-     "u": "https://www.lequipe.fr/Football/Video/Ligue-1-la-ligue-1-de-retour-sur-bein-sports-combien-ca-va-couter/20247312#at_medium=RSS_feeds",
+     "t": "Les notes d'Arsenal-Real Madrid",
+     "u": "https://www.lequipe.fr/Football/Article/Les-notes-d-arsenal-real-madrid-mbappe-en-demonstration-konsa-en-perdition/1749740#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,24 +241,24 @@
  ],
  "destaques": [
   {
-   "t": "Saliba solta-se no futebol-ténis antes do duelo do Arsenal com o Real Madrid; confira o lance",
-   "u": "https://www.gazetaesportiva.com/times/arsenal/saliba-solta-se-no-futebol-tenis-antes-do-duelo-do-arsenal-com-o-real-madrid-confira-o-lance/",
+   "t": "Com gol no fim, Dortmund vira sobre a Inter e entra no G8 da Champions",
+   "u": "https://www.gazetaesportiva.com/times/borussia-dortmund/com-gol-no-fim-dortmund-vira-sobre-a-inter-e-entra-no-g8-da-champions/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Arsenal vs. Real Madrid prediction, how to watch, live stream: Champions League prediction, odds, lineups",
-   "u": "https://www.cbssports.com/soccer/news/arsenal-vs-real-madrid-prediction-how-to-watch-live-stream-champions-league-prediction-odds-lineups/",
+   "t": "Arsenal's new set piece mediocrity contributes to Real Madrid thrashing in Champions League",
+   "u": "https://www.cbssports.com/soccer/news/arsenals-new-set-piece-mediocrity-contributes-to-real-madrid-thrashing-in-champions-league/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Sporting eliminado na Youth League",
-   "u": "https://www.abola.pt/noticias/sporting-eliminado-na-youth-league-2026120915541377758",
-   "f": "A Bola",
-   "alta": true,
+   "t": "Gráfico interativo: os milhões que Sporting e FC Porto (e todos os outros clubes) já arrecadaram na Champions esta época",
+   "u": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/grafico-interativo-os-milhoes-que-sporting-e-fc-porto-ja-arrecadaram-na-liga-dos-campeoes-esta-epoca",
+   "f": "Record",
+   "alta": false,
    "pais": "PT"
   },
   {
@@ -281,15 +269,15 @@
    "pais": "ES"
   },
   {
-   "t": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC Sport",
+   "t": "Arsenal handed Champions League lesson by rampant Real Madrid",
+   "u": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
+   "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "El insólito choque del micro del Real Madrid contra un hotel antes del partido con Arsenal por la Champions League",
-   "u": "https://www.infobae.com/deportes/2026/12/09/el-insolito-choque-del-micro-del-real-madrid-contra-un-hotel-antes-del-partido-con-arsenal-por-la-champions-league/",
+   "t": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027",
+   "u": "https://www.infobae.com/deportes/2026/12/09/las-tres-figuras-del-futbol-local-que-pidio-arruabarrena-para-reforzar-el-plantel-de-boca-juniors-de-cara-a-la-libertadores-2027/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,8 +290,8 @@
    "pais": "IT"
   },
   {
-   "t": "Dylan Harper et Keldon Johnson incertains pour la finale de NBA Cup face aux Celtics",
-   "u": "https://www.lequipe.fr/Basket/Actualites/Dylan-harper-et-keldon-johnson-incertains-pour-la-finale-de-nba-cup-face-aux-celtics/1749559#at_medium=RSS_feeds",
+   "t": "Auteur d'un doublé, dont un but sublime, sur la pelouse d'Arsenal, Kylian Mbappé a encore montré qu'il était indispensable au Real Madrid",
+   "u": "https://www.lequipe.fr/Football/Article/Auteur-d-un-double-dont-un-but-sublime-sur-la-pelouse-d-arsenal-kylian-mbappe-a-encore-montre-qu-il-etait-indispensable-au-real-madrid/1749759#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
