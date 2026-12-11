@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T06:57:30+00:00",
+ "atualizado": "2026-12-11T00:20:51+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,14 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Com gol no fim, Dortmund vira sobre a Inter e entra no G8 da Champions",
-     "u": "https://www.gazetaesportiva.com/times/borussia-dortmund/com-gol-no-fim-dortmund-vira-sobre-a-inter-e-entra-no-g8-da-champions/",
+     "t": "Resumo da Central: Joia do Atlético na mira da Premier League e Botafogo põe preço por Danilo",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/10/resumo-da-central-joia-do-atletico-na-mira-da-premier-league-e-botafogo-poe-preco-por-danilo.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Na despedida para o Mundial de Clubes, Cruzeiro bate Goiás e se recupera na Superliga",
+     "u": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/volei/noticia/2026/12/10/na-despedida-para-o-mundial-de-clubes-cruzeiro-bate-goias-e-se-recupera-na-superliga.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Espanha e Itália disputarão a final do Mundial Sub-17",
+     "u": "https://www.gazetaesportiva.com/times/espanha/espanha-e-italia-disputarao-a-final-do-mundial-sub-17/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Franca perde para time argentino na estreia da Champions League das Américas",
-     "u": "https://www.gazetaesportiva.com/mais-esportes/basquete/franca-perde-para-time-argentino-na-estreia-da-champions-league-das-americas/",
+     "t": "Vai jogar o Mundial? Coordenador do Palmeiras detalha situação de Piquerez",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/vai-jogar-o-mundial-coordenador-do-palmeiras-detalha-situacao-de-piquerez/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -33,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Arsenal's new set piece mediocrity contributes to Real Madrid thrashing in Champions League",
-     "u": "https://www.cbssports.com/soccer/news/arsenals-new-set-piece-mediocrity-contributes-to-real-madrid-thrashing-in-champions-league/",
+     "t": "Use FanDuel promo code to get $200 in bonus bets for Vikings vs. Patriots picks, NFL Thursday Night Football",
+     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-vikings-vs-patriots-picks-nfl-thursday-night-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "WATCH: Real Madrid star Kylian Mbappe scores stunning goal against Arsenal in Champions League",
-     "u": "https://www.cbssports.com/soccer/news/watch-real-madrid-star-kylian-mbappe-scores-stunning-goal-against-arsenal-in-champions-league/",
+     "t": "Knicks vs. Hornets prediction, odds, time: 2026 NBA picks for Thursday, Dec. 10 from advanced model",
+     "u": "https://www.cbssports.com/betting/news/knicks-hornets-prediction-odds-time-spread-2026-nba-picks-thursday-december-10/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "UEFA Champions League Matchday 6 Day Two: Three Key Takeaways As Arsenal’s Struggles Continue",
-     "u": "https://sports.yahoo.com/soccer/articles/uefa-champions-league-matchday-6-062643742.html",
+     "t": "SW FL Roundup for Dec. 7-12 includes basketball, soccer wrestling results",
+     "u": "https://sports.yahoo.com/high-school-sports/articles/sw-fl-roundup-dec-7-000658211.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "'Too much of a mountain!' Viktor Gyokeres rues Real Madrid sucker punch and makes bold Champions League promise",
-     "u": "https://sports.yahoo.com/soccer/articles/too-much-mountain-viktor-gyokeres-064034534.html",
+     "t": "Bolles football's top stars show why world is recruiting them in title game",
+     "u": "https://sports.yahoo.com/high-school-sports/articles/bolles-footballs-top-stars-show-000546321.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -67,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Gráfico interativo: os milhões que Sporting e FC Porto (e todos os outros clubes) já arrecadaram na Champions esta época",
-     "u": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/grafico-interativo-os-milhoes-que-sporting-e-fc-porto-ja-arrecadaram-na-liga-dos-campeoes-esta-epoca",
+     "t": "Ranking UEFA: Portugal cai para 4.º no ranking da época... à frente de Inglaterra",
+     "u": "https://www.record.pt/internacional/detalhe/ranking-uefa-portugal-cai-para-4-no-ranking-da-epoca-a-frente-de-inglaterra",
      "f": "Record",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Barcelona recua e veta conferência de imprensa de Dani Alves em Camp Nou",
-     "u": "https://www.abola.pt/noticias/barcelona-recua-e-veta-conferencia-de-imprensa-de-dani-alves-em-camp-nou-2026120923260392139",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Benfica e Sporting estão lá, mas vai ficar surpreendido com o melhor goleador mundial em 2026 (fotos)",
-     "u": "https://www.abola.pt/noticias/benfica-e-sporting-estao-la-mas-vai-ficar-surpreendido-com-o-melhor-goleador-mundial-em-2026-fotos-2026120821351531869",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "As notas dos jogadores do FC Porto frente ao Liverpool: apareceu Anfield no final do deserto",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/as-notas-dos-jogadores-do-fc-porto-frente-ao-liverpool-com-pepe-a-marcar-tudo-se-alinhou",
+     "t": "Portugal perde frente à África do Sul na Taça do Mundo de polo aquático",
+     "u": "https://www.record.pt/modalidades/polo-aquatico/detalhe/portugal-perde-frente-a-africa-do-sul-na-taca-do-mundo-de-polo-aquatico",
      "f": "Record",
+     "alta": true
+    },
+    {
+     "t": "Quem será o sucessor de Portugal? Eis os finalistas do Mundial sub-17",
+     "u": "https://www.abola.pt/noticias/quem-sera-o-sucessor-de-portugal-eis-os-finalistas-do-mundial-sub-17-2026121016441429834",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
+     "t": "Terceira derrota seguida na Champions deixa Sporting a fazer contas",
+     "u": "https://www.abola.pt/noticias/terceira-derrota-seguida-na-champions-deixa-sporting-a-fazer-contas-2026121021360103745",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -101,26 +113,26 @@
    },
    "noticias": [
     {
-     "t": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-     "u": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html",
-     "f": "Marca",
+     "t": "Puigdemont, en el Spotify Camp Nou el día 19",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261513/puigdemont-spotify-camp-nou-dia-19.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "La FIFA sólo hizo una exigencia al Barça para el Spotify Camp Nou de cara al Mundial-2030",
+     "t": "La FIFA sólo hizo una exigencia al Barça de cara al Mundial-2030",
      "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261018/fifa-hizo-exigencia-barca-mundial-2030-spotify-camp-nou.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "2-4: El Real Madrid aleja los fantasmas ganando al Arsenal",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261206/real-madrid-aleja-fantasmas-ganando-arsenal.html",
-     "f": "Mundo Deportivo",
+     "t": "La historia más dura de Christian Septien: “Mi esposa falleció y en México intentaron secuestrarme”",
+     "u": "https://www.marca.com/futbol/cadiz/2026/12/10/historia-dura-christian-septien-mi-esposa-fallecio-mexico-intentaron-secuestrarme.html",
+     "f": "Marca",
      "alta": false
     },
     {
-     "t": "El Hezonja post Madrid: del poder del perro a sufrir el lado oscuro de la NBA",
-     "u": "https://www.marca.com/baloncesto/nba/2026/12/04/hezonja-post-madrid-perro-sufrir-lado-oscuro-nba.html",
+     "t": "Las desoladoras gradas de la Next Gen ATP Finals: \"Es lo que se llama un estadio vacío\"",
+     "u": "https://www.marca.com/tenis/2026/12/10/desoladoras-gradas-next-gen-atp-finals-llama-estadio-vacio.html",
      "f": "Marca",
      "alta": false
     }
@@ -135,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Arsenal handed Champions League lesson by rampant Real Madrid",
-     "u": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
-     "f": "Sky Sports",
+     "t": "Sunderland’s special San Siro night turns sour in first half against Milan",
+     "u": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
+     "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+     "t": "Australian rugby star Charlotte Caslick ‘100% open’ to England switch",
+     "u": "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-     "u": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "England forced into rethink as South Africa Test warm-up plans go awry",
-     "u": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
-     "f": "The Guardian",
+     "t": "Papers: Arsenal drop Vini Jr move",
+     "u": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -169,27 +181,27 @@
    },
    "noticias": [
     {
-     "t": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027",
-     "u": "https://www.infobae.com/deportes/2026/12/09/las-tres-figuras-del-futbol-local-que-pidio-arruabarrena-para-reforzar-el-plantel-de-boca-juniors-de-cara-a-la-libertadores-2027/",
+     "t": "Un gigante de Italia quiere quedarse con Valentín Barco: la postura de Chelsea",
+     "u": "https://www.infobae.com/deportes/2026/12/10/un-gigante-de-italia-quiere-quedarse-con-valentin-barco-la-postura-de-chelsea/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Video: luego de la victoria ante el Arsenal, ¡el Real Madrid se olvidó a un jugador en el estadio!",
-     "u": "https://www.ole.com.ar/futbol-internacional/champions/realmadrid-deanhuijsen-olvido-estadio-arsenal-micro-insolito_0_0ceE3eBT8V.html",
+     "t": "En medio de los rumores por una posible vuelta a Racing, Inter Miami confirmó a De Paul en sus planes para 2027",
+     "u": "https://www.ole.com.ar/futbol-internacional/rumores-racing-paul-inter-miami-confirmo-plantel-2027-dijeron_0_nlBuZ2IBFm.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "De la asistencia de taco de Lautaro Martínez al error de Julián Álvarez que provocó el empate del Atlético: las perlitas de la Champions League",
-     "u": "https://www.infobae.com/deportes/2026/12/09/de-la-asistencia-de-taco-de-lautaro-martinez-al-error-de-julian-alvarez-que-provoco-el-empate-del-atletico-las-perlitas-de-la-champions-league/",
+     "t": "Le pegó una patada voladora a un juez asistente y lo echaron del fútbol",
+     "u": "https://www.ole.com.ar/futbol-ascenso/josemariaescalante-huracancorrientes-ligacorrentinadefutbol-gerardomartinezsandoval-deportivomandiyu-tribunaldedisciplina_0_aKpT5BCBJP.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Las buenas noticias que recibió Leonardo Ponzio en River Plate a horas de la final del Clausura ante Rosario Central",
+     "u": "https://www.infobae.com/deportes/2026/12/10/las-buenas-noticias-que-recibio-leonardo-ponzio-en-river-plate-a-horas-de-la-final-del-clausura-ante-rosario-central/",
      "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Los líderes Scaloneta son decisivos en el fútbol argentino",
-     "u": "https://www.ole.com.ar/opinion/rosario-central-torneo-clausura-final-river-angel-dimaria-nicolas-otamendi_0_StNFfTmBUo.html",
-     "f": "Olé",
      "alta": false
     }
    ]
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Auteur d'un doublé, dont un but sublime, sur la pelouse d'Arsenal, Kylian Mbappé a encore montré qu'il était indispensable au Real Madrid",
-     "u": "https://www.lequipe.fr/Football/Article/Auteur-d-un-double-dont-un-but-sublime-sur-la-pelouse-d-arsenal-kylian-mbappe-a-encore-montre-qu-il-etait-indispensable-au-real-madrid/1749759#at_medium=RSS_feeds",
+     "t": "Ligue Europa : Bournemouth chute à domicile contre le Viktoria Plzen malgré le premier but de la saison d'Éli Junior Kroupi, l'AC Milan et Benfica gag",
+     "u": "https://www.lequipe.fr/Football/Actualites/Ligue-europa-bournemouth-chute-a-domicile-contre-le-viktoria-plzen-malgre-le-premier-but-de-la-saison-d-eli-junior-kroupi-l-ac-milan-et-benfica-gagnent-sans-forcer/1750006#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Les notes d'Arsenal-Real Madrid",
-     "u": "https://www.lequipe.fr/Football/Article/Les-notes-d-arsenal-real-madrid-mbappe-en-demonstration-konsa-en-perdition/1749740#at_medium=RSS_feeds",
+     "t": "Le PSG craque dans le choc contre Veszprem mais reste 2e de son groupe en Ligue des champions",
+     "u": "https://www.lequipe.fr/Handball/Actualites/Le-psg-craque-dans-le-choc-contre-veszprem-mais-reste-2e-de-son-groupe-en-ligue-des-champions/1749980#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,43 +253,43 @@
  ],
  "destaques": [
   {
-   "t": "Com gol no fim, Dortmund vira sobre a Inter e entra no G8 da Champions",
-   "u": "https://www.gazetaesportiva.com/times/borussia-dortmund/com-gol-no-fim-dortmund-vira-sobre-a-inter-e-entra-no-g8-da-champions/",
-   "f": "Gazeta Esportiva",
+   "t": "Resumo da Central: Joia do Atlético na mira da Premier League e Botafogo põe preço por Danilo",
+   "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/10/resumo-da-central-joia-do-atletico-na-mira-da-premier-league-e-botafogo-poe-preco-por-danilo.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Arsenal's new set piece mediocrity contributes to Real Madrid thrashing in Champions League",
-   "u": "https://www.cbssports.com/soccer/news/arsenals-new-set-piece-mediocrity-contributes-to-real-madrid-thrashing-in-champions-league/",
+   "t": "Use FanDuel promo code to get $200 in bonus bets for Vikings vs. Patriots picks, NFL Thursday Night Football",
+   "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-vikings-vs-patriots-picks-nfl-thursday-night-football/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Gráfico interativo: os milhões que Sporting e FC Porto (e todos os outros clubes) já arrecadaram na Champions esta época",
-   "u": "https://www.record.pt/internacional/competicoes-de-clubes/liga-dos-campeoes/detalhe/grafico-interativo-os-milhoes-que-sporting-e-fc-porto-ja-arrecadaram-na-liga-dos-campeoes-esta-epoca",
+   "t": "Ranking UEFA: Portugal cai para 4.º no ranking da época... à frente de Inglaterra",
+   "u": "https://www.record.pt/internacional/detalhe/ranking-uefa-portugal-cai-para-4-no-ranking-da-epoca-a-frente-de-inglaterra",
    "f": "Record",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-   "u": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html",
-   "f": "Marca",
+   "t": "Puigdemont, en el Spotify Camp Nou el día 19",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261513/puigdemont-spotify-camp-nou-dia-19.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Arsenal handed Champions League lesson by rampant Real Madrid",
-   "u": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696",
-   "f": "Sky Sports",
+   "t": "Sunderland’s special San Siro night turns sour in first half against Milan",
+   "u": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
+   "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Las tres figuras del fútbol local que pidió Arruabarrena para reforzar el plantel de Boca Juniors de cara a la Libertadores 2027",
-   "u": "https://www.infobae.com/deportes/2026/12/09/las-tres-figuras-del-futbol-local-que-pidio-arruabarrena-para-reforzar-el-plantel-de-boca-juniors-de-cara-a-la-libertadores-2027/",
+   "t": "Un gigante de Italia quiere quedarse con Valentín Barco: la postura de Chelsea",
+   "u": "https://www.infobae.com/deportes/2026/12/10/un-gigante-de-italia-quiere-quedarse-con-valentin-barco-la-postura-de-chelsea/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -290,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Auteur d'un doublé, dont un but sublime, sur la pelouse d'Arsenal, Kylian Mbappé a encore montré qu'il était indispensable au Real Madrid",
-   "u": "https://www.lequipe.fr/Football/Article/Auteur-d-un-double-dont-un-but-sublime-sur-la-pelouse-d-arsenal-kylian-mbappe-a-encore-montre-qu-il-etait-indispensable-au-real-madrid/1749759#at_medium=RSS_feeds",
+   "t": "Ligue Europa : Bournemouth chute à domicile contre le Viktoria Plzen malgré le premier but de la saison d'Éli Junior Kroupi, l'AC Milan et Benfica gag",
+   "u": "https://www.lequipe.fr/Football/Actualites/Ligue-europa-bournemouth-chute-a-domicile-contre-le-viktoria-plzen-malgre-le-premier-but-de-la-saison-d-eli-junior-kroupi-l-ac-milan-et-benfica-gagnent-sans-forcer/1750006#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
