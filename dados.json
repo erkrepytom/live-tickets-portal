@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:18:54+00:00",
+ "atualizado": "2026-12-13T16:11:50+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Com o VAR como protagonista e duas viradas, Manchester City e Chelsea empatam por 3 a 3 na Premier League",
-     "u": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17632736/com-var-protagonista-duas-viradas-manchester-city-chelsea-empataram-por-tres-a-tres-premier-league",
-     "f": "ESPN Brasil",
-     "alta": false
-    },
-    {
-     "t": "Flamengo e Corinthians provocam eliminado Palmeiras: “Mundial é para poucos”",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/flamengo-e-corinthians-provocam-eliminado-palmeiras-mundial-e-para-poucos/",
+     "t": "Com queda do Palmeiras, Corinthians segue como último sul-americano a ganhar o Mundial",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-segue-como-ultimo-campeao-mundial-sul-americano-apos-queda-do-palmeiras/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Como Rosario Central x River Plate na final do Argentino pode 'mudar vida' do Grêmio na Libertadores; entenda cenário",
-     "u": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17629518/rosario-central-x-river-plate-pode-mudar-vida-do-gremio-na-libertadores",
+     "t": "Nos pênaltis, Grêmio vence o Inter e conquista o Gauchão Feminino",
+     "u": "https://ge.globo.com/rs/futebol/futebol-feminino/jogo/13-12-2026/gremio-feminino-internacional.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Seedorf diz que Corinthians e Real Madrid são iguais em pressão e cita 'diferencial' que vive no Brasil",
+     "u": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17623524/seedorf-corinthians-e-real-madrid-iguais-em-pressao-diferencial-vive-no-brasil",
      "f": "ESPN Brasil",
      "alta": false
     },
     {
-     "t": "Atlético-MG é campeão da KNN Cup em final contra o Botafogo",
-     "u": "https://ge.globo.com/sc/futebol/noticia/2026/12/12/atletico-mg-e-campeao-da-knn-cup-em-final-contra-o-botafogo.ghtml",
-     "f": "ge",
+     "t": "Bruno Guimarães marca, Arsenal goleia o Bournemouth e aumenta vantagem sobre o City na liderança da Premier League",
+     "u": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17636058/arsenal-bournemouth-bruno-guimaraes-goleia-city-premier-league",
+     "f": "ESPN Brasil",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
-     "u": "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
+     "t": "Skip Bayless mocks Stephen A. Smith after Miami Heat beat New York Knicks",
+     "u": "https://sports.yahoo.com/nba/articles/skip-bayless-mocks-stephen-smith-160000671.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Gennaro Gattuso's redemption arc takes shape as Lazio end Roma drought, fuel Scudetto dreams",
+     "u": "https://www.cbssports.com/soccer/news/gennaro-gattusos-redemption-arc-takes-shape-as-lazio-end-roma-drought-fuel-scudetto-dreams/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Premier League recap: Frantic finish to Man City-Chelsea ends with honors even",
-     "u": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
-     "f": "ESPN",
+     "t": "Premier League: Arsenal and Brighton finally win again !",
+     "u": "https://sports.yahoo.com/soccer/articles/premier-league-arsenal-brighton-finally-160200475.html",
+     "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Tatum says no to Cup banner: Celtics' rafters reserved for NBA titles",
-     "u": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
-     "f": "ESPN NBA",
-     "alta": false
-    },
-    {
-     "t": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
-     "u": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-     "f": "ESPN NBA",
+     "t": "Bills vs. Packers picks, predictions, player props: Brinson's NFL Week 14 best bets for Sunday Night Football",
+     "u": "https://www.cbssports.com/betting/news/bills-vs-packers-picks-predictions-player-props-brinsons-nfl-week-14-best-bets-for-sunday-night-football/",
+     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,14 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Roma prepara dérbi com a Lazio e dois portugueses após «batalha com o Sporting»",
-     "u": "https://www.abola.pt/noticias/roma-prepara-derbi-com-a-lazio-e-dois-portugueses-apos-batalha-com-o-sporting-2026121218083885166",
+     "t": "Lazio vence dérbi de Roma e continua isolada no topo da Serie A",
+     "u": "https://www.record.pt/internacional/paises/italia/detalhe/20261213-083521-lazio-roma-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Mercado Benfica: turcos revelam plano do Besiktas por Lukebakio",
+     "u": "https://www.abola.pt/noticias/mercado-benfica-turcos-revelam-plano-do-besiktas-por-lukebakio-2026121315294853470",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "LaLiga: rolo compressor do Barcelona faz mais uma vítima",
-     "u": "https://www.abola.pt/noticias/laliga-rolo-compressor-do-barcelona-faz-mais-uma-vitima-2026121219220811582",
+     "t": "Arsenal regressa às vitórias após 2.ª parte de luxo diante do Bournemouth",
+     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261213-113149-arsenal-bournemouth-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Petrovic desviou a bola para servir Bruno Guimarães para o terceiro do Arsenal",
+     "u": "https://www.abola.pt/video/petrovic-desviou-a-bola-para-servir-bruno-guimaraes-para-o-terceiro-do-arsenal-2026121315201798224",
      "f": "A Bola",
      "alta": false
     }
@@ -101,14 +113,14 @@
    },
    "noticias": [
     {
-     "t": "Barcelona vuelve a hacer historia: el Palau Sant Jordi bate el récord mundial de asistencia",
-     "u": "https://www.mundodeportivo.com/padel/premier-padel/20261212/1004262308/barcelona-vuelve-historia-palau-sant-jordi-bate-record-mundial-asistencia-partido-padel.html",
+     "t": "2-2: Un Atlético hasta el gorro dimite de LaLiga",
+     "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262530/cronica-atletico-madrid-valencia.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "104-126: El Real Madrid desata su vendaval en Lugo",
-     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261212/1004262361/real-madrid-desata-vendaval-lugo.html",
+     "t": "España - Italia, la gran final en directo",
+     "u": "https://www.mundodeportivo.com/futbol/20261213/1004262117/espana-italia-directo-final-mundial-sub-17-futbol.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -135,14 +147,14 @@
    },
    "noticias": [
     {
-     "t": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
-     "u": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
+     "t": "Arsenal 4-1 Bournemouth: Premier League – live reaction",
+     "u": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
-     "u": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+     "t": "Late Zaccagni penalty sees Lazio edge Roma in dramatic derby!",
+     "u": "https://www.skysports.com/watch/video/13623357/lazio-2-1-roma-serie-a-highlights",
      "f": "Sky Sports",
      "alta": false
     },
@@ -169,9 +181,9 @@
    },
    "noticias": [
     {
-     "t": "Tomás Galván, el refuerzo silencioso que se convirtió en una pieza clave para Leonardo Ponzio en River Plate",
-     "u": "https://www.infobae.com/deportes/2026/12/11/tomas-galvan-el-refuerzo-silencioso-que-se-convirtio-en-una-pieza-clave-para-leonardo-ponzio-en-river-plate/",
-     "f": "Infobae",
+     "t": "Video: el gol de Giovanni Simeone ante el Inter con una curiosidad",
+     "u": "https://www.ole.com.ar/futbol-internacional/italia/video-gol-giovanni-simeone-inter-particular-detalle_0_nZiFP2lgHc.html",
+     "f": "Olé",
      "alta": true
     },
     {
@@ -181,14 +193,14 @@
      "alta": false
     },
     {
-     "t": "Con River, los 44 clasificados y los bombos para la Libertadores 2027",
-     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/bombos-copa-libertadores-2027-clasificados-sorteo_0_icjE45SKRQ.html",
-     "f": "Olé",
+     "t": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Torneo Clausura",
+     "u": "https://www.infobae.com/deportes/2026/12/13/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-torneo-clausura/",
+     "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Con River campeón, ¿cómo quedó la tabla de títulos locales del fútbol argentino?",
-     "u": "https://www.ole.com.ar/futbol-primera/river-campeon-torneo-clausura-tabla-titulos-locales-futbol-argentino-quedo-ranking_0_E0ti1x6dg5.html",
+     "t": "El Atlético de Madrid ya piensa en la renovación de Diego Simeone: \"Es algo más que un entrenador, es una institución acá\"",
+     "u": "https://www.ole.com.ar/futbol-internacional/espana/atleticodemadrid-diegosimeone-mateualemany-renovacion_0_tO1LXMBOUz.html",
      "f": "Olé",
      "alta": false
     }
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Côme renverse Bologne en cinq minutes et conforte sa place dans le top 5 de la Serie A",
-     "u": "https://www.lequipe.fr/Football/Actualites/Come-renverse-bologne-en-cinq-minutes-et-conforte-sa-place-dans-le-top-5-de-la-serie-a/1750551#at_medium=RSS_feeds",
+     "t": "La Lazio remporte le derby de Rome et prend le large en tête de la Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/La-lazio-remporte-le-derby-de-rome-et-prend-le-large-en-tete-de-la-serie-a/1750635#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "La finale des Next Gen ATP Finals opposera Martin Landaluce à Darwin Blanch",
-     "u": "https://www.lequipe.fr/Tennis/Actualites/La-finale-des-next-gen-atp-finals-opposera-martin-landaluce-a-darwin-blanch/1750547#at_medium=RSS_feeds",
+     "t": "Accroché par Valence, l'Atlético de Madrid avance au ralenti en Liga",
+     "u": "https://www.lequipe.fr/Football/Actualites/Accroche-par-valence-l-atletico-de-madrid-avance-au-ralenti-en-liga/1750658#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,44 +253,44 @@
  ],
  "destaques": [
   {
-   "t": "Com o VAR como protagonista e duas viradas, Manchester City e Chelsea empatam por 3 a 3 na Premier League",
-   "u": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17632736/com-var-protagonista-duas-viradas-manchester-city-chelsea-empataram-por-tres-a-tres-premier-league",
-   "f": "ESPN Brasil",
+   "t": "Com queda do Palmeiras, Corinthians segue como último sul-americano a ganhar o Mundial",
+   "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-segue-como-ultimo-campeao-mundial-sul-americano-apos-queda-do-palmeiras/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
-   "u": "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
-   "f": "CBS Sports",
+   "t": "Skip Bayless mocks Stephen A. Smith after Miami Heat beat New York Knicks",
+   "u": "https://sports.yahoo.com/nba/articles/skip-bayless-mocks-stephen-smith-160000671.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Roma prepara dérbi com a Lazio e dois portugueses após «batalha com o Sporting»",
-   "u": "https://www.abola.pt/noticias/roma-prepara-derbi-com-a-lazio-e-dois-portugueses-apos-batalha-com-o-sporting-2026121218083885166",
-   "f": "A Bola",
+   "t": "Lazio vence dérbi de Roma e continua isolada no topo da Serie A",
+   "u": "https://www.record.pt/internacional/paises/italia/detalhe/20261213-083521-lazio-roma-em-direto",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Barcelona vuelve a hacer historia: el Palau Sant Jordi bate el récord mundial de asistencia",
-   "u": "https://www.mundodeportivo.com/padel/premier-padel/20261212/1004262308/barcelona-vuelve-historia-palau-sant-jordi-bate-record-mundial-asistencia-partido-padel.html",
+   "t": "2-2: Un Atlético hasta el gorro dimite de LaLiga",
+   "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262530/cronica-atletico-madrid-valencia.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
-   "u": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
+   "t": "Arsenal 4-1 Bournemouth: Premier League – live reaction",
+   "u": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Tomás Galván, el refuerzo silencioso que se convirtió en una pieza clave para Leonardo Ponzio en River Plate",
-   "u": "https://www.infobae.com/deportes/2026/12/11/tomas-galvan-el-refuerzo-silencioso-que-se-convirtio-en-una-pieza-clave-para-leonardo-ponzio-en-river-plate/",
-   "f": "Infobae",
+   "t": "Video: el gol de Giovanni Simeone ante el Inter con una curiosidad",
+   "u": "https://www.ole.com.ar/futbol-internacional/italia/video-gol-giovanni-simeone-inter-particular-detalle_0_nZiFP2lgHc.html",
+   "f": "Olé",
    "alta": true,
    "pais": "AR"
   },
@@ -290,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Côme renverse Bologne en cinq minutes et conforte sa place dans le top 5 de la Serie A",
-   "u": "https://www.lequipe.fr/Football/Actualites/Come-renverse-bologne-en-cinq-minutes-et-conforte-sa-place-dans-le-top-5-de-la-serie-a/1750551#at_medium=RSS_feeds",
+   "t": "La Lazio remporte le derby de Rome et prend le large en tête de la Serie A",
+   "u": "https://www.lequipe.fr/Football/Actualites/La-lazio-remporte-le-derby-de-rome-et-prend-le-large-en-tete-de-la-serie-a/1750635#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
