@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:50:35+00:00",
+ "atualizado": "2026-12-13T01:18:54+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,15 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Manchester City x Chelsea: veja prováveis escalações e onde assistir ao jogo pela Inglês",
-     "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/manchester-city-x-chelsea-veja-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-ingles/",
+     "t": "Com o VAR como protagonista e duas viradas, Manchester City e Chelsea empatam por 3 a 3 na Premier League",
+     "u": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17632736/com-var-protagonista-duas-viradas-manchester-city-chelsea-empataram-por-tres-a-tres-premier-league",
+     "f": "ESPN Brasil",
+     "alta": false
+    },
+    {
+     "t": "Flamengo e Corinthians provocam eliminado Palmeiras: “Mundial é para poucos”",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/flamengo-e-corinthians-provocam-eliminado-palmeiras-mundial-e-para-poucos/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Fluminense anuncia saída de Ganso, que pode retornar ao Santos em 2027",
-     "u": "https://www.gazetaesportiva.com/times/fluminense/ganso-deixa-fluminense-e-pode-retornar-ao-santos-com-apoio-de-neymar/",
-     "f": "Gazeta Esportiva",
+     "t": "Como Rosario Central x River Plate na final do Argentino pode 'mudar vida' do Grêmio na Libertadores; entenda cenário",
+     "u": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17629518/rosario-central-x-river-plate-pode-mudar-vida-do-gremio-na-libertadores",
+     "f": "ESPN Brasil",
+     "alta": false
+    },
+    {
+     "t": "Atlético-MG é campeão da KNN Cup em final contra o Botafogo",
+     "u": "https://ge.globo.com/sc/futebol/noticia/2026/12/12/atletico-mg-e-campeao-da-knn-cup-em-final-contra-o-botafogo.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -33,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Real Madrid revive interest in €90 million-rated Tottenham Hotspur star – report",
-     "u": "https://sports.yahoo.com/soccer/articles/real-madrid-revive-interest-90-084000203.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Use FanDuel promo code to get $200 in bonus bets for Fury vs. Joshua boxing, Spurs vs. Celtics NBA Cup final",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-fury-vs-joshua-boxing-spurs-vs-celtics-nba-cup-final/",
+     "t": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
+     "u": "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Spurs vs. Celtics prediction, odds, time: 2026 NBA Cup Final picks by model on 30-20 run",
-     "u": "https://www.cbssports.com/betting/news/spurs-celtics-prediction-odds-start-time-2026-nba-cup-final-picks-best-bets/",
-     "f": "CBS Sports",
+     "t": "Premier League recap: Frantic finish to Man City-Chelsea ends with honors even",
+     "u": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+     "f": "ESPN",
      "alta": false
     },
     {
-     "t": "A major Manchester City frailty could be exposed by Chelsea",
-     "u": "https://sports.yahoo.com/soccer/articles/major-manchester-city-frailty-could-080900527.html",
-     "f": "Yahoo Sports",
+     "t": "Tatum says no to Cup banner: Celtics' rafters reserved for NBA titles",
+     "u": "https://www.espn.com/nba/story/_/id/50758195/celtics-jayson-tatum-says-no-nba-cup-banner-td-garden",
+     "f": "ESPN NBA",
+     "alta": false
+    },
+    {
+     "t": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+     "u": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+     "f": "ESPN NBA",
      "alta": false
     }
    ]
@@ -67,27 +79,15 @@
    },
    "noticias": [
     {
-     "t": "Boston Celtics de Neemias Queta conquistam NBA Cup",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-na-luta-pela-nba-cup-siga-o-boston-celtics-san-antonio-spurs-ao-minuto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "«Estou muito contente, conseguimos vencer», disse Neemias a A BOLA após a conquista da NBA Cup",
-     "u": "https://www.abola.pt/noticias/estou-muito-contente-conseguimos-vencer-disse-neemias-a-a-bola-apos-a-conquista-da-nba-cup-2026121206092066607",
+     "t": "Roma prepara dérbi com a Lazio e dois portugueses após «batalha com o Sporting»",
+     "u": "https://www.abola.pt/noticias/roma-prepara-derbi-com-a-lazio-e-dois-portugueses-apos-batalha-com-o-sporting-2026121218083885166",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Terceira derrota seguida na Champions deixa Sporting a fazer contas",
-     "u": "https://www.abola.pt/noticias/terceira-derrota-seguida-na-champions-deixa-sporting-a-fazer-contas-2026121021360103745",
+     "t": "LaLiga: rolo compressor do Barcelona faz mais uma vítima",
+     "u": "https://www.abola.pt/noticias/laliga-rolo-compressor-do-barcelona-faz-mais-uma-vitima-2026121219220811582",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Hugo Máximo: «Acredito que vou voltar a ver o Barreirense nos grandes palcos, no futebol e no basquetebol»",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/hugo-maximo-acredito-que-vou-voltar-a-ver-o-barreirense-nos-grandes-palcos-no-futebol-e-no-basquetebol",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -101,14 +101,14 @@
    },
    "noticias": [
     {
-     "t": "Hugo González hace historia: los Celtics tumban a Wembanyama y sus Spurs y ganan la Copa NBA",
-     "u": "https://www.mundodeportivo.com/baloncesto/nba/20261212/1004262064/hugo-gonzalez-historia-celtics-tumban-wembanyama-spurs-ganan-copa-nba.html",
+     "t": "Barcelona vuelve a hacer historia: el Palau Sant Jordi bate el récord mundial de asistencia",
+     "u": "https://www.mundodeportivo.com/padel/premier-padel/20261212/1004262308/barcelona-vuelve-historia-palau-sant-jordi-bate-record-mundial-asistencia-partido-padel.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Italia no convence a Balde: tiene otras prioridades",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261995/italia-no-convence-balde-prioridades.html",
+     "t": "104-126: El Real Madrid desata su vendaval en Lugo",
+     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261212/1004262361/real-madrid-desata-vendaval-lugo.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -135,27 +135,27 @@
    },
    "noticias": [
     {
-     "t": "Liverpool face in-form Leeds and Manchester City tackle Chelsea – matchday live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
+     "t": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+     "u": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England learn Women's World Cup opponents as Rep of Ireland grouped with USA",
-     "u": "https://www.skysports.com/football/news/12040/13622718/womens-world-cup-2027-draw-england-to-face-denmark-colombia-and-morocco-as-republic-of-ireland-face-usa-sweden-and-philippines",
+     "t": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
+     "u": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+     "t": "Man City draw with Chelsea in six-goal thriller after late own goal",
+     "u": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Man City & Liverpool eye Kayode - Saturday's gossip",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+     "u": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -169,26 +169,26 @@
    },
    "noticias": [
     {
-     "t": "Todo lo que hay que saber sobre la celebración del Día del Hincha de Boca",
-     "u": "https://www.infobae.com/deportes/2026/12/12/todo-lo-que-hay-que-saber-sobre-la-celebracion-del-dia-del-hincha-de-boca/",
+     "t": "Tomás Galván, el refuerzo silencioso que se convirtió en una pieza clave para Leonardo Ponzio en River Plate",
+     "u": "https://www.infobae.com/deportes/2026/12/11/tomas-galvan-el-refuerzo-silencioso-que-se-convirtio-en-una-pieza-clave-para-leonardo-ponzio-en-river-plate/",
      "f": "Infobae",
      "alta": true
     },
     {
-     "t": "Con un calambre en la pierna derecha, así Verstappen resistió el ataque final de Hamilton y ganó su primer título en Abu Dabi",
-     "u": "https://www.infobae.com/deportes/2026/12/12/con-un-calambre-en-la-pierna-derecha-asi-verstappen-resistio-el-ataque-final-de-hamilton-y-gano-su-primer-titulo-en-abu-dabi/",
+     "t": "River Plate jugará la Copa Libertadores 2027: se definieron los 7 clubes argentinos clasificados al torneo internacional",
+     "u": "https://www.infobae.com/deportes/2026/12/13/river-plate-jugara-la-copa-libertadores-2027-se-definieron-los-7-clubes-argentinos-clasificados-al-torneo-internacional/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Las Gladiadoras, dueñas de la historia: Boca empató en Córdoba, se consagró campeón en fútbol femenino y amplió su supremacía",
-     "u": "https://www.ole.com.ar/boca-juniors/gladiadoras-duenas-historia-boca-empato-cordoba-llego-33-titulos-futbol-femenino_0_uf2T1U7BZE.html",
+     "t": "Con River, los 44 clasificados y los bombos para la Libertadores 2027",
+     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/bombos-copa-libertadores-2027-clasificados-sorteo_0_icjE45SKRQ.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Vicente Pizarro, el hijo de un campeón de América que cambió silbidos por aplausos y quiere hacer historia ante River",
-     "u": "https://www.ole.com.ar/rosario-central/rosario-central-river-boca-final-torneo-clausura_0_wOx0Q0wLnZ.html",
+     "t": "Con River campeón, ¿cómo quedó la tabla de títulos locales del fútbol argentino?",
+     "u": "https://www.ole.com.ar/futbol-primera/river-campeon-torneo-clausura-tabla-titulos-locales-futbol-argentino-quedo-ranking_0_E0ti1x6dg5.html",
      "f": "Olé",
      "alta": false
     }
@@ -225,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "Vidéo : le résumé de la finale de NBA Cup remportée par les Boston Celtics face aux San Antonio Spurs (94-84)",
-     "u": "https://www.lequipe.fr/Basket/Video/Nba-video-le-resume-de-la-finale-de-nba-cup-remportee-par-les-boston-celtics-face-aux-san-antonio-spurs-94-84/20247488#at_medium=RSS_feeds",
+     "t": "Côme renverse Bologne en cinq minutes et conforte sa place dans le top 5 de la Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/Come-renverse-bologne-en-cinq-minutes-et-conforte-sa-place-dans-le-top-5-de-la-serie-a/1750551#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "À quelle heure et sur quelle chaîne voir Manchester City-Chelsea en Premier League ?",
-     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-manchester-city-chelsea-en-premier-league/1749853#at_medium=RSS_feeds",
+     "t": "La finale des Next Gen ATP Finals opposera Martin Landaluce à Darwin Blanch",
+     "u": "https://www.lequipe.fr/Tennis/Actualites/La-finale-des-next-gen-atp-finals-opposera-martin-landaluce-a-darwin-blanch/1750547#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,43 +241,43 @@
  ],
  "destaques": [
   {
-   "t": "Manchester City x Chelsea: veja prováveis escalações e onde assistir ao jogo pela Inglês",
-   "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/manchester-city-x-chelsea-veja-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-ingles/",
-   "f": "Gazeta Esportiva",
+   "t": "Com o VAR como protagonista e duas viradas, Manchester City e Chelsea empatam por 3 a 3 na Premier League",
+   "u": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17632736/com-var-protagonista-duas-viradas-manchester-city-chelsea-empataram-por-tres-a-tres-premier-league",
+   "f": "ESPN Brasil",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Real Madrid revive interest in €90 million-rated Tottenham Hotspur star – report",
-   "u": "https://sports.yahoo.com/soccer/articles/real-madrid-revive-interest-90-084000203.html",
-   "f": "Yahoo Sports",
+   "t": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
+   "u": "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Boston Celtics de Neemias Queta conquistam NBA Cup",
-   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-na-luta-pela-nba-cup-siga-o-boston-celtics-san-antonio-spurs-ao-minuto",
-   "f": "Record",
+   "t": "Roma prepara dérbi com a Lazio e dois portugueses após «batalha com o Sporting»",
+   "u": "https://www.abola.pt/noticias/roma-prepara-derbi-com-a-lazio-e-dois-portugueses-apos-batalha-com-o-sporting-2026121218083885166",
+   "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Hugo González hace historia: los Celtics tumban a Wembanyama y sus Spurs y ganan la Copa NBA",
-   "u": "https://www.mundodeportivo.com/baloncesto/nba/20261212/1004262064/hugo-gonzalez-historia-celtics-tumban-wembanyama-spurs-ganan-copa-nba.html",
+   "t": "Barcelona vuelve a hacer historia: el Palau Sant Jordi bate el récord mundial de asistencia",
+   "u": "https://www.mundodeportivo.com/padel/premier-padel/20261212/1004262308/barcelona-vuelve-historia-palau-sant-jordi-bate-record-mundial-asistencia-partido-padel.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Liverpool face in-form Leeds and Manchester City tackle Chelsea – matchday live",
-   "u": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
+   "t": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+   "u": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Todo lo que hay que saber sobre la celebración del Día del Hincha de Boca",
-   "u": "https://www.infobae.com/deportes/2026/12/12/todo-lo-que-hay-que-saber-sobre-la-celebracion-del-dia-del-hincha-de-boca/",
+   "t": "Tomás Galván, el refuerzo silencioso que se convirtió en una pieza clave para Leonardo Ponzio en River Plate",
+   "u": "https://www.infobae.com/deportes/2026/12/11/tomas-galvan-el-refuerzo-silencioso-que-se-convirtio-en-una-pieza-clave-para-leonardo-ponzio-en-river-plate/",
    "f": "Infobae",
    "alta": true,
    "pais": "AR"
@@ -290,8 +290,8 @@
    "pais": "IT"
   },
   {
-   "t": "Vidéo : le résumé de la finale de NBA Cup remportée par les Boston Celtics face aux San Antonio Spurs (94-84)",
-   "u": "https://www.lequipe.fr/Basket/Video/Nba-video-le-resume-de-la-finale-de-nba-cup-remportee-par-les-boston-celtics-face-aux-san-antonio-spurs-94-84/20247488#at_medium=RSS_feeds",
+   "t": "Côme renverse Bologne en cinq minutes et conforte sa place dans le top 5 de la Serie A",
+   "u": "https://www.lequipe.fr/Football/Actualites/Come-renverse-bologne-en-cinq-minutes-et-conforte-sa-place-dans-le-top-5-de-la-serie-a/1750551#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
