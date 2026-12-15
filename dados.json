@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T06:31:43+00:00",
+ "atualizado": "2026-12-15T03:48:50+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,15 +11,27 @@
    },
    "noticias": [
     {
-     "t": "PSG desembarca no Catar para enfrentar algoz do Palmeiras na final do Intercontinental",
-     "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-desembarca-catar-final-copa-intercontinental/",
+     "t": "Bap exalta Barroca no Flamengo: \"Profissional de futebol brasileiro que mais me impressionou em 10 anos\"",
+     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/bap-exalta-barroca-no-flamengo-profissional-de-futebol-brasileiro-que-mais-me-impressionou-em-10-anos.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Goleira do Palmeiras se pronuncia após defender pênalti da namorada em semi contra o São Paulo",
+     "u": "https://www.gazetaesportiva.com/times/sao-paulo/goleira-palmeiras-desabafo-defesa-penalti-namorada/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Itália vence Espanha na decisão e conquista a Copa do Mundo sub-17",
-     "u": "https://www.gazetaesportiva.com/times/italia/italia-vence-espanha-e-conquista-mundial-sub-17/",
+     "t": "Bicampeão da Libertadores pelo Palmeiras trata lesão em time da Série D",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/bicampeao-da-libertadores-pelo-palmeiras-mayke-trata-lesao-em-time-da-serie-d/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Resumo da Central: Cuca fica no Santos, Fluminense põe preço por Martinelli e Vila quer Deyverson",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/14/resumo-da-central-cuca-fica-no-santos-fluminense-poe-preco-por-martinelli-e-vila-quer-deyverson.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -33,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football",
-     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-week-14-nfl-picks-packers-bills-sunday-night-football/",
+     "t": "NFL DFS, Jaguars vs. Steelers: Top daily Fantasy picks, lineups, advice for 'Monday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-jaguars-steelers-daily-fantasy-picks-strategy-draftkings-fanudel-lineups-strategy-advice-monday-night-football-contests/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks via advanced model",
-     "u": "https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks-snf-betting-advice/",
+     "t": "Steelers vs. Jaguars odds, NFL Week 14 picks, player props: Expert's best bets for Monday Night Football",
+     "u": "https://www.cbssports.com/betting/news/steelers-vs-jaguars-odds-picks-player-props-experts-nfl-week-14-best-bets-for-monday-night-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Manchester City need to do the work and not rely on luck turning in their favour",
-     "u": "https://sports.yahoo.com/soccer/articles/manchester-city-not-rely-luck-062000645.html",
+     "t": "Fact Check: FAKE Video Shows Tyson Fury In Restore Britain Hat And T-Shirt Before Joshua Fight -- Items Were Digitally Added",
+     "u": "https://sports.yahoo.com/boxing/articles/fact-check-fake-video-shows-033252282.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "'I'm dead!' Exhausted Crystal Palace hero Jean-Philippe Mateta hails 'legend' Dean Henderson after sinking Manchester United",
-     "u": "https://sports.yahoo.com/soccer/articles/im-dead-exhausted-crystal-palace-060753891.html",
+     "t": "76ers make NBA history for all the wrong reasons vs. Magic",
+     "u": "https://sports.yahoo.com/nba/articles/76ers-nba-history-wrong-reasons-033000203.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -67,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Mercado Sporting: Chelsea pode resgatar Derry e já há clube atento ao processo",
-     "u": "https://www.abola.pt/noticias/mercado-sporting-chelsea-pode-resgatar-derry-e-ja-ha-clube-atento-ao-processo-2026121321142405613",
+     "t": "Os árbitros para os jogos de Benfica, FC Porto e Sporting na Taça de Portugal",
+     "u": "https://www.abola.pt/noticias/os-arbitros-para-os-jogos-de-benfica-fc-porto-e-sporting-na-taca-de-portugal-2026121422522613081",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "FC Porto celebrou quarta reviravolta da temporada",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-celebrou-quarta-reviravolta-da-temporada",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Zalazar começa de novo: criativo do Sporting deu três pontapés na crise e promete conquistar Fonseca",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/zalazar-comeca-de-novo-criativo-do-sporting-deu-tres-pontapes-na-crise-e-promete-conquistar-fonseca",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Final do FC Porto-Estrela aqueceu: Bednarek envolvido e elemento dos dragões expulso",
-     "u": "https://www.abola.pt/noticias/final-do-fc-porto-estrela-aqueceu-bednarek-envolvido-e-elemento-dos-dragoes-expulso-2026121323133298624",
+     "t": "Serie A: Monza surpreende em Turim e vence Juventus com reviravolta",
+     "u": "https://www.abola.pt/noticias/serie-a-monza-surpreende-em-turim-e-vence-juventus-com-reviravolta-2026121421195398403",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Houston Rockets-New York Knicks, ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/houston-rockets-new-york-knicks-ao-minuto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Neemias Queta de volta: siga o Boston Celtics-Washington Wizards, ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-de-volta-siga-o-boston-celtics-washington-wizards-ao-minuto",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -101,14 +113,14 @@
    },
    "noticias": [
     {
-     "t": "1-3. La competitiva Italia frustra a España en la final del Mundial Sub-17",
-     "u": "https://www.mundodeportivo.com/seleccion-espanola/20261213/1004262616/1-3-competitiva-italia-frustra-espana-final-mundial-sub-17.html",
+     "t": "Otro pelotazo comercial del FC Barcelona",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263164/pelotazo-comercial-fc-barcelona.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "5-0: Triunfo fácil del Real Madrid ante Osasuna",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html",
+     "t": "El FC Barcelona y el presidente Laporta dan su pésame por la muerte de Pasqual Maragall",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262721/fc-barcelona-expresa-condolencias-muerte-pasqual-maragall.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -135,26 +147,26 @@
    },
    "noticias": [
     {
-     "t": "Manchester City and Chelsea thrill but Arsenal’s lead looks unassailable in title race | Barney Ronay",
-     "u": "https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal-premier-league-title-race",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Carse in contention for England Test recall in South Africa after Lions display",
-     "u": "https://www.theguardian.com/sport/2026/dec/13/brydon-carse-england-test-recall-south-africa-lions-cricket",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Euro latest: Bayern beaten again as Real Madrid hit five",
-     "u": "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+     "t": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
+     "u": "https://www.skysports.com/f1/news/12040/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
-     "u": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss",
+     "t": "Papers: PSG join race for Arsenal target Nusa",
+     "u": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+     "u": "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     }
@@ -169,15 +181,27 @@
    },
    "noticias": [
     {
-     "t": "La llamativa respuesta de Simeone cuando le preguntaron por la ventaja que el Barcelona le sacó al Atlético de Madrid en la Liga",
-     "u": "https://www.infobae.com/deportes/2026/12/13/la-llamativa-respuesta-de-simeone-cuando-le-preguntaron-por-la-ventaja-que-el-barcelona-le-saco-al-atletico-de-madrid-en-la-liga/",
+     "t": "Impacto en la Fórmula 1: el director de Ferrari Fred Vasseur renunció a su cargo tras la crisis interna que se desató entre Leclerc y Hamilton",
+     "u": "https://www.infobae.com/deportes/2026/12/14/impacto-en-la-formula-1-el-director-de-ferrari-fred-vasseur-renuncio-a-su-cargo-tras-la-crisis-interna-que-se-desato-entra-leclerc-y-hamilton/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Italia derrotó a España por 3-1 y ganó por primera vez el Mundial Sub 17: la participación de un árbitro argentino",
-     "u": "https://www.infobae.com/deportes/2026/12/13/con-arbitraje-argentino-italia-derroto-a-espana-por-3-1-y-gano-por-primera-vez-el-mundial-sub-17/",
+     "t": "Venció dos veces al cáncer y se despide del fútbol con una Eurocopa y cinco títulos con el Inter: “He caído y me he levantado”",
+     "u": "https://www.infobae.com/deportes/2026/12/14/vencio-dos-veces-al-cancer-y-se-despide-del-futbol-con-una-eurocopa-y-cinco-titulos-con-el-inter-he-caido-y-me-he-levantado/",
      "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "El Comisionado de la MLS dejó atrás su cruce con Messi y lo llenó de elogios: \"Le mostró al mundo cómo cambió la liga\"",
+     "u": "https://www.ole.com.ar/futbol-internacional/don-garber-comisionado-mls-dejo-cruce-lionel-messi-dijo_0_iXAlMnvR7x.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "\"Cuando el mundo se detiene\", el documental que repasa el Mundial 2026, con la narración de Guillermo Francella",
+     "u": "https://www.ole.com.ar/mundial/mundial-2026/mundial-serie-documental-2026-paises_0_cF2CCqjO4D.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -213,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Vidéo : le résumé de San Antonio Spurs - Los Angeles Clippers (111-106, a.p.) avec les 46 points de Victor Wembanyama",
-     "u": "https://www.lequipe.fr/Basket/Video/Nba-video-le-resume-de-san-antonio-spurs-los-angeles-clippers-111-106-a-p-avec-les-46-points-de-victor-wembanyama/20247664#at_medium=RSS_feeds",
+     "t": "Septième de Serie A, une Juventus sans idée, sifflée et surprise par Monza à domicile",
+     "u": "https://www.lequipe.fr/Football/Actualites/Septieme-de-serie-a-une-juventus-sans-idee-sifflee-et-surprise-par-monza-a-domicile/1751022#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Tant qu'il y aura de grands entraîneurs, il y aura de grandes histoires et de folles remontées : notre édito après la 14e journée de Ligue 1",
-     "u": "https://www.lequipe.fr/Football/Article/Tant-qu-il-y-aura-de-grands-entraineurs-il-y-aura-de-grandes-histoires-et-de-folles-remontees-l-analyse-de-regis-testelin-apres-la-14e-journee-de-ligue-1/1750814#at_medium=RSS_feeds",
+     "t": "Benfica vient à bout de Braga au buzzer dans un choc spectaculaire et reste au contact de Porto",
+     "u": "https://www.lequipe.fr/Football/Actualites/Benfica-vient-a-bout-de-braga-au-buzzer-dans-un-choc-spectaculaire-et-reste-au-contact-de-porto/1751027#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -229,43 +253,43 @@
  ],
  "destaques": [
   {
-   "t": "PSG desembarca no Catar para enfrentar algoz do Palmeiras na final do Intercontinental",
-   "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-desembarca-catar-final-copa-intercontinental/",
-   "f": "Gazeta Esportiva",
+   "t": "Bap exalta Barroca no Flamengo: \"Profissional de futebol brasileiro que mais me impressionou em 10 anos\"",
+   "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/bap-exalta-barroca-no-flamengo-profissional-de-futebol-brasileiro-que-mais-me-impressionou-em-10-anos.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football",
-   "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-week-14-nfl-picks-packers-bills-sunday-night-football/",
+   "t": "NFL DFS, Jaguars vs. Steelers: Top daily Fantasy picks, lineups, advice for 'Monday Night Football'",
+   "u": "https://www.cbssports.com/betting/news/nfl-dfs-jaguars-steelers-daily-fantasy-picks-strategy-draftkings-fanudel-lineups-strategy-advice-monday-night-football-contests/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Mercado Sporting: Chelsea pode resgatar Derry e já há clube atento ao processo",
-   "u": "https://www.abola.pt/noticias/mercado-sporting-chelsea-pode-resgatar-derry-e-ja-ha-clube-atento-ao-processo-2026121321142405613",
+   "t": "Os árbitros para os jogos de Benfica, FC Porto e Sporting na Taça de Portugal",
+   "u": "https://www.abola.pt/noticias/os-arbitros-para-os-jogos-de-benfica-fc-porto-e-sporting-na-taca-de-portugal-2026121422522613081",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "1-3. La competitiva Italia frustra a España en la final del Mundial Sub-17",
-   "u": "https://www.mundodeportivo.com/seleccion-espanola/20261213/1004262616/1-3-competitiva-italia-frustra-espana-final-mundial-sub-17.html",
+   "t": "Otro pelotazo comercial del FC Barcelona",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263164/pelotazo-comercial-fc-barcelona.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Manchester City and Chelsea thrill but Arsenal’s lead looks unassailable in title race | Barney Ronay",
-   "u": "https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal-premier-league-title-race",
-   "f": "The Guardian",
+   "t": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
+   "u": "https://www.skysports.com/f1/news/12040/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+   "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "La llamativa respuesta de Simeone cuando le preguntaron por la ventaja que el Barcelona le sacó al Atlético de Madrid en la Liga",
-   "u": "https://www.infobae.com/deportes/2026/12/13/la-llamativa-respuesta-de-simeone-cuando-le-preguntaron-por-la-ventaja-que-el-barcelona-le-saco-al-atletico-de-madrid-en-la-liga/",
+   "t": "Impacto en la Fórmula 1: el director de Ferrari Fred Vasseur renunció a su cargo tras la crisis interna que se desató entre Leclerc y Hamilton",
+   "u": "https://www.infobae.com/deportes/2026/12/14/impacto-en-la-formula-1-el-director-de-ferrari-fred-vasseur-renuncio-a-su-cargo-tras-la-crisis-interna-que-se-desato-entra-leclerc-y-hamilton/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -278,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Vidéo : le résumé de San Antonio Spurs - Los Angeles Clippers (111-106, a.p.) avec les 46 points de Victor Wembanyama",
-   "u": "https://www.lequipe.fr/Basket/Video/Nba-video-le-resume-de-san-antonio-spurs-los-angeles-clippers-111-106-a-p-avec-les-46-points-de-victor-wembanyama/20247664#at_medium=RSS_feeds",
+   "t": "Septième de Serie A, une Juventus sans idée, sifflée et surprise par Monza à domicile",
+   "u": "https://www.lequipe.fr/Football/Actualites/Septieme-de-serie-a-une-juventus-sans-idee-sifflee-et-surprise-par-monza-a-domicile/1751022#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
