@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:48:50+00:00",
+ "atualizado": "2026-12-16T00:31:56+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Bap exalta Barroca no Flamengo: \"Profissional de futebol brasileiro que mais me impressionou em 10 anos\"",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/bap-exalta-barroca-no-flamengo-profissional-de-futebol-brasileiro-que-mais-me-impressionou-em-10-anos.ghtml",
+     "t": "Tevez define time de despedida com Messi, Rooney, Buffon, Betão e campeão da Libertadores pelo Flamengo; veja lista completa",
+     "u": "https://www.espn.com.br/futebol/artigo/_/id/17644234/tevez-define-time-despedida-messi-rooney-buffon-betao-campeao-libertadores-flamengo-veja-lista-completa",
+     "f": "ESPN Brasil",
+     "alta": true
+    },
+    {
+     "t": "Técnico campeão da Copinha assume o comando do sub-17 do Palmeiras",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/mairon-cesar-tecnico-palmeiras-sub-17/",
+     "f": "Gazeta Esportiva",
+     "alta": true
+    },
+    {
+     "t": "Resumo da Central: Palmeiras quer Danilo, Santos traça prioridades e novela Yuri Alberto x Corinthians",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/15/resumo-da-central-palmeiras-quer-danilo-santos-traca-prioridades-e-novela-yuri-alberto-x-corinthians.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Goleira do Palmeiras se pronuncia após defender pênalti da namorada em semi contra o São Paulo",
-     "u": "https://www.gazetaesportiva.com/times/sao-paulo/goleira-palmeiras-desabafo-defesa-penalti-namorada/",
+     "t": "Campinas e Cruzeiro estreiam com derrotas no Mundial de Clubes de vôlei masculino",
+     "u": "https://www.gazetaesportiva.com/mais-esportes/volei/campinas-cruzeiro-estreiam-derrotas-mundial-clubes-volei/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Bicampeão da Libertadores pelo Palmeiras trata lesão em time da Série D",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/bicampeao-da-libertadores-pelo-palmeiras-mayke-trata-lesao-em-time-da-serie-d/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Resumo da Central: Cuca fica no Santos, Fluminense põe preço por Martinelli e Vila quer Deyverson",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/14/resumo-da-central-cuca-fica-no-santos-fluminense-poe-preco-por-martinelli-e-vila-quer-deyverson.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "NFL DFS, Jaguars vs. Steelers: Top daily Fantasy picks, lineups, advice for 'Monday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-jaguars-steelers-daily-fantasy-picks-strategy-draftkings-fanudel-lineups-strategy-advice-monday-night-football-contests/",
+     "t": "Use FanDuel promo code to get $200 bonus bets for North Carolina vs. NC State, NBA, college football",
+     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-north-carolina-vs-nc-state-nba-college-basketball/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Steelers vs. Jaguars odds, NFL Week 14 picks, player props: Expert's best bets for Monday Night Football",
-     "u": "https://www.cbssports.com/betting/news/steelers-vs-jaguars-odds-picks-player-props-experts-nfl-week-14-best-bets-for-monday-night-football/",
+     "t": "'We didn't let it defeat us': The resilient Celtics bounce back in the NBA Cup",
+     "u": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around",
+     "f": "ESPN NBA",
+     "alta": false
+    },
+    {
+     "t": "NBA buzz: Latest news, updates and intel for the season",
+     "u": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+     "f": "ESPN NBA",
+     "alta": false
+    },
+    {
+     "t": "Spurs vs. Cavaliers prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 15 from advanced model",
+     "u": "https://www.cbssports.com/betting/news/spurs-cavaliers-prediction-odds-time-2026-nba-picks-bets-tuesday-december-15/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Fact Check: FAKE Video Shows Tyson Fury In Restore Britain Hat And T-Shirt Before Joshua Fight -- Items Were Digitally Added",
-     "u": "https://sports.yahoo.com/boxing/articles/fact-check-fake-video-shows-033252282.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "76ers make NBA history for all the wrong reasons vs. Magic",
-     "u": "https://sports.yahoo.com/nba/articles/76ers-nba-history-wrong-reasons-033000203.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,15 @@
    },
    "noticias": [
     {
-     "t": "Os árbitros para os jogos de Benfica, FC Porto e Sporting na Taça de Portugal",
-     "u": "https://www.abola.pt/noticias/os-arbitros-para-os-jogos-de-benfica-fc-porto-e-sporting-na-taca-de-portugal-2026121422522613081",
+     "t": "Sporting: Maxi Araújo está oficialmente suspenso",
+     "u": "https://www.abola.pt/noticias/sporting-maxi-araujo-esta-oficialmente-suspenso-2026121522445192052",
      "f": "A Bola",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Serie A: Monza surpreende em Turim e vence Juventus com reviravolta",
-     "u": "https://www.abola.pt/noticias/serie-a-monza-surpreende-em-turim-e-vence-juventus-com-reviravolta-2026121421195398403",
+     "t": "Formado no Sporting que custou €98 milhões leva 'puxão de orelhas' no Tottenham",
+     "u": "https://www.abola.pt/noticias/formado-no-sporting-que-custou-euro98-milhoes-leva-puxao-de-orelhas-no-tottenham-2026121517212983660",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Houston Rockets-New York Knicks, ao minuto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/houston-rockets-new-york-knicks-ao-minuto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Neemias Queta de volta: siga o Boston Celtics-Washington Wizards, ao minuto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-de-volta-siga-o-boston-celtics-washington-wizards-ao-minuto",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -113,14 +101,14 @@
    },
    "noticias": [
     {
-     "t": "Otro pelotazo comercial del FC Barcelona",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263164/pelotazo-comercial-fc-barcelona.html",
+     "t": "99-100: Sonoro tropiezo del Real Madrid ante el Bayern",
+     "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261215/1004263587/99-100-sonoro-tropiezo-real-madrid-bayern.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "El FC Barcelona y el presidente Laporta dan su pésame por la muerte de Pasqual Maragall",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262721/fc-barcelona-expresa-condolencias-muerte-pasqual-maragall.html",
+     "t": "El circuit de Barcelona-Catalunya publica su calendario deportivo 2027, el primero sin F1 desde 1991",
+     "u": "https://www.mundodeportivo.com/motor/motogp/20261215/1004263462/circuit-barcelona-catalunya-publica-calendario-deportivo-2027-primero-f1-1991.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -147,27 +135,27 @@
    },
    "noticias": [
     {
-     "t": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
-     "u": "https://www.skysports.com/f1/news/12040/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+     "t": "Jofra Archer can take his England career to next level if used properly in South Africa | Mark Ramprakash",
+     "u": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
+     "u": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Carpenter ready for Chelsea's ‘must-win’ match in Champions League",
+     "u": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Papers: PSG join race for Arsenal target Nusa",
-     "u": "https://www.skysports.com/football/news/12040/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
+     "t": "Man City latest: 'Cherki could be new Cantona - but has problem in a Maresca side'",
+     "u": "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
      "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
-     "u": "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,27 +169,21 @@
    },
    "noticias": [
     {
-     "t": "Impacto en la Fórmula 1: el director de Ferrari Fred Vasseur renunció a su cargo tras la crisis interna que se desató entre Leclerc y Hamilton",
-     "u": "https://www.infobae.com/deportes/2026/12/14/impacto-en-la-formula-1-el-director-de-ferrari-fred-vasseur-renuncio-a-su-cargo-tras-la-crisis-interna-que-se-desato-entra-leclerc-y-hamilton/",
+     "t": "Verón contó el día que la barra del Lazio le pidió que se borrara el tatuaje del Che Guevara: el giro inesperado cuando ganó la Serie A",
+     "u": "https://www.infobae.com/deportes/2026/12/15/veron-conto-el-dia-que-la-barra-del-lazio-le-pidio-que-se-borrara-el-tatuaje-del-che-guevara-el-giro-inesperado-cuando-gano-la-serie-a/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Venció dos veces al cáncer y se despide del fútbol con una Eurocopa y cinco títulos con el Inter: “He caído y me he levantado”",
-     "u": "https://www.infobae.com/deportes/2026/12/14/vencio-dos-veces-al-cancer-y-se-despide-del-futbol-con-una-eurocopa-y-cinco-titulos-con-el-inter-he-caido-y-me-he-levantado/",
+     "t": "Campazzo la rompió, pero erró el triple del final y Real Madrid perdió por un punto en la Euroliga",
+     "u": "https://www.ole.com.ar/basquet/campazzo-euroliga-triple-real-madrid-bayern-munich-euroliga_0_fszYY6B96E.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "El presidente del Atlético de Madrid habló sobre el \"calvario\" de Julián Álvarez tras su pase frustrado al Barcelona: \"Sigue pasándolo\"",
+     "u": "https://www.infobae.com/deportes/2026/12/15/el-presidente-del-atletico-de-madrid-hablo-sobre-el-calvario-de-julian-alvarez-tras-su-pase-frustrado-al-barcelona-sigue-pasandolo/",
      "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "El Comisionado de la MLS dejó atrás su cruce con Messi y lo llenó de elogios: \"Le mostró al mundo cómo cambió la liga\"",
-     "u": "https://www.ole.com.ar/futbol-internacional/don-garber-comisionado-mls-dejo-cruce-lionel-messi-dijo_0_iXAlMnvR7x.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "\"Cuando el mundo se detiene\", el documental que repasa el Mundial 2026, con la narración de Guillermo Francella",
-     "u": "https://www.ole.com.ar/mundial/mundial-2026/mundial-serie-documental-2026-paises_0_cF2CCqjO4D.html",
-     "f": "Olé",
      "alta": false
     }
    ]
@@ -237,14 +219,14 @@
    },
    "noticias": [
     {
-     "t": "Septième de Serie A, une Juventus sans idée, sifflée et surprise par Monza à domicile",
-     "u": "https://www.lequipe.fr/Football/Actualites/Septieme-de-serie-a-une-juventus-sans-idee-sifflee-et-surprise-par-monza-a-domicile/1751022#at_medium=RSS_feeds",
+     "t": "Impliqué sur quatre buts contre Bradford avec Manchester City, Rayan Cherki égale son record sur un seul match établi à 16 ans lors d'un Nantes-OL",
+     "u": "https://www.lequipe.fr/Football/Actualites/Implique-sur-quatre-buts-contre-bradford-avec-manchester-city-rayan-cherki-egale-son-record-sur-un-seul-match-etabli-a-16-ans-lors-d-un-nantes-ol/1751215#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Benfica vient à bout de Braga au buzzer dans un choc spectaculaire et reste au contact de Porto",
-     "u": "https://www.lequipe.fr/Football/Actualites/Benfica-vient-a-bout-de-braga-au-buzzer-dans-un-choc-spectaculaire-et-reste-au-contact-de-porto/1751027#at_medium=RSS_feeds",
+     "t": "Les favoris Tours et Montpellier déjà au tapis en Coupe de France",
+     "u": "https://www.lequipe.fr/Volley-ball/Actualites/Les-favoris-tours-et-montpellier-deja-au-tapis-en-coupe-de-france/1751210#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,43 +235,43 @@
  ],
  "destaques": [
   {
-   "t": "Bap exalta Barroca no Flamengo: \"Profissional de futebol brasileiro que mais me impressionou em 10 anos\"",
-   "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/bap-exalta-barroca-no-flamengo-profissional-de-futebol-brasileiro-que-mais-me-impressionou-em-10-anos.ghtml",
-   "f": "ge",
-   "alta": false,
+   "t": "Tevez define time de despedida com Messi, Rooney, Buffon, Betão e campeão da Libertadores pelo Flamengo; veja lista completa",
+   "u": "https://www.espn.com.br/futebol/artigo/_/id/17644234/tevez-define-time-despedida-messi-rooney-buffon-betao-campeao-libertadores-flamengo-veja-lista-completa",
+   "f": "ESPN Brasil",
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "NFL DFS, Jaguars vs. Steelers: Top daily Fantasy picks, lineups, advice for 'Monday Night Football'",
-   "u": "https://www.cbssports.com/betting/news/nfl-dfs-jaguars-steelers-daily-fantasy-picks-strategy-draftkings-fanudel-lineups-strategy-advice-monday-night-football-contests/",
+   "t": "Use FanDuel promo code to get $200 bonus bets for North Carolina vs. NC State, NBA, college football",
+   "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-north-carolina-vs-nc-state-nba-college-basketball/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Os árbitros para os jogos de Benfica, FC Porto e Sporting na Taça de Portugal",
-   "u": "https://www.abola.pt/noticias/os-arbitros-para-os-jogos-de-benfica-fc-porto-e-sporting-na-taca-de-portugal-2026121422522613081",
+   "t": "Sporting: Maxi Araújo está oficialmente suspenso",
+   "u": "https://www.abola.pt/noticias/sporting-maxi-araujo-esta-oficialmente-suspenso-2026121522445192052",
    "f": "A Bola",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Otro pelotazo comercial del FC Barcelona",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261214/1004263164/pelotazo-comercial-fc-barcelona.html",
+   "t": "99-100: Sonoro tropiezo del Real Madrid ante el Bayern",
+   "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261215/1004263587/99-100-sonoro-tropiezo-real-madrid-bayern.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
-   "u": "https://www.skysports.com/f1/news/12040/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
-   "f": "Sky Sports",
+   "t": "Jofra Archer can take his England career to next level if used properly in South Africa | Mark Ramprakash",
+   "u": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket",
+   "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Impacto en la Fórmula 1: el director de Ferrari Fred Vasseur renunció a su cargo tras la crisis interna que se desató entre Leclerc y Hamilton",
-   "u": "https://www.infobae.com/deportes/2026/12/14/impacto-en-la-formula-1-el-director-de-ferrari-fred-vasseur-renuncio-a-su-cargo-tras-la-crisis-interna-que-se-desato-entra-leclerc-y-hamilton/",
+   "t": "Verón contó el día que la barra del Lazio le pidió que se borrara el tatuaje del Che Guevara: el giro inesperado cuando ganó la Serie A",
+   "u": "https://www.infobae.com/deportes/2026/12/15/veron-conto-el-dia-que-la-barra-del-lazio-le-pidio-que-se-borrara-el-tatuaje-del-che-guevara-el-giro-inesperado-cuando-gano-la-serie-a/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,8 +284,8 @@
    "pais": "IT"
   },
   {
-   "t": "Septième de Serie A, une Juventus sans idée, sifflée et surprise par Monza à domicile",
-   "u": "https://www.lequipe.fr/Football/Actualites/Septieme-de-serie-a-une-juventus-sans-idee-sifflee-et-surprise-par-monza-a-domicile/1751022#at_medium=RSS_feeds",
+   "t": "Impliqué sur quatre buts contre Bradford avec Manchester City, Rayan Cherki égale son record sur un seul match établi à 16 ans lors d'un Nantes-OL",
+   "u": "https://www.lequipe.fr/Football/Actualites/Implique-sur-quatre-buts-contre-bradford-avec-manchester-city-rayan-cherki-egale-son-record-sur-un-seul-match-etabli-a-16-ans-lors-d-un-nantes-ol/1751215#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
