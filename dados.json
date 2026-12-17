@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T21:53:12+00:00",
+ "atualizado": "2026-12-17T02:32:35+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Jorginho, do Flamengo, é punido com quatro meses de suspensão por teste positivo em exame antidoping",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/jorginho-do-flamengo-e-punido-com-quatro-meses-de-suspensao-por-teste-positivo-em-exame-antidoping.ghtml",
-     "f": "ge",
-     "alta": true
-    },
-    {
-     "t": "De volta à Série A, Vila Nova anuncia contratação de zagueiro ex-Flamengo e Benfica",
-     "u": "https://www.gazetaesportiva.com/times/vila-nova-go/de-volta-a-serie-a-vila-nova-anuncia-contratacao-de-zagueiro-ex-flamengo-e-benfica/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Jornal coloca campeão mundial pela Argentina no radar do Atlético-MG para 2027",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/16/jornal-argentino-coloca-lateral-do-lyon-no-radar-do-atletico-mg-para-2027.ghtml",
+     "t": "Resumo da Central: Guanaes no São Paulo, Atlético mira campeão mundial e Cebolinha disputado",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/16/resumo-da-central-guanaes-no-sao-paulo-atletico-mira-campeao-mundial-e-cebolinha-disputado.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Internacional anuncia Júlio Rondinelli como diretor executivo de futebol",
-     "u": "https://www.gazetaesportiva.com/times/internacional/internacional-anuncia-julio-rondinelli-diretor-executivo-futebol/",
+     "t": "Fiorentina vence Napoli nos pênaltis e avança às quartas da Copa da Itália",
+     "u": "https://www.gazetaesportiva.com/times/fiorentina/fiorentina-vence-napoli-penaltis-avanca-quartas-copa-italia/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Cruzeiro vence a primeira, e Campinas dá adeus ao Mundial de Clubes",
+     "u": "https://www.gazetaesportiva.com/mais-esportes/volei/cruzeiro-vence-a-primeira-e-campinas-da-adeus-ao-mundial-de-clubes/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Atlético-MG tem reunião com Rodrigo Caetano na busca por substituto de Bracks; veja detalhes",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/16/atletico-mg-tem-reuniao-com-rodrigo-caetano-na-busca-por-substituo-de-bracks-veja-detalhes.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Real Madrid add Inter Milan star to midfielder wishlist",
-     "u": "https://sports.yahoo.com/soccer/articles/real-madrid-add-inter-milan-214500654.html",
+     "t": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
+     "u": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Klara Buhl leads Bayern to surprise 4-2 win over Barcelona to close league phase of Women's Champions League",
+     "u": "https://www.cbssports.com/soccer/news/klara-buhl-leads-bayern-to-surprise-4-2-win-over-barcelona-to-close-league-phase-of-womens-champions-league/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Andy Beshear has connected with Pelicans owner about NBA relocation to Kentucky",
+     "u": "https://sports.yahoo.com/nba/articles/andy-beshear-connected-pelicans-owner-021640311.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Lakers vs. Timberwolves prediction, odds, time: 2026 NBA picks for Wednesday, Dec. 16 from advanced model",
-     "u": "https://www.cbssports.com/betting/news/lakers-timberwolves-prediction-odds-time-2026-nba-picks-best-bets-wednesday-december-16/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "NBA expected to approve Las Vegas expansion team for $10.5 billion; Seattle process will go into 2027",
-     "u": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Drake Maye to travel with Patriots for Week 15 'Monday Night Football' game against Chiefs as latest recovery step",
-     "u": "https://sports.yahoo.com/nfl/breaking-news/article/drake-maye-to-travel-with-patriots-for-week-15-monday-night-football-game-against-chiefs-as-latest-recovery-step-214753386.html",
+     "t": "Sources: Nuggets actively engaged in trade talks surrounding Aaron Gordon",
+     "u": "https://sports.yahoo.com/nba/articles/sources-nuggets-actively-engaged-trade-022111388.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Mundial de Clubes: fundo de solidariedade deixa Benfica e FC Porto de fora",
-     "u": "https://www.abola.pt/noticias/mundial-de-clubes-fundo-de-solidariedade-deixa-benfica-e-fc-porto-de-fora-2026121617505313698",
+     "t": "Namorada de Debast participa em reality show em França (fotos)",
+     "u": "https://www.abola.pt/noticias/namorada-de-debast-participa-em-reality-show-em-franca-fotos-2026121616370692395",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Sporting-Atlético, 2-1 (intervalo)",
-     "u": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/sporting-atletico-em-direto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Ouça o relato do Sporting-Atlético na CM Rádio",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/ouca-o-relato-do-sporting-atletico-na-cm-radio",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "O desconhecido que encanta Inglaterra e já supera Haaland",
-     "u": "https://www.abola.pt/noticias/o-desconhecido-que-encanta-inglaterra-e-ja-supera-haaland-2026121619550560603",
+     "t": "Entrada das equipas no Sporting-Atlético",
+     "u": "https://www.abola.pt/video/entrada-das-equipas-no-sporting-atletico-2026121620531257681",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "A crónica do Sporting-Atlético, 7-1: Quando a goleada está Tapadinha",
+     "u": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/a-cronica-do-sporting-atletico-7-1-quando-a-goleada-esta-tapadinha",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Callai e a estreia no Sporting: «Uma pessoa entendida do futebol disse-me que nunca iria ser guarda-redes de equipa grande»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/callai-e-a-estreia-no-sporting-uma-pessoa-entendida-do-futebol-disse-me-que-nunca-iria-ser-guarda-redes-de-equipa-grande",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -113,14 +113,14 @@
    },
    "noticias": [
     {
-     "t": "Roma - Real Madrid, en directo",
-     "u": "https://www.mundodeportivo.com/futbol/femenino/champions-league/20261216/1004263879/roma-real-madrid-el-partido-futbol-hoy-en-directo-champions-league-femenina-ext-pau.html",
+     "t": "1-6: El Real Madrid golea a la Roma y cierra invicto la fase liga",
+     "u": "https://www.mundodeportivo.com/futbol/femenino/20261216/1004264014/1-6-real-madrid-golea-roma-cierra-invicto-fase-liga.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Bayern - Barça, en directo",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263395/bayern-barca-directo-champions-league-futbol-femenino-jornada-6.html",
+     "t": "4-2: El Bayern y Bühl atropellan a un Barça de dos caras",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004264001/4-2-bayern-buehl-atropellan-barca-dos-caras.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "WCL LIVE! Russo nets Arsenal hat-trick, Chelsea and Man City cruising",
-     "u": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
      "t": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
      "u": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "South Africa vs England: Nasser analyses key battles ahead of first Test",
-     "u": "https://www.skysports.com/cricket/news/12040/13624529/south-africa-vs-england-nasser-hussain-hopes-joe-root-can-overcome-lbw-issues-and-identifies-hosts-weakness",
-     "f": "Sky Sports",
+     "t": "Why Arsenal & Man City enter play-offs without fear",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Batter McKinney ruled out of England tour",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
+     "u": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Un futbolista de Boca Juniors pasó por el quirófano en plenas vacaciones y peligra su arranque de temporada",
-     "u": "https://www.infobae.com/deportes/2026/12/16/un-futbolista-de-boca-juniors-paso-por-el-quirofano-en-plenas-vacaciones-y-peligra-su-arranque-de-temporada/",
-     "f": "Infobae",
-     "alta": true
-    },
-    {
      "t": "World Rugby modificó el formato del Mundial Juvenil 2027: Argentina debutará frente a Irlanda",
      "u": "https://www.infobae.com/deportes/2026/12/16/world-rugby-modifico-el-formato-del-mundial-juvenil-2027-argentina-debutara-frente-a-irlanda/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Central Córdoba tendría acordada la llegada del Vasco Azconzábal",
-     "u": "https://www.ole.com.ar/futbol-primera/centralcordoba-juanmanuelazconzabal-santiagodelestero-alanaguerre-primeradivision_0_SvoSr14BRx.html",
+     "t": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
+     "u": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Renovó Sosa en Estudiantes: ¿cuántos jugadores mayores de 40 años quedan en la Liga Profesional?",
+     "u": "https://www.ole.com.ar/futbol-primera/renovo-sosa-estudiantes-jugadores-mayores-40-anos_0_IhozvcM3CP.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Di Lollo, un año inolvidable y el desafío 2027 para Boca: “Vamos por mucho más\"",
-     "u": "https://www.ole.com.ar/boca-juniors/lautarodilollo-boca-copasudamericana-river-superclasico-copaargentina-bombonera-bocapredio-facundoherrera-asistencia-instagram_0_kdCPfTBHAf.html",
+     "t": "El jugador de Flamengo que fue suspendido por doping y estará fuera cuatro meses",
+     "u": "https://www.ole.com.ar/futbol-internacional/america/jorginho-flamengo-conmebol-copalibertadores-brasileirao-fifa_0_Yw83D28RYp.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Pedro Oliveira, président du Mans FC : « Je trouve que la Ligue 1 est plus intéressante à suivre que la Liga et la Bundesliga »",
-     "u": "https://www.lequipe.fr/Football/Article/Pedro-oliveira-president-du-mans-fc-je-trouve-que-la-ligue-1-est-plus-interessante-a-suivre-que-la-liga-et-la-bundesliga/1751391#at_medium=RSS_feeds",
+     "t": "Gap bat Chamonix et se qualifie à son tour pour les demi-finales de la Coupe de France",
+     "u": "https://www.lequipe.fr/Hockey-sur-glace/Actualites/Gap-bat-chamonix-et-se-qualifie-a-son-tour-pour-les-demi-finales-de-la-coupe-de-france/1751439#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Reprise en Algarve, triptyque ardennais, Tour de Suisse et surtout retour sur le Tour de France : le programme complet de Paul Seixas en 2027",
-     "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Reprise-en-algarve-triptyque-ardennais-tour-de-suisse-et-surtout-retour-sur-le-tour-de-france-le-programme-complet-de-paul-seixas-en-2027/1751322#at_medium=RSS_feeds",
+     "t": "Ligue des champions : OL Lyonnes boucle la phase de ligue en tête, le PSG et le Paris FC qualifiés en play-offs",
+     "u": "https://www.lequipe.fr/Football/Actualites/Ligue-des-champions-ol-lyonnes-boucle-la-phase-de-ligue-en-tete-le-psg-et-le-paris-fc-qualifies-en-play-offs/1751423#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,45 +253,45 @@
  ],
  "destaques": [
   {
-   "t": "Jorginho, do Flamengo, é punido com quatro meses de suspensão por teste positivo em exame antidoping",
-   "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/16/jorginho-do-flamengo-e-punido-com-quatro-meses-de-suspensao-por-teste-positivo-em-exame-antidoping.ghtml",
+   "t": "Resumo da Central: Guanaes no São Paulo, Atlético mira campeão mundial e Cebolinha disputado",
+   "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/16/resumo-da-central-guanaes-no-sao-paulo-atletico-mira-campeao-mundial-e-cebolinha-disputado.ghtml",
    "f": "ge",
-   "alta": true,
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Real Madrid add Inter Milan star to midfielder wishlist",
-   "u": "https://sports.yahoo.com/soccer/articles/real-madrid-add-inter-milan-214500654.html",
-   "f": "Yahoo Sports",
+   "t": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
+   "u": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Mundial de Clubes: fundo de solidariedade deixa Benfica e FC Porto de fora",
-   "u": "https://www.abola.pt/noticias/mundial-de-clubes-fundo-de-solidariedade-deixa-benfica-e-fc-porto-de-fora-2026121617505313698",
+   "t": "Namorada de Debast participa em reality show em França (fotos)",
+   "u": "https://www.abola.pt/noticias/namorada-de-debast-participa-em-reality-show-em-franca-fotos-2026121616370692395",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Roma - Real Madrid, en directo",
-   "u": "https://www.mundodeportivo.com/futbol/femenino/champions-league/20261216/1004263879/roma-real-madrid-el-partido-futbol-hoy-en-directo-champions-league-femenina-ext-pau.html",
+   "t": "1-6: El Real Madrid golea a la Roma y cierra invicto la fase liga",
+   "u": "https://www.mundodeportivo.com/futbol/femenino/20261216/1004264014/1-6-real-madrid-golea-roma-cierra-invicto-fase-liga.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-   "u": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+   "t": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+   "u": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Un futbolista de Boca Juniors pasó por el quirófano en plenas vacaciones y peligra su arranque de temporada",
-   "u": "https://www.infobae.com/deportes/2026/12/16/un-futbolista-de-boca-juniors-paso-por-el-quirofano-en-plenas-vacaciones-y-peligra-su-arranque-de-temporada/",
+   "t": "World Rugby modificó el formato del Mundial Juvenil 2027: Argentina debutará frente a Irlanda",
+   "u": "https://www.infobae.com/deportes/2026/12/16/world-rugby-modifico-el-formato-del-mundial-juvenil-2027-argentina-debutara-frente-a-irlanda/",
    "f": "Infobae",
-   "alta": true,
+   "alta": false,
    "pais": "AR"
   },
   {
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Pedro Oliveira, président du Mans FC : « Je trouve que la Ligue 1 est plus intéressante à suivre que la Liga et la Bundesliga »",
-   "u": "https://www.lequipe.fr/Football/Article/Pedro-oliveira-president-du-mans-fc-je-trouve-que-la-ligue-1-est-plus-interessante-a-suivre-que-la-liga-et-la-bundesliga/1751391#at_medium=RSS_feeds",
+   "t": "Gap bat Chamonix et se qualifie à son tour pour les demi-finales de la Coupe de France",
+   "u": "https://www.lequipe.fr/Hockey-sur-glace/Actualites/Gap-bat-chamonix-et-se-qualifie-a-son-tour-pour-les-demi-finales-de-la-coupe-de-france/1751439#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
