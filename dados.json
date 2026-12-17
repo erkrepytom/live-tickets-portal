@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T16:41:47+00:00",
+ "atualizado": "2026-12-17T21:19:29+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Jair Ventura promete time com a cara do Inter e reitera confiança em retorno à Série A",
-     "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/17/jair-ventura-promete-time-com-a-cara-do-inter-e-reitera-confianca-em-retorno-a-serie-a.ghtml",
-     "f": "ge",
-     "alta": false
+     "t": "Jogadores do Chelsea interrompem coletiva de Xabi Alonso",
+     "u": "https://www.gazetaesportiva.com/times/chelsea/jogadores-do-chelsea-interrompem-coletiva-de-xabi-alonso/",
+     "f": "Gazeta Esportiva",
+     "alta": true
     },
     {
-     "t": "Al Ahly x Cruzeiro - Mundial de Clubes de Vôlei Masculino 2026 - Ao vivo - globoesporte.com",
-     "u": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/17-12-2026/al-ahly-cruzeiro.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Ex-São Paulo e Santos, Thiago Ribeiro é anunciado pelo Fast Clube para 2027",
-     "u": "https://www.gazetaesportiva.com/futebol/fast-clube-anuncia-thiago-ribeiro-ex-sao-paulo-e-santos-para-2027/",
+     "t": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo entre Nuggets e Blazers",
+     "u": "https://www.gazetaesportiva.com/campeonatos/nba/nba-multa-jokic-ja-morant-confusao-nuggets-trail-blazers/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Suspensão de Roque no STJD alimenta polêmicas entre Palmeiras e Flamengo",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/suspensao-de-roque-no-stjd-alimenta-polemicas-entre-palmeiras-e-flamengo/",
-     "f": "Gazeta Esportiva",
+     "t": "Palmeiras x Boca Juniors: veja data e horário dos jogos da Recopa",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/palmeiras-x-boca-juniors-veja-data-e-horario-dos-jogos-da-recopa.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Real Ávila x Real Madrid - Copa do Rei 2026-2027 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/copa-do-rei-da-espanha/jogo/17-12-2026/real-avila-realmadrid.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations",
-     "u": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "NFL DFS, 49ers vs. Chargers: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-49ers-chargers-daily-fantasy-picks-fanduel-draftkings-lineup-advice-thursday-night-football-contests/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Verstappen’s biggest clashes with Lambiase as Red Bull engineer departs F1 team",
-     "u": "https://sports.yahoo.com/f1/articles/verstappen-biggest-clashes-lambiase-red-163000374.html",
+     "t": "Is Boston finally becoming a soccer city? How the New England Revolution can cap a transformative year with a historic MLS Cup triumph",
+     "u": "https://sports.yahoo.com/soccer/articles/boston-finally-becoming-soccer-city-210213354.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Report André will join Napoli from Corinthians for €10m plus bonus",
-     "u": "https://sports.yahoo.com/soccer/articles/report-andr-join-napoli-corinthians-162400853.html",
+     "t": "Use DraftKings promo code to get $150 in bonus bets for 49ers vs. Chargers, NFL Thursday Night Football",
+     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-49ers-vs-chargers-nfl-thursday-night-football/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+     "u": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-week-15-nfl-thursday-night-football-picks-tnf-best-bets/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "José Mourinho fires warning message to Real Madrid squad",
+     "u": "https://sports.yahoo.com/soccer/articles/jos-mourinho-fires-warning-message-210500992.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Dona do PSG anuncia acordo com a NBA: campeão francês mais perto de entrar na nova liga?",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/dona-do-psg-anuncia-acordo-com-a-nba-campeao-frances-mais-perto-de-entrar-na-nova-liga",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Presidente do PSG elogia Luis Enrique após conquista da Intercontinental: «Mudou o futebol»",
-     "u": "https://www.record.pt/internacional/paises/franca/psg/detalhe/presidente-do-psg-elogia-luis-enrique-apos-conquista-da-intercontinental-mudou-o-futebol",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Real Madrid: Mourinho perde novamente defesa-central",
-     "u": "https://www.abola.pt/noticias/real-madrid-mourinho-perde-novamente-defesa-central-2026121714020730024",
+     "t": "Não é só dinheiro: Real Madrid e Barcelona querem Haaland, mas há entraves",
+     "u": "https://www.abola.pt/noticias/nao-e-so-dinheiro-real-madrid-e-barcelona-querem-haaland-mas-ha-entraves-2026121717104473418",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Insólito em Inglaterra: jogador de 17 anos expulso por urinar junto ao relvado",
-     "u": "https://www.abola.pt/noticias/insolito-em-inglaterra-jogador-de-17-anos-expulso-por-urinar-junto-ao-relvado-2026121716251216746",
+     "t": "Entra um guarda-redes, sai outro? Barcelona avança por figura do Benfica",
+     "u": "https://www.abola.pt/noticias/entra-um-guarda-redes-sai-outro-barcelona-avanca-por-figura-do-benfica-2026121717093074703",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Real Ávila-Real Madrid, em direto",
+     "u": "https://www.record.pt/internacional/paises/espanha/detalhe/real-avila-real-madrid-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Martim Fernandes com gelo no joelho esquerdo e a coxear: o final do U. Leiria-FC Porto",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/martim-fernandes-com-gelo-no-joelho-esquerdo-e-a-coxear-o-final-do-u-leiria-fc-porto",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -113,8 +113,14 @@
    },
    "noticias": [
     {
-     "t": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones de euros",
+     "t": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones",
      "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261217/1004264255/arsenal-psg-pelean-nuevo-diomande-precio-supera-100-millones-euros.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "Real Ávila - Real Madrid, en directo",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -122,12 +128,6 @@
      "t": "La historia más dura de Christian Septien: “Mi esposa falleció y en México intentaron secuestrarme”",
      "u": "https://www.marca.com/futbol/cadiz/2026/12/10/historia-dura-christian-septien-mi-esposa-fallecio-mexico-intentaron-secuestrarme.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Marc Márquez hará el saque de honor en el Barça-Real Sociedad",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html",
-     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -147,8 +147,8 @@
    },
    "noticias": [
     {
-     "t": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
-     "u": "https://www.theguardian.com/sport/2026/dec/17/headline",
+     "t": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+     "u": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
      "f": "The Guardian",
      "alta": false
     },
@@ -193,14 +193,14 @@
      "alta": false
     },
     {
-     "t": "Independiente Rivadavia enfrentará a The Strongest en la Fase 2 de la Libertadores y el Santos de Neymar irá contra Everton",
-     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/sorteo-fase-previa-libertadores-independiente-rivadavia-santos-neymar_0_rF3BZYtSuK.html",
+     "t": "Oficial: día y horario para la Recopa Sudamericana 2027 entre Boca y Palmeiras",
+     "u": "https://www.ole.com.ar/futbol-internacional/america/oficial-fecha-dia-horario-recopa-sudamericana-boca-vs-palmeiras-febrero-2027_0_sB4qnTW7U0.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
-     "u": "https://www.ole.com.ar/boca-juniors/refuerzos-pidio-rodolfo-arruabarrena-juan-roman-riquelme-mercado-pases-boca_0_qbg7ZarUsQ.html",
+     "t": "El mundialista con Inglaterra que fue detenido por agredir a un policía",
+     "u": "https://www.ole.com.ar/futbol-internacional/paul-ince-incidente-policia-inglaterra-ex-jugador-manchester-united-liverpool_0_YCdbpYHSo1.html",
      "f": "Olé",
      "alta": false
     }
@@ -243,8 +243,8 @@
      "alta": false
     },
     {
-     "t": "Brad Stevens, président des opérations basket des Boston Celtics, prolongé sur plusieurs saisons",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Brad-stevens-president-des-operations-basket-des-boston-celtics-prolonge-sur-plusieurs-saisons/1751553#at_medium=RSS_feeds",
+     "t": "Kevin Aymoz ou Adam Siao Him Fa ? Le seul ticket pour les Championnats d'Europe devrait se jouer... aux Championnats de France",
+     "u": "https://www.lequipe.fr/Patinage-artistique/Actualites/Kevin-aymoz-ou-adam-siao-him-fa-le-seul-ticket-pour-les-championnats-d-europe-devrait-se-jouer-aux-championnats-de-france/1751650#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,36 +253,36 @@
  ],
  "destaques": [
   {
-   "t": "Jair Ventura promete time com a cara do Inter e reitera confiança em retorno à Série A",
-   "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/17/jair-ventura-promete-time-com-a-cara-do-inter-e-reitera-confianca-em-retorno-a-serie-a.ghtml",
-   "f": "ge",
-   "alta": false,
+   "t": "Jogadores do Chelsea interrompem coletiva de Xabi Alonso",
+   "u": "https://www.gazetaesportiva.com/times/chelsea/jogadores-do-chelsea-interrompem-coletiva-de-xabi-alonso/",
+   "f": "Gazeta Esportiva",
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations",
-   "u": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
-   "f": "CBS Sports",
+   "t": "Is Boston finally becoming a soccer city? How the New England Revolution can cap a transformative year with a historic MLS Cup triumph",
+   "u": "https://sports.yahoo.com/soccer/articles/boston-finally-becoming-soccer-city-210213354.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Dona do PSG anuncia acordo com a NBA: campeão francês mais perto de entrar na nova liga?",
-   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/dona-do-psg-anuncia-acordo-com-a-nba-campeao-frances-mais-perto-de-entrar-na-nova-liga",
-   "f": "Record",
+   "t": "Não é só dinheiro: Real Madrid e Barcelona querem Haaland, mas há entraves",
+   "u": "https://www.abola.pt/noticias/nao-e-so-dinheiro-real-madrid-e-barcelona-querem-haaland-mas-ha-entraves-2026121717104473418",
+   "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones de euros",
+   "t": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones",
    "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261217/1004264255/arsenal-psg-pelean-nuevo-diomande-precio-supera-100-millones-euros.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
-   "u": "https://www.theguardian.com/sport/2026/dec/17/headline",
+   "t": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+   "u": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
