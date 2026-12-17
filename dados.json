@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:04:52+00:00",
+ "atualizado": "2026-12-17T16:41:47+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,14 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Suspensão de Roque no STJD alimenta polêmicas entre Palmeiras e Flamengo",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/suspensao-de-roque-no-stjd-alimenta-polemicas-entre-palmeiras-e-flamengo/",
+     "t": "Jair Ventura promete time com a cara do Inter e reitera confiança em retorno à Série A",
+     "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/17/jair-ventura-promete-time-com-a-cara-do-inter-e-reitera-confianca-em-retorno-a-serie-a.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Al Ahly x Cruzeiro - Mundial de Clubes de Vôlei Masculino 2026 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/mg/triangulo-mineiro/volei/jogo/17-12-2026/al-ahly-cruzeiro.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Ex-São Paulo e Santos, Thiago Ribeiro é anunciado pelo Fast Clube para 2027",
+     "u": "https://www.gazetaesportiva.com/futebol/fast-clube-anuncia-thiago-ribeiro-ex-sao-paulo-e-santos-para-2027/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Fiorentina vence Napoli nos pênaltis e avança às quartas da Copa da Itália",
-     "u": "https://www.gazetaesportiva.com/times/fiorentina/fiorentina-vence-napoli-penaltis-avanca-quartas-copa-italia/",
+     "t": "Suspensão de Roque no STJD alimenta polêmicas entre Palmeiras e Flamengo",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/suspensao-de-roque-no-stjd-alimenta-polemicas-entre-palmeiras-e-flamengo/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -33,28 +45,28 @@
    },
    "noticias": [
     {
-     "t": "England openers make superb start against South Africa on day one of first Test",
-     "u": "https://sports.yahoo.com/cricket/articles/england-openers-solid-start-against-074831572.html",
-     "f": "Yahoo Sports",
-     "alta": true
-    },
-    {
-     "t": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
-     "u": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
+     "t": "Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations",
+     "u": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
      "f": "CBS Sports",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Use FanDuel promo code to get $200 bonus bets for Fresno State-South Alabama, Heat-Grizzlies NBA on Wednesday",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-fresno-state-south-alabama-heat-grizzlies-nba-on-wednesday/",
+     "t": "NFL DFS, 49ers vs. Chargers: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-49ers-chargers-daily-fantasy-picks-fanduel-draftkings-lineup-advice-thursday-night-football-contests/",
      "f": "CBS Sports",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Wizards take on the Knicks on 3-game losing streak",
-     "u": "https://sports.yahoo.com/nba/articles/wizards-knicks-3-game-losing-095329056.html",
+     "t": "Verstappen’s biggest clashes with Lambiase as Red Bull engineer departs F1 team",
+     "u": "https://sports.yahoo.com/f1/articles/verstappen-biggest-clashes-lambiase-red-163000374.html",
      "f": "Yahoo Sports",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Report André will join Napoli from Corinthians for €10m plus bonus",
+     "u": "https://sports.yahoo.com/soccer/articles/report-andr-join-napoli-corinthians-162400853.html",
+     "f": "Yahoo Sports",
+     "alta": false
     }
    ]
   },
@@ -67,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Neemias Queta brilha com duplo-duplo e Celtics somam oitavo triunfo consecutivo",
-     "u": "https://www.abola.pt/noticias/neemias-queta-brilha-com-duplo-duplo-e-celtics-somam-oitavo-triunfo-consecutivo-2026121707033108355",
-     "f": "A Bola",
-     "alta": true
-    },
-    {
-     "t": "Neemias Queta entra em clube exclusivo na história dos Celtics com números de encher o olho",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-entra-em-clube-exclusivo-na-historia-dos-celtics-com-numeros-de-encher-o-olho",
-     "f": "Record",
-     "alta": true
-    },
-    {
-     "t": "Liedson celebra quase meio século: as marcas do Levezinho do Sporting que saiu a ganhar no FC Porto",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/liedson-celebra-quase-meio-seculo-as-marcas-do-levezinho-do-sporting-que-saiu-a-ganhar-no-fc-porto",
+     "t": "Dona do PSG anuncia acordo com a NBA: campeão francês mais perto de entrar na nova liga?",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/dona-do-psg-anuncia-acordo-com-a-nba-campeao-frances-mais-perto-de-entrar-na-nova-liga",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Histórico visita o Sporting: «O Atlético era o clube dos carroceiros»",
-     "u": "https://www.abola.pt/video/historico-visita-o-sporting-o-atletico-era-o-clube-dos-carroceiros-2026121518505174831",
+     "t": "Presidente do PSG elogia Luis Enrique após conquista da Intercontinental: «Mudou o futebol»",
+     "u": "https://www.record.pt/internacional/paises/franca/psg/detalhe/presidente-do-psg-elogia-luis-enrique-apos-conquista-da-intercontinental-mudou-o-futebol",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Real Madrid: Mourinho perde novamente defesa-central",
+     "u": "https://www.abola.pt/noticias/real-madrid-mourinho-perde-novamente-defesa-central-2026121714020730024",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Insólito em Inglaterra: jogador de 17 anos expulso por urinar junto ao relvado",
+     "u": "https://www.abola.pt/noticias/insolito-em-inglaterra-jogador-de-17-anos-expulso-por-urinar-junto-ao-relvado-2026121716251216746",
      "f": "A Bola",
      "alta": false
     }
@@ -101,14 +113,8 @@
    },
    "noticias": [
     {
-     "t": "4-2: El Bayern y Bühl atropellan a un Barça de dos caras",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004264001/4-2-bayern-buehl-atropellan-barca-dos-caras.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Así queda el sorteo de la Champions femenina, más dura para el Barça",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004264005/asi-queda-sorteo-champions-femenina-dura-barca.html",
+     "t": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones de euros",
+     "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261217/1004264255/arsenal-psg-pelean-nuevo-diomande-precio-supera-100-millones-euros.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -116,6 +122,12 @@
      "t": "La historia más dura de Christian Septien: “Mi esposa falleció y en México intentaron secuestrarme”",
      "u": "https://www.marca.com/futbol/cadiz/2026/12/10/historia-dura-christian-septien-mi-esposa-fallecio-mexico-intentaron-secuestrarme.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Marc Márquez hará el saque de honor en el Barça-Real Sociedad",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -135,26 +147,26 @@
    },
    "noticias": [
     {
-     "t": "South Africa v England: first men’s cricket Test, day one – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+     "t": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
+     "u": "https://www.theguardian.com/sport/2026/dec/17/headline",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England 136-0 at lunch after brilliant first morning vs South Africa LIVE!",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg",
+     "t": "Highlights: Nortje stars as England collapse after super start in South Africa",
+     "u": "https://www.skysports.com/watch/video/13624964/south-africa-vs-england-first-test-day-one-highlights",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Scorecard: South Africa vs England, first Test, Johannesburg",
-     "u": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/58574bf7-5ca2-598e-aa36-02413c99fe41",
+     "t": "England collapse against Nortje-inspired South Africa after brilliant start",
+     "u": "https://www.skysports.com/cricket/news/12040/13624937/england-collapse-against-south-africa-in-first-test-as-anrich-nortje-stars-after-runs-for-ben-duckett-emilio-gay-and-asa-tribe",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Why Arsenal & Man City enter play-offs without fear",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+     "t": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     }
@@ -169,26 +181,26 @@
    },
    "noticias": [
     {
+     "t": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
+     "u": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
      "u": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "World Rugby modificó el formato del Mundial Juvenil 2027: Argentina debutará frente a Irlanda",
-     "u": "https://www.infobae.com/deportes/2026/12/16/world-rugby-modifico-el-formato-del-mundial-juvenil-2027-argentina-debutara-frente-a-irlanda/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Acá están, estos son... Los 47 clasificados a la Libertadores con River y Boca en el bombo 1",
-     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/copa-libertadores-2027-clasificados-bombos_0_Go3NC5uary.html",
+     "t": "Independiente Rivadavia enfrentará a The Strongest en la Fase 2 de la Libertadores y el Santos de Neymar irá contra Everton",
+     "u": "https://www.ole.com.ar/futbol-internacional/libertadores/sorteo-fase-previa-libertadores-independiente-rivadavia-santos-neymar_0_rF3BZYtSuK.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Partidos de hoy, jueves 17 de diciembre: agenda, horario y por dónde ver fútbol EN VIVO",
-     "u": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-jueves-17-diciembre-horario-tv-ver-futbol-vivo_0_dMeGc4WFK9.html",
+     "t": "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
+     "u": "https://www.ole.com.ar/boca-juniors/refuerzos-pidio-rodolfo-arruabarrena-juan-roman-riquelme-mercado-pases-boca_0_qbg7ZarUsQ.html",
      "f": "Olé",
      "alta": false
     }
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Luka Doncic signe un quart-temps historique et porte les Los Angeles Lakers face aux Minnesota Timberwolves",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Luka-doncic-signe-un-quart-temps-historique-et-porte-les-los-angeles-lakers-face-aux-minnesota-timberwolves/1751450#at_medium=RSS_feeds",
+     "t": "« Cela rend la course tellement intéressante » : le peloton féminin se réjouit de l'apparition des pavés sur le Tour de France 2028",
+     "u": "https://www.lequipe.fr/Cyclisme-sur-route/Article/-cela-rend-la-course-tellement-interessante-le-peloton-feminin-se-rejouit-de-l-apparition-des-paves-sur-le-tour-de-france-2028/1751572#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Le résumé de Paris Saint-Germain - Juventus",
-     "u": "https://www.lequipe.fr/Football/Video/Ligue-des-champions-f-le-resume-de-paris-saint-germain-juventus/20247847#at_medium=RSS_feeds",
+     "t": "Brad Stevens, président des opérations basket des Boston Celtics, prolongé sur plusieurs saisons",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Brad-stevens-president-des-operations-basket-des-boston-celtics-prolonge-sur-plusieurs-saisons/1751553#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,43 +253,43 @@
  ],
  "destaques": [
   {
-   "t": "Suspensão de Roque no STJD alimenta polêmicas entre Palmeiras e Flamengo",
-   "u": "https://www.gazetaesportiva.com/times/palmeiras/suspensao-de-roque-no-stjd-alimenta-polemicas-entre-palmeiras-e-flamengo/",
-   "f": "Gazeta Esportiva",
+   "t": "Jair Ventura promete time com a cara do Inter e reitera confiança em retorno à Série A",
+   "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/17/jair-ventura-promete-time-com-a-cara-do-inter-e-reitera-confianca-em-retorno-a-serie-a.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "England openers make superb start against South Africa on day one of first Test",
-   "u": "https://sports.yahoo.com/cricket/articles/england-openers-solid-start-against-074831572.html",
-   "f": "Yahoo Sports",
-   "alta": true,
+   "t": "Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations",
+   "u": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
+   "f": "CBS Sports",
+   "alta": false,
    "pais": "US"
   },
   {
-   "t": "Neemias Queta brilha com duplo-duplo e Celtics somam oitavo triunfo consecutivo",
-   "u": "https://www.abola.pt/noticias/neemias-queta-brilha-com-duplo-duplo-e-celtics-somam-oitavo-triunfo-consecutivo-2026121707033108355",
-   "f": "A Bola",
-   "alta": true,
+   "t": "Dona do PSG anuncia acordo com a NBA: campeão francês mais perto de entrar na nova liga?",
+   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/dona-do-psg-anuncia-acordo-com-a-nba-campeao-frances-mais-perto-de-entrar-na-nova-liga",
+   "f": "Record",
+   "alta": false,
    "pais": "PT"
   },
   {
-   "t": "4-2: El Bayern y Bühl atropellan a un Barça de dos caras",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004264001/4-2-bayern-buehl-atropellan-barca-dos-caras.html",
+   "t": "Arsenal y PSG se pelean por el nuevo Diomande: su precio supera los 100 millones de euros",
+   "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261217/1004264255/arsenal-psg-pelean-nuevo-diomande-precio-supera-100-millones-euros.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "South Africa v England: first men’s cricket Test, day one – live",
-   "u": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+   "t": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
+   "u": "https://www.theguardian.com/sport/2026/dec/17/headline",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
-   "u": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
+   "t": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
+   "u": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -290,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Luka Doncic signe un quart-temps historique et porte les Los Angeles Lakers face aux Minnesota Timberwolves",
-   "u": "https://www.lequipe.fr/Basket/Actualites/Luka-doncic-signe-un-quart-temps-historique-et-porte-les-los-angeles-lakers-face-aux-minnesota-timberwolves/1751450#at_medium=RSS_feeds",
+   "t": "« Cela rend la course tellement intéressante » : le peloton féminin se réjouit de l'apparition des pavés sur le Tour de France 2028",
+   "u": "https://www.lequipe.fr/Cyclisme-sur-route/Article/-cela-rend-la-course-tellement-interessante-le-peloton-feminin-se-rejouit-de-l-apparition-des-paves-sur-le-tour-de-france-2028/1751572#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
