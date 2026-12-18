@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:51:00+00:00",
+ "atualizado": "2026-12-18T20:38:06+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
-     "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
+     "t": "Veja fotos de Bayern e Werder Bremen pelo Alemão",
+     "u": "https://www.gazetaesportiva.com/times/bayern/veja-fotos-de-bayern-e-werder-bremen-pelo-alemao/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Pedro Raul é sondado pelo Inter e discute futuro no Corinthians",
-     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/pedro-raul-e-sondado-pelo-inter-e-discute-futuro-no-corinthians.ghtml",
+     "t": "Santos goleia, garante vaga na Libertadores e rebaixa o Botafogo no Brasileirão",
+     "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Flamengo se despede de Cristiane, que está a caminho do Cruzeiro: \"Simbologia perfeita da palavra legado\"",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/18/flamengo-se-despede-de-cristiane-que-esta-a-caminho-do-cruzeiro-simbologia-perfeita-da-palavra-legado.ghtml",
-     "f": "ge",
+     "t": "Santos e Athletico-PR conhecem datas e horários dos jogos da Pré-Libertadores; veja",
+     "u": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+     "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Copa do Mundo Feminina e Mundial de Atletismo estão entre os destaques esportivos de 2027",
-     "u": "https://www.gazetaesportiva.com/motor/formula-1/eventos-esportivos-2027-copa-feminina-mundial-atletismo/",
-     "f": "Gazeta Esportiva",
+     "t": "Palmeiras descarta contratação de Vitinho, lateral-direito do Botafogo",
+     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17653986/palmeiras-descarta-contratacao-vitinho-lateral-botafogo",
+     "f": "ESPN Brasil",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
-     "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more/",
+     "t": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+     "u": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+     "f": "ESPN",
+     "alta": false
+    },
+    {
+     "t": "Heat vs. Clippers prediction, line, odds: Proven model reveals NBA picks for Friday, Dec. 18",
+     "u": "https://www.cbssports.com/betting/news/heat-clippers-prediction-line-odds-proven-model-reveals-nba-picks-friday-december-18/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "UWCL knockout draw results, bracket: Arsenal face PSG, Man City play Benfica before potential Barcelona clash",
-     "u": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "'Unfounded and factually incorrect': Cricket South Africa breaks silence on Marco Jansen's reported PSL NOC snub",
-     "u": "https://sports.yahoo.com/cricket/articles/unfounded-factually-incorrect-cricket-south-153100562.html",
+     "t": "Real Madrid agree to pay Man United increased fee for JJ Gabriel",
+     "u": "https://sports.yahoo.com/soccer/articles/real-madrid-agree-pay-man-203000459.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Ohio State football confirms hiring of Blake Baker as defensive coordinator",
-     "u": "https://sports.yahoo.com/college-football/articles/ohio-state-football-confirms-hiring-153741487.html",
-     "f": "Yahoo Sports",
+     "t": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+     "u": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+     "f": "ESPN NBA",
      "alta": false
     }
    ]
@@ -79,27 +79,15 @@
    },
    "noticias": [
     {
-     "t": "Tottenham terá de pagar €60 milhões se continuar na Premier League",
-     "u": "https://www.abola.pt/noticias/tottenham-tera-de-pagar-euro60-milhoes-se-continuar-na-premier-league-2026121715483922544",
+     "t": "Ninguém pára a Lazio! Goleada e liderança segura para os homens de Gattuso (vídeos)",
+     "u": "https://www.abola.pt/noticias/ninguem-para-a-lazio-goleada-e-lideranca-segura-para-os-homens-de-gattuso-videos-2026121818542749269",
      "f": "A Bola",
      "alta": true
     },
     {
-     "t": "Se eu mandasse, Nuno Santos já tinha renovado pelo Sporting",
-     "u": "https://www.abola.pt/noticias/se-eu-mandasse-nuno-santos-ja-tinha-renovado-pelo-sporting-2026121622031694122",
+     "t": "Os adversários de Benfica, Sporting e FC Porto na 4.ª eliminatória da Taça de Portugal",
+     "u": "https://www.abola.pt/noticias/os-adversarios-de-benfica-sporting-e-fc-porto-na-4a-eliminatoria-da-taca-de-portugal-2026121815544467758",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Ex-FC Porto Danilo distinguido nos Prémios Lusófonos com estudo sobre futebol feminino",
-     "u": "https://www.record.pt/futebol/futebol-feminino/detalhe/ex-fc-porto-danilo-distinguido-nos-premios-lusofonos-com-estudo-sobre-futebol-feminino",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "O intervalo mais surreal da NBA: cães dão à corda... para outro saltar",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/o-intervalo-mais-surreal-da-nba-caes-dao-a-corda-para-outro-saltar",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -113,9 +101,9 @@
    },
    "noticias": [
     {
-     "t": "Así quedan los octavos de la Copa, con un Sporting-Barça y un Europa-Real Madrid",
-     "u": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html",
-     "f": "Mundo Deportivo",
+     "t": "El Real Madrid se lleva una oda al baloncesto",
+     "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
+     "f": "Marca",
      "alta": false
     },
     {
@@ -125,9 +113,9 @@
      "alta": false
     },
     {
-     "t": "El Real Madrid se lleva una oda al baloncesto",
-     "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
-     "f": "Marca",
+     "t": "\"El Barça es fútbol total, da gusto verles jugar\"",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264685/premio-recibir-barcelona-fiesta.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -147,27 +135,27 @@
    },
    "noticias": [
     {
-     "t": "South Africa v England: first men’s cricket Test, day two – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+     "t": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
+     "u": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
-     "u": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+     "t": "England build huge lead after pace attack rips through South Africa",
+     "u": "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Arsenal to face PSG in Champions League play-off",
-     "u": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+     "t": "Highlights: England in control after South Africa bowled out for 150",
+     "u": "https://www.skysports.com/watch/video/13625366/south-africa-vs-england-first-test-day-two-highlights",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "A day later, England show glimpses of new era",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "Dominant England lead South Africa by 310 at stumps on day two LIVE!",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
-     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,26 +169,26 @@
    },
    "noticias": [
     {
+     "t": "Lazio aplastó 6-2 al Frosinone y sigue puntero e invicto en la Serie A de Italia",
+     "u": "https://www.ole.com.ar/futbol-internacional/italia/lazio-goleada-frosinone-serie-punteros-invictos_0_aJZhXvd1dn.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
+     "u": "https://www.infobae.com/deportes/2026/12/18/el-tenis-argentino-en-2026-10-jugadores-en-el-top-100-de-la-atp-titulos-y-una-apuesta-por-las-nuevas-generaciones/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
      "u": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
-     "u": "https://www.ole.com.ar/boca-juniors/alan-franco-ecuatoriano-atletico-mineiro-refuerzo-boca-copa-libertadores-2027_0_rgc0c5PABZ.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Continúa la crisis en Ferrari: anunció una nueva salida y el jefe interino lanzó una advertencia para Hamilton y Leclerc",
-     "u": "https://www.infobae.com/deportes/2026/12/18/continua-la-crisis-en-ferrari-anuncio-una-nueva-salida-y-el-jefe-interino-lanzo-una-advertencia-para-hamilton-y-leclerc/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Toto Wolff defendió el reglamento de la Fórmula 1 y apuntó contra sus críticos",
-     "u": "https://www.ole.com.ar/autos/toto-wolff-defendio-reglamento-f1-apunto-criticos-proximos-cambios-mercedes-benz-fia_0_UhjIfJivVp.html",
+     "t": "El emotivo reencuentro de Bilardo con los campeones de México 1986 y el mensaje de Ruggeri",
+     "u": "https://www.ole.com.ar/seleccion/emotivo-reencuentro-bilardo-campeones-mexico-1986-mensaje-ruggeri-siempre-lindo-verte_0_hCcTpTh6x2.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "Isaac Del Toro leader d'UAE Emirates-XRG sur le Giro, sa participation au Tour de France écartée pour le moment",
-     "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Isaac-del-toro-leader-d-uae-emirates-xrg-sur-le-giro-sa-participation-au-tour-de-france-ecartee-pour-le-moment/1751819#at_medium=RSS_feeds",
+     "t": "De la perte de la Serie A et de la Liga aux retours de la Ligue 1 et de la Ligue Europa : la folle remontée de beIN Sports",
+     "u": "https://www.lequipe.fr/Medias/Article/De-la-perte-de-la-serie-a-et-de-la-liga-aux-retours-de-la-ligue-1-et-de-la-ligue-europa-la-folle-remontee-de-bein-sports/1751898#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Le tirage des 8es de finale de Coupe d'Espagne avec une D3 pour le Real Madrid et le Barça à Gijon",
-     "u": "https://www.lequipe.fr/Football/Actualites/Le-tirage-des-8es-de-finale-de-coupe-d-espagne-avec-une-d3-pour-le-real-madrid-et-le-barca-a-gijon/1751817#at_medium=RSS_feeds",
+     "t": "Toulouse ambitieux et avec ses cadres pour affronter le Stade Français au Stade de France",
+     "u": "https://www.lequipe.fr/Rugby/Actualites/Toulouse-ambitieux-et-avec-ses-cadres-pour-affronter-le-stade-francais-au-stade-de-france/1751925#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,44 +241,44 @@
  ],
  "destaques": [
   {
-   "t": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
-   "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
+   "t": "Veja fotos de Bayern e Werder Bremen pelo Alemão",
+   "u": "https://www.gazetaesportiva.com/times/bayern/veja-fotos-de-bayern-e-werder-bremen-pelo-alemao/",
    "f": "Gazeta Esportiva",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
-   "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more/",
-   "f": "CBS Sports",
+   "t": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+   "u": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "f": "ESPN",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Tottenham terá de pagar €60 milhões se continuar na Premier League",
-   "u": "https://www.abola.pt/noticias/tottenham-tera-de-pagar-euro60-milhoes-se-continuar-na-premier-league-2026121715483922544",
+   "t": "Ninguém pára a Lazio! Goleada e liderança segura para os homens de Gattuso (vídeos)",
+   "u": "https://www.abola.pt/noticias/ninguem-para-a-lazio-goleada-e-lideranca-segura-para-os-homens-de-gattuso-videos-2026121818542749269",
    "f": "A Bola",
    "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Así quedan los octavos de la Copa, con un Sporting-Barça y un Europa-Real Madrid",
-   "u": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html",
-   "f": "Mundo Deportivo",
+   "t": "El Real Madrid se lleva una oda al baloncesto",
+   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "South Africa v England: first men’s cricket Test, day two – live",
-   "u": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+   "t": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
+   "u": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
-   "u": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
-   "f": "Infobae",
+   "t": "Lazio aplastó 6-2 al Frosinone y sigue puntero e invicto en la Serie A de Italia",
+   "u": "https://www.ole.com.ar/futbol-internacional/italia/lazio-goleada-frosinone-serie-punteros-invictos_0_aJZhXvd1dn.html",
+   "f": "Olé",
    "alta": false,
    "pais": "AR"
   },
@@ -302,10 +290,10 @@
    "pais": "IT"
   },
   {
-   "t": "Isaac Del Toro leader d'UAE Emirates-XRG sur le Giro, sa participation au Tour de France écartée pour le moment",
-   "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Isaac-del-toro-leader-d-uae-emirates-xrg-sur-le-giro-sa-participation-au-tour-de-france-ecartee-pour-le-moment/1751819#at_medium=RSS_feeds",
+   "t": "De la perte de la Serie A et de la Liga aux retours de la Ligue 1 et de la Ligue Europa : la folle remontée de beIN Sports",
+   "u": "https://www.lequipe.fr/Medias/Article/De-la-perte-de-la-serie-a-et-de-la-liga-aux-retours-de-la-ligue-1-et-de-la-ligue-europa-la-folle-remontee-de-bein-sports/1751898#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": true,
+   "alta": false,
    "pais": "FR"
   }
  ],
