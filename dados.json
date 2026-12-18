@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T01:32:49+00:00",
+ "atualizado": "2026-12-18T08:28:06+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo entre Nuggets e Blazers",
-     "u": "https://www.gazetaesportiva.com/campeonatos/nba/nba-multa-jokic-ja-morant-confusao-nuggets-trail-blazers/",
-     "f": "Gazeta Esportiva",
-     "alta": true
-    },
-    {
      "t": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
      "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Resumo da Central: Inter propõe troca por Gui Negão, André perto do Napoli e Vasco investe R$ 144 mi",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/17/resumo-da-central-inter-propoe-troca-por-gui-negao-andre-perto-do-napoli-e-vasco-investe-r-144-mi.ghtml",
+     "t": "Danilo Pereira encerra primeira temporada no futebol do Brasil e tem futuro aberto no Botafogo; veja cenário",
+     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/18/danilo-pereira-encerra-primeira-temporada-no-futebol-do-brasil-e-tem-futuro-aberto-no-botafogo-veja-cenario.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "PSG domina Mamelodi do início ao fim e se sagra bicampeão mundial",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/16-12-2026/parissaintgermain-sundowns.ghtml",
+     "t": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo entre Nuggets e Blazers",
+     "u": "https://www.gazetaesportiva.com/campeonatos/nba/nba-multa-jokic-ja-morant-confusao-nuggets-trail-blazers/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Entenda o que afasta atacante do mundo árabe e o aproxima do Atlético-MG",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/18/entenda-o-que-afasta-atacante-do-mundo-arabe-e-o-aproxima-do-atletico-mg.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -57,14 +57,14 @@
      "alta": false
     },
     {
-     "t": "Who’s Coming Back For MSU Football In 2027?",
-     "u": "https://sports.yahoo.com/college-football/articles/coming-back-msu-football-2027-012224129.html",
+     "t": "Vikes Views: Who Ya Got? Detroit Lions at Minnesota Vikings on Sunday Night Football",
+     "u": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-detroit-081900115.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Sophie Cunningham doubts Fever would score a point vs NBA team",
-     "u": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-doubts-fever-score-010844552.html",
+     "t": "Police called to Bayern Munich training ground after masked man climbs floodlight and demands Joshua Kimmich meeting",
+     "u": "https://sports.yahoo.com/soccer/articles/police-called-bayern-munich-training-081642082.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Resumo do dia da Taça de Portugal: FC Porto e Benfica avançam para os 'quartos'",
-     "u": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/quarta-eliminatoria-da-taca-de-portugal-em-direto-todos-os-resultados-e-marcadores",
+     "t": "Internacional português será o plano B do AC Milan caso falhe a contratação de Endrick",
+     "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/internacional-portugues-sera-o-plano-b-do-ac-milan-caso-falhe-a-contratacao-de-endrick",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Rio Ave: internacional húngaro entra nas contas de Vasco Seabra",
-     "u": "https://www.abola.pt/noticias/rio-ave-internacional-hungaro-entra-nas-contas-de-vasco-seabra-2026121621322033015",
+     "t": "Dono do AC Milan e o interesse em Endrick: «Sinto imenso respeito por Mourinho...»",
+     "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/dono-do-ac-milan-e-o-interesse-em-endrick-sinto-imenso-respeito-por-mourinho",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "«Benfica-SC Braga é daqueles jogos à campeão, mas o FC Porto também o teve»",
+     "u": "https://www.abola.pt/video/benfica-sc-braga-e-daqueles-jogos-a-campeao-mas-o-fc-porto-tambem-o-teve-2026121523375872222",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "A NBA vista do Espaço",
-     "u": "https://www.record.pt/multimedia/fotogalerias/olhar-record/detalhe/a-nba-vista-do-espaco",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "«É como ir ao dentista»: Gattuso antecipa jogo contra surpresa da Serie A",
-     "u": "https://www.abola.pt/noticias/e-como-ir-ao-dentista-gattuso-antecipa-jogo-contra-surpresa-da-serie-a-2026121716091772851",
+     "t": "«Benfica jogava mesmo muito em casa em Braga e agora não»",
+     "u": "https://www.abola.pt/video/benfica-jogava-mesmo-muito-em-casa-em-braga-e-agora-nao-2026121509594679342",
      "f": "A Bola",
      "alta": false
     }
@@ -113,26 +113,26 @@
    },
    "noticias": [
     {
+     "t": "El Real Madrid se lleva una oda al baloncesto",
+     "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
+     "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Hoy, sorteo del resto de la Champions femenina para Barça y Madrid",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264349/hoy-sorteo-champions-femenina-barca-madrid.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Real Ávila - Real Madrid, en directo",
      "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "El Bayern avisa al Barça: \"Por supuesto, queremos renovar a Bühl\"",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264319/bayern-avisa-supuesto-queremos-renovar-buehl.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "La historia más dura de Christian Septien: “Mi esposa falleció y en México intentaron secuestrarme”",
-     "u": "https://www.marca.com/futbol/cadiz/2026/12/10/historia-dura-christian-septien-mi-esposa-fallecio-mexico-intentaron-secuestrarme.html",
-     "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Las desoladoras gradas de la Next Gen ATP Finals: \"Es lo que se llama un estadio vacío\"",
-     "u": "https://www.marca.com/tenis/2026/12/10/desoladoras-gradas-next-gen-atp-finals-llama-estadio-vacio.html",
+     "t": "Aldama supera a LeBron y Cooper Flagg en el mejor partido de un español esta temporada en la NBA",
+     "u": "https://www.marca.com/baloncesto/nba/2026/12/18/aldama-supera-lebron-cooper-flagg-mejor-partido-espanol-temporada-nba.html",
      "f": "Marca",
      "alta": false
     }
@@ -147,8 +147,14 @@
    },
    "noticias": [
     {
-     "t": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-     "u": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+     "t": "South Africa v England: first men’s cricket Test, day two – live",
+     "u": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "England look to build on strong opening to Test series vs South Africa LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
      "f": "Sky Sports",
      "alta": false
     },
@@ -159,15 +165,9 @@
      "alta": false
     },
     {
-     "t": "Russo scores hat-trick as Arsenal thrash Inter",
-     "u": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+     "u": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,20 +181,20 @@
    },
    "noticias": [
     {
-     "t": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
-     "u": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
+     "t": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
+     "u": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
-     "u": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
+     "t": "Es una figura de Los Pumas 7’s y sorprendió al correr los 100 metros llanos en un tiempo impactante: a cuánto quedó del récord mundial",
+     "u": "https://www.infobae.com/deportes/2026/12/18/es-una-figura-de-los-pumas-7s-y-sorprendio-al-correr-los-100-metros-llanos-en-un-tiempo-impactante-a-cuanto-quedo-del-record-mundial/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Endrick se plantó fuerte en el Real Madrid: \"Quiero salir y tener minutos\"",
-     "u": "https://www.ole.com.ar/futbol-internacional/espana/endrick-real-madrid-postura-salida-mercado-pases-brasileno-milan_0_PO28uySPLu.html",
+     "t": "Cuatro años de la tercera estrella: el Mundial que nos cambió para siempre",
+     "u": "https://www.ole.com.ar/seleccion/mundial-qatar-2022-scaloneta-anos_0_xAGOALC7oE.html",
      "f": "Olé",
      "alta": false
     },
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Everton-Manchester City et Liverpool-Crystal Palace en demi-finales de la League Cup",
-     "u": "https://www.lequipe.fr/Football/Actualites/Everton-manchester-city-et-liverpool-crystal-palace-en-demi-finales-de-la-league-cup/1751712#at_medium=RSS_feeds",
+     "t": "À quelle heure et sur quelle chaîne voir Bayern Munich - Werder Brême en Bundesliga ?",
+     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-bayern-munich-werder-breme-en-bundesliga/1751082#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "La WTA en difficulté ? Plombée par la fin de son contrat avec l'Arabie saoudite, l'instance en charge du tennis féminin supprime des emplois",
-     "u": "https://www.lequipe.fr/Tennis/Actualites/La-wta-en-difficulte-plombee-par-la-fin-de-son-contrat-avec-l-arabie-saoudite-l-instance-en-charge-du-tennis-feminin-supprime-des-emplois/1751728#at_medium=RSS_feeds",
+     "t": "À quelle heure et sur quelle chaîne voir Nice-Toulouse en Coupe de France ?",
+     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-nice-toulouse-en-coupe-de-france/1751108#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,10 +253,10 @@
  ],
  "destaques": [
   {
-   "t": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo entre Nuggets e Blazers",
-   "u": "https://www.gazetaesportiva.com/campeonatos/nba/nba-multa-jokic-ja-morant-confusao-nuggets-trail-blazers/",
+   "t": "NBB: Corinthians vence Botafogo, Flamengo supera Paulistano e União Corinthians bate São José",
+   "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-corinthians-vence-botafogo-flamengo-supera-paulistano-e-uniao-corinthians-bate-sao-jose/",
    "f": "Gazeta Esportiva",
-   "alta": true,
+   "alta": false,
    "pais": "BR"
   },
   {
@@ -267,29 +267,29 @@
    "pais": "US"
   },
   {
-   "t": "Resumo do dia da Taça de Portugal: FC Porto e Benfica avançam para os 'quartos'",
-   "u": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/detalhe/quarta-eliminatoria-da-taca-de-portugal-em-direto-todos-os-resultados-e-marcadores",
+   "t": "Internacional português será o plano B do AC Milan caso falhe a contratação de Endrick",
+   "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/internacional-portugues-sera-o-plano-b-do-ac-milan-caso-falhe-a-contratacao-de-endrick",
    "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Real Ávila - Real Madrid, en directo",
-   "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html",
-   "f": "Mundo Deportivo",
+   "t": "El Real Madrid se lleva una oda al baloncesto",
+   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-   "u": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-   "f": "Sky Sports",
+   "t": "South Africa v England: first men’s cricket Test, day two – live",
+   "u": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+   "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
-   "u": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
+   "t": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
+   "u": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Everton-Manchester City et Liverpool-Crystal Palace en demi-finales de la League Cup",
-   "u": "https://www.lequipe.fr/Football/Actualites/Everton-manchester-city-et-liverpool-crystal-palace-en-demi-finales-de-la-league-cup/1751712#at_medium=RSS_feeds",
+   "t": "À quelle heure et sur quelle chaîne voir Bayern Munich - Werder Brême en Bundesliga ?",
+   "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-bayern-munich-werder-breme-en-bundesliga/1751082#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
