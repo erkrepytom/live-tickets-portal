@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T08:28:06+00:00",
+ "atualizado": "2026-12-18T15:51:00+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -17,21 +17,21 @@
      "alta": false
     },
     {
-     "t": "Danilo Pereira encerra primeira temporada no futebol do Brasil e tem futuro aberto no Botafogo; veja cenário",
-     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/18/danilo-pereira-encerra-primeira-temporada-no-futebol-do-brasil-e-tem-futuro-aberto-no-botafogo-veja-cenario.ghtml",
+     "t": "Pedro Raul é sondado pelo Inter e discute futuro no Corinthians",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/pedro-raul-e-sondado-pelo-inter-e-discute-futuro-no-corinthians.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "NBA multa Nikola Jokic e Ja Morant após confusão em jogo entre Nuggets e Blazers",
-     "u": "https://www.gazetaesportiva.com/campeonatos/nba/nba-multa-jokic-ja-morant-confusao-nuggets-trail-blazers/",
+     "t": "Flamengo se despede de Cristiane, que está a caminho do Cruzeiro: \"Simbologia perfeita da palavra legado\"",
+     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/18/flamengo-se-despede-de-cristiane-que-esta-a-caminho-do-cruzeiro-simbologia-perfeita-da-palavra-legado.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Copa do Mundo Feminina e Mundial de Atletismo estão entre os destaques esportivos de 2027",
+     "u": "https://www.gazetaesportiva.com/motor/formula-1/eventos-esportivos-2027-copa-feminina-mundial-atletismo/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Entenda o que afasta atacante do mundo árabe e o aproxima do Atlético-MG",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/18/entenda-o-que-afasta-atacante-do-mundo-arabe-e-o-aproxima-do-atletico-mg.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
-     "u": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-spread-week-15-nfl-thursday-night-football-picks/",
+     "t": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
+     "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for 49ers vs. Chargers, NFL Week 15 Thursday Night Football",
-     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/",
+     "t": "UWCL knockout draw results, bracket: Arsenal face PSG, Man City play Benfica before potential Barcelona clash",
+     "u": "https://www.cbssports.com/soccer/news/uwcl-knockout-draw-results-bracket-arsenal-face-psg-man-city-play-benfica-before-potential-barcelona-clash/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Vikes Views: Who Ya Got? Detroit Lions at Minnesota Vikings on Sunday Night Football",
-     "u": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-detroit-081900115.html",
+     "t": "'Unfounded and factually incorrect': Cricket South Africa breaks silence on Marco Jansen's reported PSL NOC snub",
+     "u": "https://sports.yahoo.com/cricket/articles/unfounded-factually-incorrect-cricket-south-153100562.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Police called to Bayern Munich training ground after masked man climbs floodlight and demands Joshua Kimmich meeting",
-     "u": "https://sports.yahoo.com/soccer/articles/police-called-bayern-munich-training-081642082.html",
+     "t": "Ohio State football confirms hiring of Blake Baker as defensive coordinator",
+     "u": "https://sports.yahoo.com/college-football/articles/ohio-state-football-confirms-hiring-153741487.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Internacional português será o plano B do AC Milan caso falhe a contratação de Endrick",
-     "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/internacional-portugues-sera-o-plano-b-do-ac-milan-caso-falhe-a-contratacao-de-endrick",
-     "f": "Record",
-     "alta": false
+     "t": "Tottenham terá de pagar €60 milhões se continuar na Premier League",
+     "u": "https://www.abola.pt/noticias/tottenham-tera-de-pagar-euro60-milhoes-se-continuar-na-premier-league-2026121715483922544",
+     "f": "A Bola",
+     "alta": true
     },
     {
-     "t": "Dono do AC Milan e o interesse em Endrick: «Sinto imenso respeito por Mourinho...»",
-     "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/dono-do-ac-milan-e-o-interesse-em-endrick-sinto-imenso-respeito-por-mourinho",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "«Benfica-SC Braga é daqueles jogos à campeão, mas o FC Porto também o teve»",
-     "u": "https://www.abola.pt/video/benfica-sc-braga-e-daqueles-jogos-a-campeao-mas-o-fc-porto-tambem-o-teve-2026121523375872222",
+     "t": "Se eu mandasse, Nuno Santos já tinha renovado pelo Sporting",
+     "u": "https://www.abola.pt/noticias/se-eu-mandasse-nuno-santos-ja-tinha-renovado-pelo-sporting-2026121622031694122",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "«Benfica jogava mesmo muito em casa em Braga e agora não»",
-     "u": "https://www.abola.pt/video/benfica-jogava-mesmo-muito-em-casa-em-braga-e-agora-nao-2026121509594679342",
-     "f": "A Bola",
+     "t": "Ex-FC Porto Danilo distinguido nos Prémios Lusófonos com estudo sobre futebol feminino",
+     "u": "https://www.record.pt/futebol/futebol-feminino/detalhe/ex-fc-porto-danilo-distinguido-nos-premios-lusofonos-com-estudo-sobre-futebol-feminino",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "O intervalo mais surreal da NBA: cães dão à corda... para outro saltar",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/o-intervalo-mais-surreal-da-nba-caes-dao-a-corda-para-outro-saltar",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -113,21 +113,21 @@
    },
    "noticias": [
     {
+     "t": "Así quedan los octavos de la Copa, con un Sporting-Barça y un Europa-Real Madrid",
+     "u": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "Duro sorteo para el Barça: City o Benfica en cuartos y el OL Lyonnes, en una posible 'semi'",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264606/duro-sorteo-barca-city-benfica-cuartos-ol-lyonnes-posible-semi.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "El Real Madrid se lleva una oda al baloncesto",
      "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Hoy, sorteo del resto de la Champions femenina para Barça y Madrid",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264349/hoy-sorteo-champions-femenina-barca-madrid.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Real Ávila - Real Madrid, en directo",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004262399/real-avila-real-madrid-directo-sigue-partido-copa-rey-vivo.html",
-     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -153,20 +153,20 @@
      "alta": false
     },
     {
-     "t": "England look to build on strong opening to Test series vs South Africa LIVE!",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
+     "t": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+     "u": "https://www.skysports.com/football/news/12040/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan",
-     "u": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
-     "f": "The Guardian",
+     "t": "Arsenal to face PSG in Champions League play-off",
+     "u": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-     "u": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+     "t": "Dominant England lead South Africa by 310 at stumps on day two LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13625198/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-from-day-two-at-wanderers-in-johannesburg",
      "f": "Sky Sports",
      "alta": false
     }
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
-     "u": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
+     "t": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
+     "u": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Es una figura de Los Pumas 7’s y sorprendió al correr los 100 metros llanos en un tiempo impactante: a cuánto quedó del récord mundial",
-     "u": "https://www.infobae.com/deportes/2026/12/18/es-una-figura-de-los-pumas-7s-y-sorprendio-al-correr-los-100-metros-llanos-en-un-tiempo-impactante-a-cuanto-quedo-del-record-mundial/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Cuatro años de la tercera estrella: el Mundial que nos cambió para siempre",
-     "u": "https://www.ole.com.ar/seleccion/mundial-qatar-2022-scaloneta-anos_0_xAGOALC7oE.html",
+     "t": "El refuerzo del fútbol brasileño que Boca tiene apuntado para el 2027",
+     "u": "https://www.ole.com.ar/boca-juniors/alan-franco-ecuatoriano-atletico-mineiro-refuerzo-boca-copa-libertadores-2027_0_rgc0c5PABZ.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Fue una de las revelaciones del Mundial y sorprendió con el próximo paso en su carrera",
-     "u": "https://www.ole.com.ar/futbol-internacional/gilberto-mora-seleccion-mexico-tijuana-extremo-volante-futuro-mercado-pases_0_PZZApDlIPo.html",
+     "t": "Continúa la crisis en Ferrari: anunció una nueva salida y el jefe interino lanzó una advertencia para Hamilton y Leclerc",
+     "u": "https://www.infobae.com/deportes/2026/12/18/continua-la-crisis-en-ferrari-anuncio-una-nueva-salida-y-el-jefe-interino-lanzo-una-advertencia-para-hamilton-y-leclerc/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Toto Wolff defendió el reglamento de la Fórmula 1 y apuntó contra sus críticos",
+     "u": "https://www.ole.com.ar/autos/toto-wolff-defendio-reglamento-f1-apunto-criticos-proximos-cambios-mercedes-benz-fia_0_UhjIfJivVp.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "À quelle heure et sur quelle chaîne voir Bayern Munich - Werder Brême en Bundesliga ?",
-     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-bayern-munich-werder-breme-en-bundesliga/1751082#at_medium=RSS_feeds",
+     "t": "Isaac Del Toro leader d'UAE Emirates-XRG sur le Giro, sa participation au Tour de France écartée pour le moment",
+     "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Isaac-del-toro-leader-d-uae-emirates-xrg-sur-le-giro-sa-participation-au-tour-de-france-ecartee-pour-le-moment/1751819#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "À quelle heure et sur quelle chaîne voir Nice-Toulouse en Coupe de France ?",
-     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-nice-toulouse-en-coupe-de-france/1751108#at_medium=RSS_feeds",
+     "t": "Le tirage des 8es de finale de Coupe d'Espagne avec une D3 pour le Real Madrid et le Barça à Gijon",
+     "u": "https://www.lequipe.fr/Football/Actualites/Le-tirage-des-8es-de-finale-de-coupe-d-espagne-avec-une-d3-pour-le-real-madrid-et-le-barca-a-gijon/1751817#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -260,23 +260,23 @@
    "pais": "BR"
   },
   {
-   "t": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
-   "u": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-spread-week-15-nfl-thursday-night-football-picks/",
+   "t": "How to watch Serie A on Paramount+: AC Milan vs. Como, AS Roma vs. Juventus and more",
+   "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-ac-milan-vs-como-as-roma-vs-juventus-and-more/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Internacional português será o plano B do AC Milan caso falhe a contratação de Endrick",
-   "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/internacional-portugues-sera-o-plano-b-do-ac-milan-caso-falhe-a-contratacao-de-endrick",
-   "f": "Record",
-   "alta": false,
+   "t": "Tottenham terá de pagar €60 milhões se continuar na Premier League",
+   "u": "https://www.abola.pt/noticias/tottenham-tera-de-pagar-euro60-milhoes-se-continuar-na-premier-league-2026121715483922544",
+   "f": "A Bola",
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "El Real Madrid se lleva una oda al baloncesto",
-   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
-   "f": "Marca",
+   "t": "Así quedan los octavos de la Copa, con un Sporting-Barça y un Europa-Real Madrid",
+   "u": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
@@ -288,8 +288,8 @@
    "pais": "GB"
   },
   {
-   "t": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
-   "u": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
+   "t": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
+   "u": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -302,10 +302,10 @@
    "pais": "IT"
   },
   {
-   "t": "À quelle heure et sur quelle chaîne voir Bayern Munich - Werder Brême en Bundesliga ?",
-   "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-bayern-munich-werder-breme-en-bundesliga/1751082#at_medium=RSS_feeds",
+   "t": "Isaac Del Toro leader d'UAE Emirates-XRG sur le Giro, sa participation au Tour de France écartée pour le moment",
+   "u": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Isaac-del-toro-leader-d-uae-emirates-xrg-sur-le-giro-sa-participation-au-tour-de-france-ecartee-pour-le-moment/1751819#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": false,
+   "alta": true,
    "pais": "FR"
   }
  ],
