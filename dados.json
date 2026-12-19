@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T20:38:06+00:00",
+ "atualizado": "2026-12-19T00:40:34+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Veja fotos de Bayern e Werder Bremen pelo Alemão",
-     "u": "https://www.gazetaesportiva.com/times/bayern/veja-fotos-de-bayern-e-werder-bremen-pelo-alemao/",
+     "t": "Inter de Milão goleia Lecce antes da final da Supercopa da Itália",
+     "u": "https://www.gazetaesportiva.com/times/internazionale/inter-de-milao-goleia-lecce-e-chega-embalada-para-final-da-supercopa/",
      "f": "Gazeta Esportiva",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Santos goleia, garante vaga na Libertadores e rebaixa o Botafogo no Brasileirão",
-     "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml",
+     "t": "Resumo da Central: Palmeiras no limite por Danilo, saídas no Inter e renovação do garçom do Brasileiro",
+     "u": "https://ge.globo.com/mg/futebol/noticia/2026/12/18/resumo-da-central-palmeiras-no-limite-por-danilo-saidas-no-inter-e-renovacao-do-garcom-do-brasileiro.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Santos e Athletico-PR conhecem datas e horários dos jogos da Pré-Libertadores; veja",
-     "u": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+     "t": "Saint-Pierre Milizac x PSG: veja as prováveis escalações e onde assistir ao jogo pela Copa da França",
+     "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/saint-pierre-milizac-x-psg-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-copa-da-franca/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Palmeiras descarta contratação de Vitinho, lateral-direito do Botafogo",
-     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17653986/palmeiras-descarta-contratacao-vitinho-lateral-botafogo",
-     "f": "ESPN Brasil",
+     "t": "Atlético-MG encerra negociação com Rodrigo Caetano e segue em busca de novo executivo",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/18/atletico-mg-encerra-negociacao-com-rodrigo-caetano-e-segue-em-busca-de-novo-executivo.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
-     "u": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
-     "f": "ESPN",
-     "alta": false
-    },
-    {
-     "t": "Heat vs. Clippers prediction, line, odds: Proven model reveals NBA picks for Friday, Dec. 18",
-     "u": "https://www.cbssports.com/betting/news/heat-clippers-prediction-line-odds-proven-model-reveals-nba-picks-friday-december-18/",
+     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Real Madrid agree to pay Man United increased fee for JJ Gabriel",
-     "u": "https://sports.yahoo.com/soccer/articles/real-madrid-agree-pay-man-203000459.html",
+     "t": "Indiana vs. BYU odds, picks, prediction, time: College Football Playoff betting preview for Friday, Dec. 18",
+     "u": "https://www.cbssports.com/betting/news/indiana-byu-odds-picks-prediction-time-college-football-playoff-betting-preview/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Konata Mumpfield & Matthew Stafford Headline Fantasy Football Week 15 DFS Tournament-Winning Plays",
+     "u": "https://sports.yahoo.com/fantasy/articles/konata-mumpfield-matthew-stafford-headline-003105713.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
-     "u": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
-     "f": "ESPN NBA",
+     "t": "3 things that stood out as No. 13 Indiana basketball blows out Missouri",
+     "u": "https://sports.yahoo.com/mens-college-basketball/articles/3-things-stood-no-13-002556130.html",
+     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,14 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Ninguém pára a Lazio! Goleada e liderança segura para os homens de Gattuso (vídeos)",
-     "u": "https://www.abola.pt/noticias/ninguem-para-a-lazio-goleada-e-lideranca-segura-para-os-homens-de-gattuso-videos-2026121818542749269",
+     "t": "Mundial 2030 com novo problema: Lisboa é hipótese para o sorteio, Marrocos complica",
+     "u": "https://www.abola.pt/noticias/mundial-2030-com-novo-problema-lisboa-e-hipotese-para-o-sorteio-marrocos-complica-2026121820545898134",
      "f": "A Bola",
      "alta": true
     },
     {
-     "t": "Os adversários de Benfica, Sporting e FC Porto na 4.ª eliminatória da Taça de Portugal",
-     "u": "https://www.abola.pt/noticias/os-adversarios-de-benfica-sporting-e-fc-porto-na-4a-eliminatoria-da-taca-de-portugal-2026121815544467758",
+     "t": "Minnesota Timberwolves-Los Angeles Lakers, ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/minnesota-timberwolves-los-angeles-lakers-ao-minuto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Neemias Queta em campo: Boston Celtics-Utah Jazz, ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-em-campo-boston-celtics-utah-jazz-ao-minuto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Antigo campeão mundial de boxe encontrado morto na berma da estrada em França",
+     "u": "https://www.abola.pt/noticias/antigo-campeao-mundial-de-boxe-encontrado-morto-na-berma-da-estrada-em-franca-2026121816493049986",
      "f": "A Bola",
      "alta": false
     }
@@ -135,27 +147,27 @@
    },
    "noticias": [
     {
+     "t": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+     "u": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
      "t": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
      "u": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England build huge lead after pace attack rips through South Africa",
-     "u": "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "Highlights: England in control after South Africa bowled out for 150",
-     "u": "https://www.skysports.com/watch/video/13625366/south-africa-vs-england-first-test-day-two-highlights",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
      "t": "A day later, England show glimpses of new era",
      "u": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "England build huge lead after pace attack rips through South Africa",
+     "u": "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -169,12 +181,6 @@
    },
    "noticias": [
     {
-     "t": "Lazio aplastó 6-2 al Frosinone y sigue puntero e invicto en la Serie A de Italia",
-     "u": "https://www.ole.com.ar/futbol-internacional/italia/lazio-goleada-frosinone-serie-punteros-invictos_0_aJZhXvd1dn.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
      "t": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
      "u": "https://www.infobae.com/deportes/2026/12/18/el-tenis-argentino-en-2026-10-jugadores-en-el-top-100-de-la-atp-titulos-y-una-apuesta-por-las-nuevas-generaciones/",
      "f": "Infobae",
@@ -187,8 +193,14 @@
      "alta": false
     },
     {
-     "t": "El emotivo reencuentro de Bilardo con los campeones de México 1986 y el mensaje de Ruggeri",
-     "u": "https://www.ole.com.ar/seleccion/emotivo-reencuentro-bilardo-campeones-mexico-1986-mensaje-ruggeri-siempre-lindo-verte_0_hCcTpTh6x2.html",
+     "t": "Boca 2027: puesto por puesto, los refuerzos que quiere Arruabarrena",
+     "u": "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Diez años atado a Boca, ocho préstamos y una revancha: la historia de Nazareno Solís en Deportivo Madryn",
+     "u": "https://www.ole.com.ar/futbol-ascenso/deportivomadryn-nazarenosolis-final-ascenso-reducido_0_rrVxQjxuVp.html",
      "f": "Olé",
      "alta": false
     }
@@ -241,22 +253,22 @@
  ],
  "destaques": [
   {
-   "t": "Veja fotos de Bayern e Werder Bremen pelo Alemão",
-   "u": "https://www.gazetaesportiva.com/times/bayern/veja-fotos-de-bayern-e-werder-bremen-pelo-alemao/",
+   "t": "Inter de Milão goleia Lecce antes da final da Supercopa da Itália",
+   "u": "https://www.gazetaesportiva.com/times/internazionale/inter-de-milao-goleia-lecce-e-chega-embalada-para-final-da-supercopa/",
    "f": "Gazeta Esportiva",
-   "alta": true,
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
-   "u": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
-   "f": "ESPN",
+   "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+   "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Ninguém pára a Lazio! Goleada e liderança segura para os homens de Gattuso (vídeos)",
-   "u": "https://www.abola.pt/noticias/ninguem-para-a-lazio-goleada-e-lideranca-segura-para-os-homens-de-gattuso-videos-2026121818542749269",
+   "t": "Mundial 2030 com novo problema: Lisboa é hipótese para o sorteio, Marrocos complica",
+   "u": "https://www.abola.pt/noticias/mundial-2030-com-novo-problema-lisboa-e-hipotese-para-o-sorteio-marrocos-complica-2026121820545898134",
    "f": "A Bola",
    "alta": true,
    "pais": "PT"
@@ -269,16 +281,16 @@
    "pais": "ES"
   },
   {
-   "t": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
-   "u": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
+   "t": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+   "u": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Lazio aplastó 6-2 al Frosinone y sigue puntero e invicto en la Serie A de Italia",
-   "u": "https://www.ole.com.ar/futbol-internacional/italia/lazio-goleada-frosinone-serie-punteros-invictos_0_aJZhXvd1dn.html",
-   "f": "Olé",
+   "t": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
+   "u": "https://www.infobae.com/deportes/2026/12/18/el-tenis-argentino-en-2026-10-jugadores-en-el-top-100-de-la-atp-titulos-y-una-apuesta-por-las-nuevas-generaciones/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
