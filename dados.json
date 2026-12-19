@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T13:23:21+00:00",
+ "atualizado": "2026-12-19T18:34:08+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Cairo Santos exalta Pedro e lamenta desencontro com atacante do Flamengo em jogo da NFL",
-     "u": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/19/cairo-santos-exalta-pedro-e-lamenta-desencontro-com-atacante-do-flamengo-em-jogo-da-nfl.ghtml",
+     "t": "Liverpool x Tottenham - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml",
      "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "La Coruña x Real Madrid em LaLiga: onde assistir ao vivo e horário",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/12/19/la-coruna-x-real-madrid-em-laliga-onde-assistir-ao-vivo-e-horario.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Inter realiza primeiro treino sob o comando do técnico Jair Ventura",
+     "u": "https://www.gazetaesportiva.com/times/internacional/inter-realiza-primeiro-treino-sob-o-comando-do-tecnico-jair-ventura/",
+     "f": "Gazeta Esportiva",
      "alta": false
     },
     {
      "t": "Bell Marques organiza corrida em São Paulo com 15 mil inscritos e show dos filhos",
      "u": "https://www.gazetaesportiva.com/todas-as-noticias/corrida-100-voce-sao-paulo-parque-ibirapuera-bell-marques/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Saint-Pierre Milizac x PSG: veja as prováveis escalações e onde assistir ao jogo pela Copa da França",
-     "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/saint-pierre-milizac-x-psg-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-copa-da-franca/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Shaq Johnson sofre lesão no joelho em estreia no Pedrocão e passará por exames no Franca",
-     "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/19/shaq-johnson-sofre-lesao-no-joelho-em-estreia-no-pedrocao-e-passara-por-exames-no-franca.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
-     "u": "https://sports.yahoo.com/soccer/articles/serie-liveblog-roma-juventus-milan-130300365.html",
+     "t": "Emotional Root leads England before Ackerman ton",
+     "u": "https://sports.yahoo.com/cricket/articles/emotional-root-leads-england-ackerman-153709083.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "River Plate close in on World Cup winner as Lyon defender mulls future amid rival contract offer from Flamengo",
-     "u": "https://sports.yahoo.com/soccer/articles/river-plate-close-world-cup-131023094.html",
+     "t": "Duke in the NBA: Jayson Tatum dominates, Allen/McCain square off",
+     "u": "https://sports.yahoo.com/nba/articles/duke-nba-jayson-tatum-dominates-181606975.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-bets/",
+     "t": "Betting promos for Texas Tech-Miami, College Football Playoff: Nearly $4K bonuses at sportsbooks, betting apps",
+     "u": "https://www.cbssports.com/betting/news/betting-promos-texas-tech-miami-college-football-playoff-nearly-4k-bonuses-sportsbooks-betting-apps/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-best-bets/",
+     "t": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
+     "u": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/",
      "f": "CBS Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Man. United espera receber indemnização milionária do Real Madrid pelo negócio de JJ Gabriel",
-     "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/man-united-espera-receber-indemnizacao-milionaria-do-real-madrid-pelo-negocio-de-jj-gabriel",
+     "t": "Liverpool-Tottenham, em direto",
+     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261219-122537-liverpool-tottenham-em-direto",
      "f": "Record",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Antigo campeão mundial de boxe encontrado morto na berma da estrada em França",
-     "u": "https://www.abola.pt/noticias/antigo-campeao-mundial-de-boxe-encontrado-morto-na-berma-da-estrada-em-franca-2026121816493049986",
+     "t": "Sporting-Benfica, 0-0 (1.º set a decorrer)",
+     "u": "https://www.record.pt/modalidades/voleibol/detalhe/20261219-163410-sporting-benfica-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Sporting sofre para voltar às vitórias, Benfica também teve tarefa dura",
+     "u": "https://www.abola.pt/noticias/sporting-sofre-para-voltar-as-vitorias-benfica-tambem-teve-tarefa-dura-2026121917543930272",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "As \"48 conferências\", morte de Silvino e ganhar... ao Real Madrid pelo Benfica: Mourinho faz balanço de 2026",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/as-48-conferencias-morte-de-silvino-e-ganhar-ao-real-madrid-pelo-benfica-mourinho-faz-balanco-de-2026",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Ex-Barcelona relata drama do vício no jogo: «Tentei suicidar-me três vezes»",
-     "u": "https://www.abola.pt/noticias/ex-barcelona-relata-drama-do-vicio-no-jogo-tentei-suicidar-me-tres-vezes-2026121912450970324",
+     "t": "Samuel Lino brilha no Flamengo e parte do segredo está no Porto",
+     "u": "https://www.abola.pt/noticias/samuel-lino-brilha-no-flamengo-e-parte-do-segredo-esta-no-porto-2026121914342234188",
      "f": "A Bola",
      "alta": false
     }
@@ -147,26 +147,26 @@
    },
    "noticias": [
     {
-     "t": "South Africa v England: first men’s cricket Test, day three – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
+     "t": "Liverpool v Tottenham: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England set South Africa 551 to win after superb Root century LIVE!",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-     "u": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+     "t": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
+     "u": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
      "f": "The Guardian",
      "alta": false
     },
     {
      "t": "Russo scores hat-trick as Arsenal thrash Inter",
      "u": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Emotional Root leads England before Ackerman ton",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     }
@@ -181,10 +181,10 @@
    },
    "noticias": [
     {
-     "t": "Video: lo peor del año para Mourinho en el Real Madrid",
-     "u": "https://www.ole.com.ar/futbol-internacional/espana/jose-mourinho-real-madrid-48-ruedas-deprensa_0_SiJjnOZRcN.html",
+     "t": "Milan vs. Como, EN VIVO por la Serie A de Italia: ¡gol de Nico Paz para el empate de los visitantes!",
+     "u": "https://www.ole.com.ar/futbol-internacional/italia/milan-vs-vivo-minuto-dia-hora-juegan-transmision-tv-nico-paz-maximo-perrone-serie-italia_0_yhJSmWR7Gh.html",
      "f": "Olé",
-     "alta": false
+     "alta": true
     },
     {
      "t": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
@@ -193,15 +193,15 @@
      "alta": false
     },
     {
-     "t": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
-     "u": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
-     "f": "Infobae",
+     "t": "En medio de rumores por el interés de Racing, Benjamín Domínguez hizo su primer gol en la Serie A con el Sassuolo",
+     "u": "https://www.ole.com.ar/futbol-internacional/rumor-racing-gol-benjamin-dominguez-sassuolo-video_0_07iS3dB0QW.html",
+     "f": "Olé",
      "alta": false
     },
     {
-     "t": "Carlos Tevez en el Olé Test: el consejo de Bianchi, la diferencia entre Fuerte Apache y la Champions y más",
-     "u": "https://www.ole.com.ar/futbol-primera/carlos-tevez-boca-bianchi-seleccion-futbol-primera-ping-pong-ole-test_0_svelNDQJzX.html",
-     "f": "Olé",
+     "t": "Fue la piloto más joven de la Fórmula 1 Academy, pero decidió abandonar el automovilismo a los 16 años para estudiar astronomía",
+     "u": "https://www.infobae.com/deportes/2026/12/19/fue-la-piloto-mas-joven-de-la-formula-1-academy-pero-decidio-abandonar-el-automovilismo-a-los-16-anos-para-estudiar-astronomia/",
+     "f": "Infobae",
      "alta": false
     }
    ]
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Hakimi, Marquinhos, Pacho, Vitinha et Dembélé absents avec le PSG contre Milizac en Coupe de France",
-     "u": "https://www.lequipe.fr/Football/Actualites/Hakimi-marquinhos-pacho-vitinha-et-dembele-absents-avec-le-psg-contre-milizac-en-coupe-de-france/1752041#at_medium=RSS_feeds",
+     "t": "Avec Rayan Cherki titulaire, Manchester City bat Hull et revient à 3 points d'Arsenal, Leeds quatrième",
+     "u": "https://www.lequipe.fr/Football/Actualites/Avec-rayan-cherki-titulaire-manchester-city-bat-hull-et-revient-a-3-points-d-arsenal-leeds-quatrieme/1752094#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Kevin Aymoz sacré champion de France de patinage artistique pour la huitième fois",
-     "u": "https://www.lequipe.fr/Patinage-artistique/Actualites/Kevin-aymoz-sacre-champion-de-france-de-patinage-artistique-pour-la-huitieme-fois/1752043#at_medium=RSS_feeds",
+     "t": "Première avec Rennes pour Walid Regragui, en Coupe de France à Sablé-sur-Sarthe",
+     "u": "https://www.lequipe.fr/Football/Actualites/Premiere-avec-rennes-pour-walid-regragui-en-coupe-de-france-a-sable-sur-sarthe/1752116#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,24 +253,24 @@
  ],
  "destaques": [
   {
-   "t": "Cairo Santos exalta Pedro e lamenta desencontro com atacante do Flamengo em jogo da NFL",
-   "u": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/19/cairo-santos-exalta-pedro-e-lamenta-desencontro-com-atacante-do-flamengo-em-jogo-da-nfl.ghtml",
+   "t": "Liverpool x Tottenham - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml",
    "f": "ge",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Serie A Liveblog: Roma-Juventus, Milan-Como, Sassuolo-Parma",
-   "u": "https://sports.yahoo.com/soccer/articles/serie-liveblog-roma-juventus-milan-130300365.html",
+   "t": "Emotional Root leads England before Ackerman ton",
+   "u": "https://sports.yahoo.com/cricket/articles/emotional-root-leads-england-ackerman-153709083.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Man. United espera receber indemnização milionária do Real Madrid pelo negócio de JJ Gabriel",
-   "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/man-united-espera-receber-indemnizacao-milionaria-do-real-madrid-pelo-negocio-de-jj-gabriel",
+   "t": "Liverpool-Tottenham, em direto",
+   "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/20261219-122537-liverpool-tottenham-em-direto",
    "f": "Record",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
@@ -281,17 +281,17 @@
    "pais": "ES"
   },
   {
-   "t": "South Africa v England: first men’s cricket Test, day three – live",
-   "u": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
+   "t": "Liverpool v Tottenham: Premier League – live",
+   "u": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Video: lo peor del año para Mourinho en el Real Madrid",
-   "u": "https://www.ole.com.ar/futbol-internacional/espana/jose-mourinho-real-madrid-48-ruedas-deprensa_0_SiJjnOZRcN.html",
+   "t": "Milan vs. Como, EN VIVO por la Serie A de Italia: ¡gol de Nico Paz para el empate de los visitantes!",
+   "u": "https://www.ole.com.ar/futbol-internacional/italia/milan-vs-vivo-minuto-dia-hora-juegan-transmision-tv-nico-paz-maximo-perrone-serie-italia_0_yhJSmWR7Gh.html",
    "f": "Olé",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -302,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Hakimi, Marquinhos, Pacho, Vitinha et Dembélé absents avec le PSG contre Milizac en Coupe de France",
-   "u": "https://www.lequipe.fr/Football/Actualites/Hakimi-marquinhos-pacho-vitinha-et-dembele-absents-avec-le-psg-contre-milizac-en-coupe-de-france/1752041#at_medium=RSS_feeds",
+   "t": "Avec Rayan Cherki titulaire, Manchester City bat Hull et revient à 3 points d'Arsenal, Leeds quatrième",
+   "u": "https://www.lequipe.fr/Football/Actualites/Avec-rayan-cherki-titulaire-manchester-city-bat-hull-et-revient-a-3-points-d-arsenal-leeds-quatrieme/1752094#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
