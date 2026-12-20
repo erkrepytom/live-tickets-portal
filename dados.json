@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T15:18:45+00:00",
+ "atualizado": "2026-12-20T20:10:27+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
+     "t": "Arsenal vence o clássico e afunda o Manchester United na Premier League",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
      "t": "Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio",
      "u": "https://www.gazetaesportiva.com/times/gremio/bruno-rodrigues-se-despede-palmeiras-cruzeiro-anunciado-gremio/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Ídolo indica caminho para Santos competir com Palmeiras e Flamengo e pede reforços",
-     "u": "https://www.gazetaesportiva.com/times/santos/dolo-santos-pede-reforcos-competir-palmeiras-flamengo/",
+     "t": "De Zerbi critica decisões da arbitragem após derrota do Tottenham para o Liverpool",
+     "u": "https://www.gazetaesportiva.com/times/tottenham/de-zerbi-critica-decisoes-da-arbitragem-apos-derrota-do-tottenham-para-o-liverpool/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Fluminense acerta renovação de cinco jogadoras do futebol feminino",
-     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/20/fluminense-acerta-renovacao-de-cinco-jogadoras-do-futebol-feminino.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Jogador da NFL tem nome de pentacampeão brasileiro por causa de pai fã de futebol",
-     "u": "https://ge.globo.com/futebol-americano/nfl/noticia/2026/12/20/jogador-da-nfl-tem-nome-de-pentacampeao-brasileiro-por-causa-de-pai-fa-de-futebol.ghtml",
+     "t": "Deportivo La Coruña x Real Madrid - Campeonato Espanhol 2026/27 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/20-12-2026/Deportivolacoruna-realmadrid.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "AC Milan dealt with fresh obstacle in pursuit of Real Madrid forward",
-     "u": "https://sports.yahoo.com/soccer/articles/ac-milan-dealt-fresh-obstacle-150900100.html",
+     "t": "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
+     "u": "https://sports.yahoo.com/soccer/articles/italy-family-matter-could-hasten-200000567.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Lions vs. Vikings picks, predictions, player props: Brinson's NFL Week 15 best bets for Sunday Night Football",
-     "u": "https://www.cbssports.com/betting/news/lions-vs-vikings-picks-predictions-player-props-brinsons-nfl-week-15-best-bets-for-sunday-night-football/",
+     "t": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks by proven model",
+     "u": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-spread-time-nfl-week-15-sunday-night-football-picks-bets/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Has Tribe created selection decision? SA-England player ratings",
-     "u": "https://sports.yahoo.com/cricket/articles/tribe-created-selection-decision-sa-150849771.html",
+     "t": "NFL DFS, Vikings vs. Lions: Top daily Fantasy picks, lineup advice for 'Sunday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-vikings-lions-daily-fantasy-picks-lineup-advice-sunday-night-football/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Cowboys vs. Rams live updates, inactives, where to watch: Dak Prescott, Matthew Stafford square off as NFL playoff race tightens",
+     "u": "https://sports.yahoo.com/nfl/live/cowboys-rams-score-live-updates-highlights-stats-week-15-200812491.html",
      "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15, Browns-Giants, Lions-Vikings, Packers-Dolphins",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-browns-giants-lions-vikings-packers-dolphins/",
-     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Mercado oficial: destino surpreendente para ex-Arsenal e Manchester City",
-     "u": "https://www.abola.pt/noticias/mercado-oficial-destino-surpreendente-para-ex-arsenal-e-manchester-city-2026121916365579314",
+     "t": "Classe pura (e alguma sorte): Maddison dá 'show' em Liverpool",
+     "u": "https://www.abola.pt/video/classe-pura-e-alguma-sorte-maddison-da-show-em-liverpool-2026121918502507222",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Vasco Seabra e a receção ao Benfica: «É um momento fantástico para nos podermos desafiar»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/rio-ave/detalhe/vasco-seabra-e-a-rececao-ao-benfica-e-um-momento-fantastico-para-nos-podermos-desafiar",
+     "t": "Deportivo-Real Madrid, em direto",
+     "u": "https://www.record.pt/internacional/paises/espanha/deportivo/detalhe/20261220-122214-deportivo-real-madrid-em-direto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Marco Silva antecipa obstáculos que o Benfica pode encontrar em Vila do Conde",
-     "u": "https://www.abola.pt/video/marco-silva-antecipa-obstaculos-que-o-benfica-pode-encontrar-em-vila-do-conde-2026122014033654771",
+     "t": "Surpresa na Taça de França: Paris FC falha 16 avos após ser eliminado por equipa do segundo escalão",
+     "u": "https://www.record.pt/internacional/paises/franca/detalhe/surpresa-na-taca-de-franca-paris-fc-falha-16-avos-apos-ser-eliminado-por-equipa-do-segundo-escalao",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Há uma semana bateu o Sporting, agora levou 34 (!!) do FC Porto",
+     "u": "https://www.abola.pt/noticias/ha-uma-semana-bateu-o-sporting-agora-levou-34-do-fc-porto-2026121920160357318",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Ricardo Silva e o jogo com o FC Porto: «É uma motivação extra jogar contra o líder e que ainda não perdeu»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/famalicao/detalhe/ricardo-silva-e-o-jogo-com-o-fc-porto-e-uma-motivacao-extra-jogar-contra-o-lider-e-que-ainda-nao-perdeu",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -113,21 +113,21 @@
    },
    "noticias": [
     {
-     "t": "Espectacular dominio del Barça en LaLiga en 2026",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265225/espectacular-dominio-barca-laliga-2026.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Livakovic gana crédito en el Barça y en Croacia",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265200/livakovic-gana-credito-barca-croacia.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "El Real Madrid se lleva una oda al baloncesto",
      "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Deportivo de A Coruña - Real Madrid, en directo",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004263623/deportivo-coruna-real-madrid-directo-laliga-ea-sports-ext-pau.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "Vinicius, al banquillo del Real Madrid en Riazor",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265360/vinicius-banquillo-real-madrid-riazor.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-     "f": "The Guardian",
-     "alta": true
-    },
-    {
-     "t": "Manchester United v Tottenham, Manchester City 5-1 Everton: Women’s Super League – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+     "t": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
+     "u": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England begin Fleming era with statement win in South Africa",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
+     "u": "https://www.theguardian.com/sport/2026/dec/20/england-beat-south-africa-first-test-day-four-match-report-cricket",
+     "f": "The Guardian",
      "alta": false
     },
     {
      "t": "England claim thumping first Test win over South Africa",
      "u": "https://www.skysports.com/cricket/news/12040/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series",
      "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "England begin Fleming era with statement win in South Africa",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,8 +181,8 @@
    },
    "noticias": [
     {
-     "t": "Celta vs. Atlético de Madrid, EN VIVO, por La Liga: con Cuti Romero y Giuliano, el Colchonero va por la victoria en el último partido del año",
-     "u": "https://www.ole.com.ar/futbol-internacional/espana/celta-atleticodemadrid-laliga-fecha17-envivo-minuto-minuto-formaciones_0_5POmNr31Oe.html",
+     "t": "Mundial 2030: las dudas del Real Madrid con el Bernabéu y Marruecos acelera con su gran estadio",
+     "u": "https://www.ole.com.ar/mundial/mundial2030-estadios-final-dudas-bernaebu-realmadrid-marruecos-avanza_0_Pj1F5BFapx.html",
      "f": "Olé",
      "alta": false
     },
@@ -193,15 +193,9 @@
      "alta": false
     },
     {
-     "t": "Una increíble maniobra de Franco Colapinto fue elegida como la mejor del año para la Fórmula 1",
-     "u": "https://www.infobae.com/deportes/2026/12/20/una-increible-maniobra-de-franco-colapinto-fue-elegida-como-la-mejor-del-ano-para-la-formula-1/",
+     "t": "Una estrella de la NBA quedó envuelta en una investigación por trata de personas: la policía encontró 75 mensajes con una escort",
+     "u": "https://www.infobae.com/deportes/2026/12/20/una-estrella-de-la-nba-quedo-envuelta-en-una-investigacion-por-trata-de-personas-la-policia-encontro-75-mensajes-con-una-escort/",
      "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Con Rulli a la espera de una oportunidad en el Manchester City, Maresca bancó a Donnarumma pese a sus errores",
-     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/geronimorulli-premierleague-gianluigidonnarumma-manchestercity-hullcity-enzomaresca_0_3M2zsjJy3Q.html",
-     "f": "Olé",
      "alta": false
     }
    ]
@@ -237,14 +231,14 @@
    },
    "noticias": [
     {
-     "t": "À quelle heure et sur quelle chaîne voir New Orleans Pelicans - San Antonio Spurs en NBA ?",
-     "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-new-orleans-pelicans-san-antonio-spurs-en-nba/1751544#at_medium=RSS_feeds",
+     "t": "Le PSG pour Concarneau, l'OM pour Thaon et l'OL pour Endoume : le tirage au sort complet des 16es de finale de la Coupe de France",
+     "u": "https://www.lequipe.fr/Football/Actualites/Le-psg-pour-concarneau-l-om-pour-thaon-et-l-ol-pour-endoume-le-tirage-au-sort-complet-des-16es-de-finale-de-la-coupe-de-france/1752342#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Célia Cancan offre à la France son unique titre au Masters",
-     "u": "https://www.lequipe.fr/Judo/Actualites/Celia-cancan-offre-a-la-france-son-unique-titre-au-masters/1752272#at_medium=RSS_feeds",
+     "t": "« Un grand attaquant ne prend pas de jour off » : en Coupe de France comme en Ligue 1, Estéban Lepaul et Amine Gouiri empilent les buts avec Rennes et",
+     "u": "https://www.lequipe.fr/Football/Article/-un-grand-attaquant-ne-prend-pas-de-jour-off-en-coupe-de-france-comme-en-ligue-1-esteban-lepaul-et-amine-gouiri-empilent-les-buts-avec-rennes-et-l-om/1752338#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,43 +247,43 @@
  ],
  "destaques": [
   {
-   "t": "Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio",
-   "u": "https://www.gazetaesportiva.com/times/gremio/bruno-rodrigues-se-despede-palmeiras-cruzeiro-anunciado-gremio/",
-   "f": "Gazeta Esportiva",
+   "t": "Arsenal vence o clássico e afunda o Manchester United na Premier League",
+   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "AC Milan dealt with fresh obstacle in pursuit of Real Madrid forward",
-   "u": "https://sports.yahoo.com/soccer/articles/ac-milan-dealt-fresh-obstacle-150900100.html",
+   "t": "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
+   "u": "https://sports.yahoo.com/soccer/articles/italy-family-matter-could-hasten-200000567.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Mercado oficial: destino surpreendente para ex-Arsenal e Manchester City",
-   "u": "https://www.abola.pt/noticias/mercado-oficial-destino-surpreendente-para-ex-arsenal-e-manchester-city-2026121916365579314",
+   "t": "Classe pura (e alguma sorte): Maddison dá 'show' em Liverpool",
+   "u": "https://www.abola.pt/video/classe-pura-e-alguma-sorte-maddison-da-show-em-liverpool-2026121918502507222",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Espectacular dominio del Barça en LaLiga en 2026",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265225/espectacular-dominio-barca-laliga-2026.html",
-   "f": "Mundo Deportivo",
+   "t": "El Real Madrid se lleva una oda al baloncesto",
+   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-   "u": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
+   "t": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
+   "u": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
    "f": "The Guardian",
-   "alta": true,
+   "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Celta vs. Atlético de Madrid, EN VIVO, por La Liga: con Cuti Romero y Giuliano, el Colchonero va por la victoria en el último partido del año",
-   "u": "https://www.ole.com.ar/futbol-internacional/espana/celta-atleticodemadrid-laliga-fecha17-envivo-minuto-minuto-formaciones_0_5POmNr31Oe.html",
+   "t": "Mundial 2030: las dudas del Real Madrid con el Bernabéu y Marruecos acelera con su gran estadio",
+   "u": "https://www.ole.com.ar/mundial/mundial2030-estadios-final-dudas-bernaebu-realmadrid-marruecos-avanza_0_Pj1F5BFapx.html",
    "f": "Olé",
    "alta": false,
    "pais": "AR"
@@ -302,8 +296,8 @@
    "pais": "IT"
   },
   {
-   "t": "À quelle heure et sur quelle chaîne voir New Orleans Pelicans - San Antonio Spurs en NBA ?",
-   "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-new-orleans-pelicans-san-antonio-spurs-en-nba/1751544#at_medium=RSS_feeds",
+   "t": "Le PSG pour Concarneau, l'OM pour Thaon et l'OL pour Endoume : le tirage au sort complet des 16es de finale de la Coupe de France",
+   "u": "https://www.lequipe.fr/Football/Actualites/Le-psg-pour-concarneau-l-om-pour-thaon-et-l-ol-pour-endoume-le-tirage-au-sort-complet-des-16es-de-finale-de-la-coupe-de-france/1752342#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
