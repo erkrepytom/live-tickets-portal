@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T20:10:27+00:00",
+ "atualizado": "2026-12-20T23:41:35+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
+     "t": "River-PI atualiza agenda de amistosos e vai encarar Piauí e Atlético-PI na pré-temporada",
+     "u": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/20/river-pi-atualiza-agenda-de-amistosos-apos-cancelamento-de-jogo-contra-o-fluminense-pi-sub-20.ghtml",
+     "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "Real Madrid bate La Coruña com dois gols de Mbappé e segue na caça ao Barcelona",
+     "u": "https://www.gazetaesportiva.com/campeonatos/laliga/real-madrid-vence-la-coruna-com-dois-gols-de-mbappe-e-pressiona-barcelona/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
      "t": "Arsenal vence o clássico e afunda o Manchester United na Premier League",
      "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio",
-     "u": "https://www.gazetaesportiva.com/times/gremio/bruno-rodrigues-se-despede-palmeiras-cruzeiro-anunciado-gremio/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
      "t": "De Zerbi critica decisões da arbitragem após derrota do Tottenham para o Liverpool",
      "u": "https://www.gazetaesportiva.com/times/tottenham/de-zerbi-critica-decisoes-da-arbitragem-apos-derrota-do-tottenham-para-o-liverpool/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Deportivo La Coruña x Real Madrid - Campeonato Espanhol 2026/27 - Ao vivo - globoesporte.com",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/20-12-2026/Deportivolacoruna-realmadrid.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
-     "u": "https://sports.yahoo.com/soccer/articles/italy-family-matter-could-hasten-200000567.html",
+     "t": "Arsenal vs. Manchester United: Gunners send Red Devils to bottom of Premier League table with tense 3-2 win",
+     "u": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Napoli owner Aurelio De Laurentiis calls TV show to confirm Massimiliano Allegri's job status",
+     "u": "https://www.cbssports.com/soccer/news/napoli-owner-aurelio-de-laurentiis-calls-tv-show-massimiliano-allegris-job-status/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Iowa women's basketball vs NIU live score, highlights, streaming info",
+     "u": "https://sports.yahoo.com/womens-college-basketball/articles/iowa-womens-basketball-vs-niu-232915077.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks by proven model",
-     "u": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-spread-time-nfl-week-15-sunday-night-football-picks-bets/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "NFL DFS, Vikings vs. Lions: Top daily Fantasy picks, lineup advice for 'Sunday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-vikings-lions-daily-fantasy-picks-lineup-advice-sunday-night-football/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Cowboys vs. Rams live updates, inactives, where to watch: Dak Prescott, Matthew Stafford square off as NFL playoff race tightens",
-     "u": "https://sports.yahoo.com/nfl/live/cowboys-rams-score-live-updates-highlights-stats-week-15-200812491.html",
+     "t": "Nemo Washington, Delaware State add Super Bowl Champion to coaching staff",
+     "u": "https://sports.yahoo.com/college-football/articles/nemo-washington-delaware-state-add-232539988.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Classe pura (e alguma sorte): Maddison dá 'show' em Liverpool",
-     "u": "https://www.abola.pt/video/classe-pura-e-alguma-sorte-maddison-da-show-em-liverpool-2026121918502507222",
+     "t": "Real Madrid vence em casa do Deportivo com 'show' de Mbappé",
+     "u": "https://www.record.pt/internacional/paises/espanha/detalhe/20261220-122214-deportivo-real-madrid-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Benfica ganha em Ferreira do Zêzere e mantém perseguição ao líder Sporting",
+     "u": "https://www.record.pt/futebol/futsal/detalhe/benfica-ganha-em-ferreira-do-zezere-e-mantem-perseguicao-ao-lider-sporting",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Arsenal demorou apenas sete minutos a marcar ao Manchester United",
+     "u": "https://www.abola.pt/video/arsenal-demorou-apenas-sete-minutos-a-marcar-ao-manchester-united-2026122018101833590",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Deportivo-Real Madrid, em direto",
-     "u": "https://www.record.pt/internacional/paises/espanha/deportivo/detalhe/20261220-122214-deportivo-real-madrid-em-direto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Surpresa na Taça de França: Paris FC falha 16 avos após ser eliminado por equipa do segundo escalão",
-     "u": "https://www.record.pt/internacional/paises/franca/detalhe/surpresa-na-taca-de-franca-paris-fc-falha-16-avos-apos-ser-eliminado-por-equipa-do-segundo-escalao",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Há uma semana bateu o Sporting, agora levou 34 (!!) do FC Porto",
-     "u": "https://www.abola.pt/noticias/ha-uma-semana-bateu-o-sporting-agora-levou-34-do-fc-porto-2026121920160357318",
+     "t": "NHL: campeão da Stanley Cup morre em acidente aos 43 anos",
+     "u": "https://www.abola.pt/noticias/nhl-campeao-da-stanley-cup-morre-em-acidente-aos-43-anos-2026122016342788686",
      "f": "A Bola",
      "alta": false
     }
@@ -113,20 +113,20 @@
    },
    "noticias": [
     {
+     "t": "34-33: Brutal sacudida en cabeza de la Liga ASOBAL con influencia para el Barça",
+     "u": "https://www.mundodeportivo.com/balonmano/20261220/1004265404/34-33-brutal-sacudida-cabeza-liga-asobal-influencia-barca.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "El Real Madrid se lleva una oda al baloncesto",
      "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "Deportivo de A Coruña - Real Madrid, en directo",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004263623/deportivo-coruna-real-madrid-directo-laliga-ea-sports-ext-pau.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Vinicius, al banquillo del Real Madrid en Riazor",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265360/vinicius-banquillo-real-madrid-riazor.html",
+     "t": "El 1X1 del Real Madrid ante el Deportivo",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265364/1x1-real-madrid-deportivo.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -153,20 +153,20 @@
      "alta": false
     },
     {
-     "t": "England deliver statement win after Atkinson and Robinson end South Africa resistance",
-     "u": "https://www.theguardian.com/sport/2026/dec/20/england-beat-south-africa-first-test-day-four-match-report-cricket",
+     "t": "South Africa show a resilience that would not be needed if they started better | Daniel Gallan",
+     "u": "https://www.theguardian.com/sport/2026/dec/20/south-africa-england-first-test-day-four-wanderers-cricket",
      "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "England claim thumping first Test win over South Africa",
-     "u": "https://www.skysports.com/cricket/news/12040/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series",
-     "f": "Sky Sports",
      "alta": false
     },
     {
      "t": "England begin Fleming era with statement win in South Africa",
      "u": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "England still 'miles off' despite SA win - Root",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     }
@@ -181,21 +181,27 @@
    },
    "noticias": [
     {
-     "t": "Mundial 2030: las dudas del Real Madrid con el Bernabéu y Marruecos acelera con su gran estadio",
-     "u": "https://www.ole.com.ar/mundial/mundial2030-estadios-final-dudas-bernaebu-realmadrid-marruecos-avanza_0_Pj1F5BFapx.html",
+     "t": "La contundente frase de Pochettino tras la derrota del Manchester United con el Arsenal que dejó último a su equipo en la Premier League",
+     "u": "https://www.infobae.com/deportes/2026/12/20/la-contundente-frase-de-pochettino-tras-la-derrota-del-manchester-united-con-el-arsenal-que-dejo-ultimo-a-su-equipo-en-la-premier-league/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "El dato que ubica a Franco Colapinto por encima de Max Verstappen y de Alpine en la Fórmula 1",
+     "u": "https://www.infobae.com/deportes/2026/12/20/el-dato-que-ubica-a-franco-colapinto-por-encima-de-max-verstappen-y-de-alpine-en-la-formula-1/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Del \"quiero la Libertadores\" al gesto particular de Paredes: así fue el regreso de Carlos Bianchi a La Bombonera",
+     "u": "https://www.ole.com.ar/boca-juniors/carlos-bianchi-retorno-despedida-carlos-tevez-bombonera-canticos_0_TYowGiq4wt.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Internacional Santa Tecla: el equipo más joven en ganar una copa en el fútbol salvadoreño",
-     "u": "https://www.infobae.com/el-salvador/2026/12/20/internacional-santa-tecla-el-equipo-mas-joven-en-ganar-una-copa-en-el-futbol-salvadoreno/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Una estrella de la NBA quedó envuelta en una investigación por trata de personas: la policía encontró 75 mensajes con una escort",
-     "u": "https://www.infobae.com/deportes/2026/12/20/una-estrella-de-la-nba-quedo-envuelta-en-una-investigacion-por-trata-de-personas-la-policia-encontro-75-mensajes-con-una-escort/",
-     "f": "Infobae",
+     "t": "La resurrección de Arsenal: le ganó a Camioneros por penales y volvió a la Primera Nacional",
+     "u": "https://www.ole.com.ar/futbol-ascenso/primera-b/arsenal-camioneros-primeranacional-primerab_0_lE7kLvHlRj.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -231,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Le PSG pour Concarneau, l'OM pour Thaon et l'OL pour Endoume : le tirage au sort complet des 16es de finale de la Coupe de France",
-     "u": "https://www.lequipe.fr/Football/Actualites/Le-psg-pour-concarneau-l-om-pour-thaon-et-l-ol-pour-endoume-le-tirage-au-sort-complet-des-16es-de-finale-de-la-coupe-de-france/1752342#at_medium=RSS_feeds",
+     "t": "Record de buts, huit surprises et la Ligue 1 au rendez-vous : les chiffres des 32es de finale de Coupe de France",
+     "u": "https://www.lequipe.fr/Football/Actualites/Record-de-buts-huit-surprises-et-la-ligue-1-au-rendez-vous-les-chiffres-des-32es-de-finale-de-coupe-de-france/1752399#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "« Un grand attaquant ne prend pas de jour off » : en Coupe de France comme en Ligue 1, Estéban Lepaul et Amine Gouiri empilent les buts avec Rennes et",
-     "u": "https://www.lequipe.fr/Football/Article/-un-grand-attaquant-ne-prend-pas-de-jour-off-en-coupe-de-france-comme-en-ligue-1-esteban-lepaul-et-amine-gouiri-empilent-les-buts-avec-rennes-et-l-om/1752338#at_medium=RSS_feeds",
+     "t": "« Il n'y a que de la joie, ça va être une belle fête pour tout le club » : le bonheur de défier une équipe de Ligue 1 en Coupe de France pour les amat",
+     "u": "https://www.lequipe.fr/Football/Actualites/-il-n-y-a-que-de-la-joie-ca-va-etre-une-belle-fete-pour-tout-le-club-le-bonheur-de-defier-une-equipe-de-ligue-1-en-coupe-de-france-pour-les-amateurs/1752393#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -247,30 +253,30 @@
  ],
  "destaques": [
   {
-   "t": "Arsenal vence o clássico e afunda o Manchester United na Premier League",
-   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml",
+   "t": "River-PI atualiza agenda de amistosos e vai encarar Piauí e Atlético-PI na pré-temporada",
+   "u": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/20/river-pi-atualiza-agenda-de-amistosos-apos-cancelamento-de-jogo-contra-o-fluminense-pi-sub-20.ghtml",
    "f": "ge",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "From Italy: Family Matter Could Hasten Gianluigi Donnarumma’s Manchester City Exit",
-   "u": "https://sports.yahoo.com/soccer/articles/italy-family-matter-could-hasten-200000567.html",
-   "f": "Yahoo Sports",
+   "t": "Arsenal vs. Manchester United: Gunners send Red Devils to bottom of Premier League table with tense 3-2 win",
+   "u": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Classe pura (e alguma sorte): Maddison dá 'show' em Liverpool",
-   "u": "https://www.abola.pt/video/classe-pura-e-alguma-sorte-maddison-da-show-em-liverpool-2026121918502507222",
-   "f": "A Bola",
+   "t": "Real Madrid vence em casa do Deportivo com 'show' de Mbappé",
+   "u": "https://www.record.pt/internacional/paises/espanha/detalhe/20261220-122214-deportivo-real-madrid-em-direto",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "El Real Madrid se lleva una oda al baloncesto",
-   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
-   "f": "Marca",
+   "t": "34-33: Brutal sacudida en cabeza de la Liga ASOBAL con influencia para el Barça",
+   "u": "https://www.mundodeportivo.com/balonmano/20261220/1004265404/34-33-brutal-sacudida-cabeza-liga-asobal-influencia-barca.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
@@ -282,9 +288,9 @@
    "pais": "GB"
   },
   {
-   "t": "Mundial 2030: las dudas del Real Madrid con el Bernabéu y Marruecos acelera con su gran estadio",
-   "u": "https://www.ole.com.ar/mundial/mundial2030-estadios-final-dudas-bernaebu-realmadrid-marruecos-avanza_0_Pj1F5BFapx.html",
-   "f": "Olé",
+   "t": "La contundente frase de Pochettino tras la derrota del Manchester United con el Arsenal que dejó último a su equipo en la Premier League",
+   "u": "https://www.infobae.com/deportes/2026/12/20/la-contundente-frase-de-pochettino-tras-la-derrota-del-manchester-united-con-el-arsenal-que-dejo-ultimo-a-su-equipo-en-la-premier-league/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
@@ -296,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Le PSG pour Concarneau, l'OM pour Thaon et l'OL pour Endoume : le tirage au sort complet des 16es de finale de la Coupe de France",
-   "u": "https://www.lequipe.fr/Football/Actualites/Le-psg-pour-concarneau-l-om-pour-thaon-et-l-ol-pour-endoume-le-tirage-au-sort-complet-des-16es-de-finale-de-la-coupe-de-france/1752342#at_medium=RSS_feeds",
+   "t": "Record de buts, huit surprises et la Ligue 1 au rendez-vous : les chiffres des 32es de finale de Coupe de France",
+   "u": "https://www.lequipe.fr/Football/Actualites/Record-de-buts-huit-surprises-et-la-ligue-1-au-rendez-vous-les-chiffres-des-32es-de-finale-de-coupe-de-france/1752399#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
