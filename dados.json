@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T22:18:15+00:00",
+ "atualizado": "2026-12-20T01:59:52+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,18 +11,6 @@
    },
    "noticias": [
     {
-     "t": "Inter encaminha contratação do goleiro Tadeu, do Goiás",
-     "u": "https://ge.globo.com/rs/futebol/noticia/2026/12/19/inter-encaminha-contratacao-do-goleiro-tadeu-do-goias.ghtml",
-     "f": "ge",
-     "alta": true
-    },
-    {
-     "t": "Vila Nova estreia na Série A contra o Flamengo; veja a tabela do Tigrão",
-     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/19/vila-nova-estreia-na-serie-a-contra-o-flamengo-veja-a-tabela-do-tigrao.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
      "t": "Raphinha faz dois e Barcelona vence Real Sociedad no Camp Nou",
      "u": "https://www.gazetaesportiva.com/times/barcelona/raphinha-faz-dois-e-barcelona-vence-real-sociedad-no-camp-nou/",
      "f": "Gazeta Esportiva",
@@ -32,6 +20,18 @@
      "t": "PSG goleia e elimina Saint-Pierre Milizac na Copa da França",
      "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-vence-saint-pierre-milizac-copa-da-franca/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "River Plate goleia Belgrano e é campeão na Argentina com golaço de ex-Botafogo e confusão",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/19/river-plate-goleia-belgrano-e-e-campeao-na-argentina-com-golaco-de-ex-botafogo-e-confusao.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Vila Nova estreia na Série A contra o Flamengo; veja a tabela do Tigrão",
+     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/19/vila-nova-estreia-na-serie-a-contra-o-flamengo-veja-a-tabela-do-tigrao.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "🇪🇸 10-man Barça show true perseverance in Real Sociedad victory",
-     "u": "https://sports.yahoo.com/soccer/articles/10-man-bar-show-true-220500702.html",
+     "t": "NBA drops the hammer on Bucks in Gary Trent Jr.'s salary cap circumvention case",
+     "u": "https://sports.yahoo.com/nba/articles/nba-drops-hammer-bucks-gary-015254819.html",
      "f": "Yahoo Sports",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "AS Roma vs Juventus: The tactics board - Clinical Bianconeri exploit defensive fragility",
-     "u": "https://sports.yahoo.com/soccer/articles/roma-vs-juventus-tactics-board-220257788.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-spread-game-time-2026-week-15-nfl-saturday-picks-best-bets/",
+     "t": "Luciano Spalletti may have saved his Juventus job with statement 3-0 win over Roma",
+     "u": "https://www.cbssports.com/soccer/news/luciano-spalletti-juventus-job-roma-3-0-win/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
-     "u": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
+     "t": "Mikel Arteta on 'delaying' the start of his Arsenal tenure and why he 'feels great to continue' with champions",
+     "u": "https://www.cbssports.com/soccer/news/mikel-arteta-on-delaying-the-start-of-his-arsenal-tenure-and-why-he-feels-great-to-continue-with-champions/",
      "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "NBA strips Bucks of 2 first-round picks, suspends GM and fines team $15 million for salary cap circumvention",
+     "u": "https://sports.yahoo.com/nba/breaking-news/article/nba-strips-bucks-of-2-first-round-picks-suspends-gm-and-fines-team-15-million-for-salary-cap-circumvention-014700910.html",
+     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "De Sousa Cintra no Camp Nou aos \"ciúmes\" de Figo: Juskowiak recorda histórias inéditas do Sporting",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/de-sousa-cintra-no-camp-nou-aos-ciumes-de-figo-juskowiak-recorda-historias-ineditas-do-sporting",
+     "t": "Raphinha e Cancelo brilham e Barcelona segue imparável",
+     "u": "https://www.abola.pt/noticias/raphinha-e-cancelo-brilham-e-barcelona-segue-imparavel-2026121921494824105",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
+     "t": "Denver Nuggets-Los Angeles Lakers, ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/denver-nuggets-los-angeles-lakers-ao-minuto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Boston Celtics respiram de alívio com Neemias Queta",
-     "u": "https://www.abola.pt/noticias/boston-celtics-respiram-de-alivio-com-neemias-queta-2026121922074583172",
+     "t": "Brilho de internacional sub-21 luso embala o novo líder da Bundesliga (resumo)",
+     "u": "https://www.abola.pt/video/brilho-de-internacional-sub-21-luso-embala-o-novo-lider-da-bundesliga-resumo-2026121916583490448",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Sakis Psarras satisfeito com a atitude do Benfica: «Lutámos cara a cara com o Sporting até ao fim»",
-     "u": "https://www.record.pt/modalidades/voleibol/detalhe/sakis-psarras-satisfeito-com-a-atitude-do-benfica-lutamos-cara-a-cara-com-o-sporting-ate-ao-fim",
+     "t": "Francisco Conceição tem vítima preferida: pesadelo da Roma é amuleto da sorte da Juventus",
+     "u": "https://www.record.pt/internacional/paises/italia/juventus/detalhe/francisco-conceicao-tem-vitima-preferida-pesadelo-da-roma-e-amuleto-da-sorte-da-juventus",
      "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Taça de Portugal: Benfica marca 16, FC Porto uma dúzia",
-     "u": "https://www.abola.pt/noticias/taca-de-portugal-benfica-marca-16-fc-porto-uma-duzia-2026121917442471444",
-     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,20 +113,20 @@
    },
    "noticias": [
     {
-     "t": "El Real Madrid se lleva una oda al baloncesto",
-     "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
-     "f": "Marca",
-     "alta": false
-    },
-    {
      "t": "Márquez: \"Yo confío y digo que sí a la Champions del Barça este año\"",
      "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265073/marquez-confio-digo-champions-barca-ano.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Horario y dónde ver por TV el Barça - Real Sociedad de LaLiga EA Sports",
-     "u": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html",
+     "t": "El Real Madrid se lleva una oda al baloncesto",
+     "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
+     "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Así queda la clasificación de LaLiga con el Barça casi campeón de invierno",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265101/asi-queda-clasificacion-laliga-barca-campeon-invierno.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -153,15 +153,15 @@
      "alta": false
     },
     {
-     "t": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-     "u": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
-     "f": "Sky Sports",
+     "t": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+     "u": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+     "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-     "u": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
-     "f": "The Guardian",
+     "t": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+     "u": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
+     "f": "Sky Sports",
      "alta": false
     },
     {
@@ -181,20 +181,26 @@
    },
    "noticias": [
     {
-     "t": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
-     "u": "https://www.infobae.com/deportes/2026/12/18/el-tenis-argentino-en-2026-10-jugadores-en-el-top-100-de-la-atp-titulos-y-una-apuesta-por-las-nuevas-generaciones/",
+     "t": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones",
+     "u": "https://www.infobae.com/deportes/2026/12/20/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-trofeo-de-campeones/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La revolucionaria idea para sumar a una 12ª escudería a la Fórmula 1 con un singular método para elegir a los pilotos: “El perdedor tiene que dejar su",
-     "u": "https://www.infobae.com/deportes/2026/12/19/la-revolucionaria-idea-para-sumar-a-una-12-escuderia-a-la-formula-1-con-un-singular-metodo-para-elegir-a-los-pilotos-el-perdedor-tiene-que-dejar-su-asiento/",
+     "t": "Tras la consagración de River Plate, quedaron definidos los 7 campeones del año en el fútbol argentino",
+     "u": "https://www.infobae.com/deportes/2026/12/20/tras-la-consagracion-de-river-plate-quedaron-definidos-los-7-campeones-del-ano-en-el-futbol-argentino/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "El golazo de Kolo Muani ante la Roma de los argentinos",
-     "u": "https://www.ole.com.ar/futbol-internacional/italia/roma-juventus-gol-kolo-muani-dybala_0_mCN2NoVKUs.html",
+     "t": "Los cantitos de River contra Boca en los festejos: \"Un minuto de silencio\" y \"cada vez nos falta menos para volvernos a ver\"",
+     "u": "https://www.ole.com.ar/river-plate/river-boca-finales-cantitos-canticos-minuto-silencio-trofeo-campeones-belgrano_0_ihVH2IRilq.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "¿Cuándo fue la última vez que una final del fútbol argentino terminó con cuatro goles de diferencia?",
+     "u": "https://www.ole.com.ar/futbol-primera/ultima-vez-final-futbol-argentino-goles-diferencia-river-belgrano-trofeo-campeones_0_jloMjtRBkf.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,8 +243,8 @@
      "alta": false
     },
     {
-     "t": "Lancé par un doublé d'Akliouche, le PSG domine largement Milizac et se qualifie pour les 16es de finale de la Coupe de France",
-     "u": "https://www.lequipe.fr/Football/Actualites/Lance-par-un-double-d-akliouche-le-psg-domine-largement-milizac-et-se-qualifie-pour-les-16es-de-finale-de-la-coupe-de-france/1752178#at_medium=RSS_feeds",
+     "t": "Des retours convaincants, mais des défauts similaires : Rayan Cherki et Bradley Barcola restent sur la sellette à Manchester City et Liverpool",
+     "u": "https://www.lequipe.fr/Football/Actualites/Des-retours-convaincants-mais-des-defauts-similaires-rayan-cherki-et-bradley-barcola-restent-sur-la-sellette-a-manchester-city-et-liverpool/1752196#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -247,30 +253,30 @@
  ],
  "destaques": [
   {
-   "t": "Inter encaminha contratação do goleiro Tadeu, do Goiás",
-   "u": "https://ge.globo.com/rs/futebol/noticia/2026/12/19/inter-encaminha-contratacao-do-goleiro-tadeu-do-goias.ghtml",
-   "f": "ge",
-   "alta": true,
+   "t": "Raphinha faz dois e Barcelona vence Real Sociedad no Camp Nou",
+   "u": "https://www.gazetaesportiva.com/times/barcelona/raphinha-faz-dois-e-barcelona-vence-real-sociedad-no-camp-nou/",
+   "f": "Gazeta Esportiva",
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "🇪🇸 10-man Barça show true perseverance in Real Sociedad victory",
-   "u": "https://sports.yahoo.com/soccer/articles/10-man-bar-show-true-220500702.html",
+   "t": "NBA drops the hammer on Bucks in Gary Trent Jr.'s salary cap circumvention case",
+   "u": "https://sports.yahoo.com/nba/articles/nba-drops-hammer-bucks-gary-015254819.html",
    "f": "Yahoo Sports",
-   "alta": false,
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "De Sousa Cintra no Camp Nou aos \"ciúmes\" de Figo: Juskowiak recorda histórias inéditas do Sporting",
-   "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/de-sousa-cintra-no-camp-nou-aos-ciumes-de-figo-juskowiak-recorda-historias-ineditas-do-sporting",
-   "f": "Record",
-   "alta": false,
+   "t": "Raphinha e Cancelo brilham e Barcelona segue imparável",
+   "u": "https://www.abola.pt/noticias/raphinha-e-cancelo-brilham-e-barcelona-segue-imparavel-2026121921494824105",
+   "f": "A Bola",
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "El Real Madrid se lleva una oda al baloncesto",
-   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
-   "f": "Marca",
+   "t": "Márquez: \"Yo confío y digo que sí a la Champions del Barça este año\"",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265073/marquez-confio-digo-champions-barca-ano.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
@@ -282,8 +288,8 @@
    "pais": "GB"
   },
   {
-   "t": "El tenis argentino en 2026: 10 jugadores en el Top 100 de la ATP, títulos y una apuesta por las nuevas generaciones",
-   "u": "https://www.infobae.com/deportes/2026/12/18/el-tenis-argentino-en-2026-10-jugadores-en-el-top-100-de-la-atp-titulos-y-una-apuesta-por-las-nuevas-generaciones/",
+   "t": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones",
+   "u": "https://www.infobae.com/deportes/2026/12/20/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-trofeo-de-campeones/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
