@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T01:59:52+00:00",
+ "atualizado": "2026-12-20T08:22:52+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
+     "t": "Ferroviária x Palmeiras: saiba onde assistir ao jogo de volta da final do Paulistão F",
+     "u": "https://www.gazetaesportiva.com/futebol-feminino/ferroviaria-x-palmeiras-saiba-onde-assistir-ao-jogo-de-volta-da-final-do-paulistao-f/",
+     "f": "Gazeta Esportiva",
+     "alta": true
+    },
+    {
      "t": "Raphinha faz dois e Barcelona vence Real Sociedad no Camp Nou",
      "u": "https://www.gazetaesportiva.com/times/barcelona/raphinha-faz-dois-e-barcelona-vence-real-sociedad-no-camp-nou/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "PSG goleia e elimina Saint-Pierre Milizac na Copa da França",
-     "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-vence-saint-pierre-milizac-copa-da-franca/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "River Plate goleia Belgrano e é campeão na Argentina com golaço de ex-Botafogo e confusão",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/19/river-plate-goleia-belgrano-e-e-campeao-na-argentina-com-golaco-de-ex-botafogo-e-confusao.ghtml",
+     "t": "Da Copa do Mundo às oscilações: como foi o 2026 dos titulares na lista de possíveis vendas do Botafogo",
+     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/20/da-copa-do-mundo-as-oscilacoes-como-foi-o-2026-dos-titulares-na-lista-de-possiveis-vendas-do-botafogo.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Vila Nova estreia na Série A contra o Flamengo; veja a tabela do Tigrão",
-     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/19/vila-nova-estreia-na-serie-a-contra-o-flamengo-veja-a-tabela-do-tigrao.ghtml",
+     "t": "Savarino, do Fluminense, é o vice-artilheiro do Maracanã em 2026, atrás de Pedro, do Flamengo; veja os gols",
+     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/20/savarino-do-fluminense-e-o-vice-artilheiro-do-maracana-em-2026-atras-de-pedro-do-flamengo-veja-os-gols.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,10 +45,16 @@
    },
    "noticias": [
     {
-     "t": "NBA drops the hammer on Bucks in Gary Trent Jr.'s salary cap circumvention case",
-     "u": "https://sports.yahoo.com/nba/articles/nba-drops-hammer-bucks-gary-015254819.html",
+     "t": "Five Things Learned: Manchester City 2-1 Hull City (Premier League)",
+     "u": "https://sports.yahoo.com/soccer/articles/five-things-learned-manchester-city-080000262.html",
      "f": "Yahoo Sports",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Raum yet to decide on RB Leipzig contract offer amid links to Juventus, Milan and Man United",
+     "u": "https://sports.yahoo.com/soccer/articles/raum-yet-decide-rb-leipzig-081000319.html",
+     "f": "Yahoo Sports",
+     "alta": false
     },
     {
      "t": "Luciano Spalletti may have saved his Juventus job with statement 3-0 win over Roma",
@@ -57,15 +63,9 @@
      "alta": false
     },
     {
-     "t": "Mikel Arteta on 'delaying' the start of his Arsenal tenure and why he 'feels great to continue' with champions",
-     "u": "https://www.cbssports.com/soccer/news/mikel-arteta-on-delaying-the-start-of-his-arsenal-tenure-and-why-he-feels-great-to-continue-with-champions/",
+     "t": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+     "u": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "NBA strips Bucks of 2 first-round picks, suspends GM and fines team $15 million for salary cap circumvention",
-     "u": "https://sports.yahoo.com/nba/breaking-news/article/nba-strips-bucks-of-2-first-round-picks-suspends-gm-and-fines-team-15-million-for-salary-cap-circumvention-014700910.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Raphinha e Cancelo brilham e Barcelona segue imparável",
-     "u": "https://www.abola.pt/noticias/raphinha-e-cancelo-brilham-e-barcelona-segue-imparavel-2026121921494824105",
+     "t": "Ex-Sporting estreia-se a marcar em Espanha (vídeo)",
+     "u": "https://www.abola.pt/noticias/ex-sporting-estreia-se-a-marcar-em-espanha-video-2026121915233948116",
      "f": "A Bola",
      "alta": true
     },
     {
-     "t": "Denver Nuggets-Los Angeles Lakers, ao minuto",
+     "t": "Los Angeles Lakers mantêm bom momento e vencem os Denver Nuggets",
      "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/denver-nuggets-los-angeles-lakers-ao-minuto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Brilho de internacional sub-21 luso embala o novo líder da Bundesliga (resumo)",
-     "u": "https://www.abola.pt/video/brilho-de-internacional-sub-21-luso-embala-o-novo-lider-da-bundesliga-resumo-2026121916583490448",
+     "t": "Mercado oficial: destino surpreendente para ex-Arsenal e Manchester City",
+     "u": "https://www.abola.pt/noticias/mercado-oficial-destino-surpreendente-para-ex-arsenal-e-manchester-city-2026121916365579314",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Francisco Conceição tem vítima preferida: pesadelo da Roma é amuleto da sorte da Juventus",
-     "u": "https://www.record.pt/internacional/paises/italia/juventus/detalhe/francisco-conceicao-tem-vitima-preferida-pesadelo-da-roma-e-amuleto-da-sorte-da-juventus",
+     "t": "Davy Gui com interessados em Inglaterra",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/alverca/detalhe/davy-gui-com-interessados-em-inglaterra",
      "f": "Record",
      "alta": false
     }
@@ -113,6 +113,12 @@
    },
    "noticias": [
     {
+     "t": "Juicio a un ex piloto de F1 por estafa millonaria: entre los afectados, el tenista Zverev y Nico Hülkenberg",
+     "u": "https://www.mundodeportivo.com/motor/f1/20261220/1004265119/juicio-ex-piloto-f1-estafa-millonaria-afectados-tenista-alexander-zverev-piloto-nico-huelkenberg.html",
+     "f": "Mundo Deportivo",
+     "alta": true
+    },
+    {
      "t": "Márquez: \"Yo confío y digo que sí a la Champions del Barça este año\"",
      "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265073/marquez-confio-digo-champions-barca-ano.html",
      "f": "Mundo Deportivo",
@@ -122,12 +128,6 @@
      "t": "El Real Madrid se lleva una oda al baloncesto",
      "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Así queda la clasificación de LaLiga con el Barça casi campeón de invierno",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265101/asi-queda-clasificacion-laliga-barca-campeon-invierno.html",
-     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
-     "u": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
+     "t": "South Africa v England: first men’s cricket Test, day four – live",
+     "u": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
-     "u": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-     "u": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
+     "t": "Ackerman impressing again as England push for victory over South Africa LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13625975/south-africa-vs-england-first-test-day-four-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-push-for-win-in-johannesburg",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-     "u": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+     "t": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+     "u": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Scorecard: South Africa vs England, first Test, Johannesburg",
+     "u": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/58574bf7-5ca2-598e-aa36-02413c99fe41",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones",
-     "u": "https://www.infobae.com/deportes/2026/12/20/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-trofeo-de-campeones/",
+     "t": "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina",
+     "u": "https://www.infobae.com/deportes/2026/12/19/racing-conquisto-el-trofeo-de-campeonas-ante-boca-por-penales-y-accedio-por-primera-vez-a-la-copa-libertadores-femenina/",
      "f": "Infobae",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Tras la consagración de River Plate, quedaron definidos los 7 campeones del año en el fútbol argentino",
-     "u": "https://www.infobae.com/deportes/2026/12/20/tras-la-consagracion-de-river-plate-quedaron-definidos-los-7-campeones-del-ano-en-el-futbol-argentino/",
+     "t": "Histórico: Deportivo Madryn venció 3-2 a Colón y jugará por primera vez en la Liga Profesional",
+     "u": "https://www.infobae.com/deportes/2026/12/19/deportivo-madryn-y-colon-se-enfrentaran-en-busca-del-segundo-ascenso-a-primera-division-hora-tv-y-formaciones/",
      "f": "Infobae",
-     "alta": false
+     "alta": true
     },
     {
      "t": "Los cantitos de River contra Boca en los festejos: \"Un minuto de silencio\" y \"cada vez nos falta menos para volvernos a ver\"",
      "u": "https://www.ole.com.ar/river-plate/river-boca-finales-cantitos-canticos-minuto-silencio-trofeo-campeones-belgrano_0_ihVH2IRilq.html",
      "f": "Olé",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "¿Cuándo fue la última vez que una final del fútbol argentino terminó con cuatro goles de diferencia?",
-     "u": "https://www.ole.com.ar/futbol-primera/ultima-vez-final-futbol-argentino-goles-diferencia-river-belgrano-trofeo-campeones_0_jloMjtRBkf.html",
+     "t": "Martínez Quarta: \"Después del partido con Boca pensé en dejar de jugar al fútbol\"",
+     "u": "https://www.ole.com.ar/river-plate/lucas-martinez-quarte-river-campeon-trofeo-campeones_0_vmzX1u6GEY.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Le Stade Français s'offre un succès épique contre Toulouse pour son retour au Stade de France",
-     "u": "https://www.lequipe.fr/Rugby/Actualites/Le-stade-francais-s-offre-un-succes-epique-contre-toulouse-pour-son-retour-au-stade-de-france/1752183#at_medium=RSS_feeds",
+     "t": "Cooper Flagg, Walker Kessler, Jamal Murray... les stats marquantes en NBA de la nuit du 19 au 20 décembre 2026",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Cooper-flagg-walker-kessler-jamal-murray-les-stats-marquantes-en-nba-de-la-nuit-du-19-au-20-decembre-2026/1752215#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Des retours convaincants, mais des défauts similaires : Rayan Cherki et Bradley Barcola restent sur la sellette à Manchester City et Liverpool",
-     "u": "https://www.lequipe.fr/Football/Actualites/Des-retours-convaincants-mais-des-defauts-similaires-rayan-cherki-et-bradley-barcola-restent-sur-la-sellette-a-manchester-city-et-liverpool/1752196#at_medium=RSS_feeds",
+     "t": "À quelle heure et sur quelle chaîne voir Arsenal-Manchester United en Premier League ?",
+     "u": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-arsenal-manchester-united-en-premier-league/1751351#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,45 +253,45 @@
  ],
  "destaques": [
   {
-   "t": "Raphinha faz dois e Barcelona vence Real Sociedad no Camp Nou",
-   "u": "https://www.gazetaesportiva.com/times/barcelona/raphinha-faz-dois-e-barcelona-vence-real-sociedad-no-camp-nou/",
+   "t": "Ferroviária x Palmeiras: saiba onde assistir ao jogo de volta da final do Paulistão F",
+   "u": "https://www.gazetaesportiva.com/futebol-feminino/ferroviaria-x-palmeiras-saiba-onde-assistir-ao-jogo-de-volta-da-final-do-paulistao-f/",
    "f": "Gazeta Esportiva",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "NBA drops the hammer on Bucks in Gary Trent Jr.'s salary cap circumvention case",
-   "u": "https://sports.yahoo.com/nba/articles/nba-drops-hammer-bucks-gary-015254819.html",
+   "t": "Five Things Learned: Manchester City 2-1 Hull City (Premier League)",
+   "u": "https://sports.yahoo.com/soccer/articles/five-things-learned-manchester-city-080000262.html",
    "f": "Yahoo Sports",
-   "alta": true,
+   "alta": false,
    "pais": "US"
   },
   {
-   "t": "Raphinha e Cancelo brilham e Barcelona segue imparável",
-   "u": "https://www.abola.pt/noticias/raphinha-e-cancelo-brilham-e-barcelona-segue-imparavel-2026121921494824105",
+   "t": "Ex-Sporting estreia-se a marcar em Espanha (vídeo)",
+   "u": "https://www.abola.pt/noticias/ex-sporting-estreia-se-a-marcar-em-espanha-video-2026121915233948116",
    "f": "A Bola",
    "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Márquez: \"Yo confío y digo que sí a la Champions del Barça este año\"",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265073/marquez-confio-digo-champions-barca-ano.html",
+   "t": "Juicio a un ex piloto de F1 por estafa millonaria: entre los afectados, el tenista Zverev y Nico Hülkenberg",
+   "u": "https://www.mundodeportivo.com/motor/f1/20261220/1004265119/juicio-ex-piloto-f1-estafa-millonaria-afectados-tenista-alexander-zverev-piloto-nico-huelkenberg.html",
    "f": "Mundo Deportivo",
-   "alta": false,
+   "alta": true,
    "pais": "ES"
   },
   {
-   "t": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
-   "u": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
+   "t": "South Africa v England: first men’s cricket Test, day four – live",
+   "u": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones",
-   "u": "https://www.infobae.com/deportes/2026/12/20/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-trofeo-de-campeones/",
+   "t": "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina",
+   "u": "https://www.infobae.com/deportes/2026/12/19/racing-conquisto-el-trofeo-de-campeonas-ante-boca-por-penales-y-accedio-por-primera-vez-a-la-copa-libertadores-femenina/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -302,10 +302,10 @@
    "pais": "IT"
   },
   {
-   "t": "Le Stade Français s'offre un succès épique contre Toulouse pour son retour au Stade de France",
-   "u": "https://www.lequipe.fr/Rugby/Actualites/Le-stade-francais-s-offre-un-succes-epique-contre-toulouse-pour-son-retour-au-stade-de-france/1752183#at_medium=RSS_feeds",
+   "t": "Cooper Flagg, Walker Kessler, Jamal Murray... les stats marquantes en NBA de la nuit du 19 au 20 décembre 2026",
+   "u": "https://www.lequipe.fr/Basket/Actualites/Cooper-flagg-walker-kessler-jamal-murray-les-stats-marquantes-en-nba-de-la-nuit-du-19-au-20-decembre-2026/1752215#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": false,
+   "alta": true,
    "pais": "FR"
   }
  ],
