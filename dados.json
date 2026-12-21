@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T15:45:55+00:00",
+ "atualizado": "2026-12-21T23:06:33+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,8 +11,20 @@
    },
    "noticias": [
     {
-     "t": "Do Grupo City ao Bahia: quem é Cadu Santoro, acertado para assumir o futebol do Atlético-MG",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/21/do-grupo-city-ao-bahia-quem-e-cadu-santoro-acertado-para-assumir-o-futebol-do-atletico-mg.ghtml",
+     "t": "Inter de Milão x Lazio: veja as prováveis escalações e onde assistir ao jogo pela Supercopa da Itália",
+     "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/inter-de-milao-x-lazio-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-supercopa-da-italia/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Termina audiência de recurso do Manchester City após condenação na Premier League; veja próximos passos",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/21/termina-audiencia-de-recurso-do-manchester-city-apos-condenacao-da-premier-league-veja-proximo-passo.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Aston Villa vence o Chelsea com dois gols de Alysson, ex-Grêmio",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/21-12-2026/Chelsea-Astonvilla.ghtml",
      "f": "ge",
      "alta": false
     },
@@ -20,18 +32,6 @@
      "t": "Tigres, do México, anuncia Tiago Nunes como novo técnico",
      "u": "https://www.gazetaesportiva.com/futebol/mercado/tigres-mexico-tiago-nunes-tecnico/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Real Madrid bate La Coruña com dois gols de Mbappé e segue na caça ao Barcelona",
-     "u": "https://www.gazetaesportiva.com/campeonatos/laliga/real-madrid-vence-la-coruna-com-dois-gols-de-mbappe-e-pressiona-barcelona/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Grêmio negocia troca com o Flamengo por Luiz Araújo; saiba",
-     "u": "https://ge.globo.com/rs/futebol/noticia/2026/12/21/gremio-avanca-em-troca-com-o-flamengo-por-luiz-araujo-saiba.ghtml",
-     "f": "ge",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots-Chiefs, Monday Night Football",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-chiefs-monday-night-football/",
+     "t": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
+     "u": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Patriots vs. Chiefs odds, NFL Week 15 picks, player props: Expert's best bets for Monday Night Football",
-     "u": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-odds-nfl-week-15-picks-player-props-experts-best-bets-for-monday-night-football/",
+     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Patriots vs. Chiefs Monday Night Football NFL Week 15",
+     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-nfl-week-15/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "3 players rising up NBA draft boards after Week 7 in college basketball",
-     "u": "https://sports.yahoo.com/mens-college-basketball/articles/3-players-rising-nba-draft-153000502.html",
+     "t": "Boston College men’s hockey team suspended following hazing investigation",
+     "u": "https://sports.yahoo.com/college-sports/articles/boston-college-men-hockey-team-200129356.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "And the new team that is mentioned and until now was not part of the NBA plans is Zalgiris Kaunas in Lithuania.",
-     "u": "https://sports.yahoo.com/nba/articles/team-mentioned-until-now-not-153629165.html",
+     "t": "Iowa basketball vs. Alabama: Live score updates, highlights",
+     "u": "https://sports.yahoo.com/mens-college-basketball/articles/iowa-basketball-vs-alabama-live-225244281.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
+     "t": "Benfica District: clube espera decisão da Câmara Municipal de Lisboa",
+     "u": "https://www.abola.pt/noticias/benfica-district-clube-espera-decisao-da-camara-municipal-de-lisboa-2026122117233896657",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
      "t": "Taça de Portugal: FC Porto, Benfica e Sporting já conhecem adversários",
      "u": "https://www.abola.pt/noticias/taca-de-portugal-fc-porto-benfica-e-sporting-ja-conhecem-adversarios-2026122115141063432",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Paulo Fonseca: «É mais difícil ser árbitro em Portugal do que em França ou Itália»",
-     "u": "https://www.abola.pt/noticias/paulo-fonseca-e-mais-dificil-ser-arbitro-em-portugal-do-que-em-franca-ou-italia-2026122112224744110",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Ainda se lembra? O momento em que Nuno Santos eliminou o Arsenal",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/ainda-se-lembra-o-momento-em-que-nuno-santos-eliminou-o-arsenal",
+     "t": "O 'míssil' de Pablo Rosario que deu a vitória ao FC Porto em Famalicão",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/o-missil-de-pablo-rosario-que-deu-a-vitoria-ao-fc-porto-em-famalicao",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Sporting anuncia fim da carreira de Nuno Santos aos 31 anos",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/sporting-anuncia-fim-da-carreira-de-nuno-santos-aos-31-anos",
+     "t": "Aranda chegou assim ao hat-trick frente ao FC Porto e empatou para o Famalicão",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/aranda-chegou-assim-ao-hat-trick-frente-ao-fc-porto-e-empatou-para-o-famalicao",
      "f": "Record",
      "alta": false
     }
@@ -119,21 +119,21 @@
      "alta": false
     },
     {
+     "t": "Ya hay horario para el Sporting-Barça de Copa",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265775/hay-horario-sporting-barca-copa-rey.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "Raphinha lidera el cierre del año, Balde interesa en Italia y pendientes de Joan Garcia",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265712/raphinha-lidera-cierre-ano-balde-interesa-italia-pendientes-joan-garcia.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Aldama supera a LeBron y Cooper Flagg en el mejor partido de un español esta temporada en la NBA",
      "u": "https://www.marca.com/baloncesto/nba/2026/12/18/aldama-supera-lebron-cooper-flagg-mejor-partido-espanol-temporada-nba.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "El 1X1 del Real Madrid ante el Deportivo",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265364/1x1-real-madrid-deportivo.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Apelación anula la multa al Barça por el caso Julián Álvarez",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265534/apelacion-anula-multa-barca-caso-julian-alvarez.html",
-     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,20 +147,20 @@
    },
    "noticias": [
     {
-     "t": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-     "u": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+     "t": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
+     "u": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "South Africa show a resilience that would not be needed if they started better | Daniel Gallan",
-     "u": "https://www.theguardian.com/sport/2026/dec/20/south-africa-england-first-test-day-four-wanderers-cricket",
+     "t": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+     "u": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
-     "u": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+     "t": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
+     "u": "https://www.skysports.com/boxing/news/12040/13626542/edgar-berlanga-will-fight-northern-irelands-unbeaten-connor-coyle-on-january-29-in-las-vegas-live-on-sky-sports",
      "f": "Sky Sports",
      "alta": false
     },
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "La contundente frase de Pochettino tras la derrota del Manchester United con el Arsenal que dejó último a su equipo en la Premier League",
-     "u": "https://www.infobae.com/deportes/2026/12/20/la-contundente-frase-de-pochettino-tras-la-derrota-del-manchester-united-con-el-arsenal-que-dejo-ultimo-a-su-equipo-en-la-premier-league/",
+     "t": "En uno de los partidos con más goles en la historia de los Mundiales, Inglaterra venció 6-4 a Francia y se quedó con el tercer puesto",
+     "u": "https://www.infobae.com/deportes/2026/07/18/francia-vs-inglaterra-en-vivo-por-el-tercer-puesto-del-mundial-2026-hora-tv-y-todo-lo-que-que-saber/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Confirmado: el título oficial que negocian AFA y AUF para crear una nueva copa internacional entre Boca y Nacional",
-     "u": "https://www.ole.com.ar/boca-juniors/confirmado-titulo-oficial-negocian-afa-auf-reciclar-copa-internacional-boca-nacional_0_if17v7y44I.html",
+     "t": "El Diablito Echeverri volvió a convertir y el Benfica goleó en la liga portuguesa",
+     "u": "https://www.ole.com.ar/futbol-internacional/benfica-echeverri-gol-rio-ave_0_0M42UY66jO.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Autos con cámaras a 300 km/h y Fangio como actor: la historia de Grand Prix, la película de F1 más grande de todos los tiempos",
-     "u": "https://www.infobae.com/historia/2026/12/21/autos-con-camaras-a-300-kmh-y-fangio-como-actor-la-historia-de-grand-prix-la-pelicula-de-f1-mas-grande-de-todos-los-tiempos/",
+     "t": "Así fueron los 6 minutos de furia en los que Argentina anotó dos goles y revirtió una semifinal histórica ante Inglaterra en el Mundial",
+     "u": "https://www.infobae.com/deportes/2026/07/15/asi-fueron-los-6-minutos-de-furia-en-los-que-argentina-anoto-dos-goles-y-revirtio-una-semifinal-historica-ante-inglaterra-en-el-mundial/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "\"Una semana en paz\": el mensaje de Vinícius tras su polémico cierre de año en el Real Madrid",
-     "u": "https://www.ole.com.ar/futbol-internacional/espana/una-semana-paz-mensaje-vinicius-tras-polemico-cierre-ano-real-madrid_0_f0rzcoV5o2.html",
+     "t": "El método Ascacibar que puede repetirse entre Boca y Estudiantes en la operación por Tiago Palacios",
+     "u": "https://www.ole.com.ar/boca-juniors/buena-noticia-boca-interes-tiago-palacios-formula-ascacibar_0_cee7lwRVjt.html",
      "f": "Olé",
      "alta": false
     }
@@ -231,24 +231,24 @@
  ],
  "destaques": [
   {
-   "t": "Do Grupo City ao Bahia: quem é Cadu Santoro, acertado para assumir o futebol do Atlético-MG",
-   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/21/do-grupo-city-ao-bahia-quem-e-cadu-santoro-acertado-para-assumir-o-futebol-do-atletico-mg.ghtml",
-   "f": "ge",
+   "t": "Inter de Milão x Lazio: veja as prováveis escalações e onde assistir ao jogo pela Supercopa da Itália",
+   "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/inter-de-milao-x-lazio-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-pela-supercopa-da-italia/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots-Chiefs, Monday Night Football",
-   "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-chiefs-monday-night-football/",
+   "t": "Supercoppa Italiana preview: Lazio favored despite Inter's dominance in Italy",
+   "u": "https://www.cbssports.com/soccer/news/supercoppa-italiana-preview-lazio-favored-despite-inters-dominance-in-italy/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Taça de Portugal: FC Porto, Benfica e Sporting já conhecem adversários",
-   "u": "https://www.abola.pt/noticias/taca-de-portugal-fc-porto-benfica-e-sporting-ja-conhecem-adversarios-2026122115141063432",
+   "t": "Benfica District: clube espera decisão da Câmara Municipal de Lisboa",
+   "u": "https://www.abola.pt/noticias/benfica-district-clube-espera-decisao-da-camara-municipal-de-lisboa-2026122117233896657",
    "f": "A Bola",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
@@ -259,15 +259,15 @@
    "pais": "ES"
   },
   {
-   "t": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-   "u": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+   "t": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
+   "u": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "La contundente frase de Pochettino tras la derrota del Manchester United con el Arsenal que dejó último a su equipo en la Premier League",
-   "u": "https://www.infobae.com/deportes/2026/12/20/la-contundente-frase-de-pochettino-tras-la-derrota-del-manchester-united-con-el-arsenal-que-dejo-ultimo-a-su-equipo-en-la-premier-league/",
+   "t": "En uno de los partidos con más goles en la historia de los Mundiales, Inglaterra venció 6-4 a Francia y se quedó con el tercer puesto",
+   "u": "https://www.infobae.com/deportes/2026/07/18/francia-vs-inglaterra-en-vivo-por-el-tercer-puesto-del-mundial-2026-hora-tv-y-todo-lo-que-que-saber/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
