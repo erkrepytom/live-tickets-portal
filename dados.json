@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:41:35+00:00",
+ "atualizado": "2026-12-21T05:53:36+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,21 +11,9 @@
    },
    "noticias": [
     {
-     "t": "River-PI atualiza agenda de amistosos e vai encarar Piauí e Atlético-PI na pré-temporada",
-     "u": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/20/river-pi-atualiza-agenda-de-amistosos-apos-cancelamento-de-jogo-contra-o-fluminense-pi-sub-20.ghtml",
-     "f": "ge",
-     "alta": true
-    },
-    {
      "t": "Real Madrid bate La Coruña com dois gols de Mbappé e segue na caça ao Barcelona",
      "u": "https://www.gazetaesportiva.com/campeonatos/laliga/real-madrid-vence-la-coruna-com-dois-gols-de-mbappe-e-pressiona-barcelona/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Arsenal vence o clássico e afunda o Manchester United na Premier League",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/20-12-2026/Arsenal-Manchesterunited.ghtml",
-     "f": "ge",
      "alta": false
     },
     {
@@ -45,27 +33,27 @@
    },
    "noticias": [
     {
+     "t": "A revolution in Republic of Ireland's women's soccer: 'The support is enough to make you cry'",
+     "u": "https://sports.yahoo.com/womens-college-basketball/articles/revolution-republic-irelands-womens-soccer-053106061.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
      "t": "Arsenal vs. Manchester United: Gunners send Red Devils to bottom of Premier League table with tense 3-2 win",
      "u": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Napoli owner Aurelio De Laurentiis calls TV show to confirm Massimiliano Allegri's job status",
-     "u": "https://www.cbssports.com/soccer/news/napoli-owner-aurelio-de-laurentiis-calls-tv-show-massimiliano-allegris-job-status/",
+     "t": "Atletico Madrid end three-game La Liga winless run at Celta Vigo as Diego Simeone demands more heading into 2027",
+     "u": "https://sports.yahoo.com/soccer/articles/atletico-madrid-end-three-game-053003545.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Vikings-Lions, Sunday Night Football, NFL betting",
+     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-vikings-lions-sunday-night-football-nfl-betting/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Iowa women's basketball vs NIU live score, highlights, streaming info",
-     "u": "https://sports.yahoo.com/womens-college-basketball/articles/iowa-womens-basketball-vs-niu-232915077.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Nemo Washington, Delaware State add Super Bowl Champion to coaching staff",
-     "u": "https://sports.yahoo.com/college-football/articles/nemo-washington-delaware-state-add-232539988.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +67,27 @@
    },
    "noticias": [
     {
-     "t": "Real Madrid vence em casa do Deportivo com 'show' de Mbappé",
-     "u": "https://www.record.pt/internacional/paises/espanha/detalhe/20261220-122214-deportivo-real-madrid-em-direto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Benfica ganha em Ferreira do Zêzere e mantém perseguição ao líder Sporting",
-     "u": "https://www.record.pt/futebol/futsal/detalhe/benfica-ganha-em-ferreira-do-zezere-e-mantem-perseguicao-ao-lider-sporting",
-     "f": "Record",
-     "alta": false
-    },
-    {
      "t": "Arsenal demorou apenas sete minutos a marcar ao Manchester United",
      "u": "https://www.abola.pt/video/arsenal-demorou-apenas-sete-minutos-a-marcar-ao-manchester-united-2026122018101833590",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "NHL: campeão da Stanley Cup morre em acidente aos 43 anos",
-     "u": "https://www.abola.pt/noticias/nhl-campeao-da-stanley-cup-morre-em-acidente-aos-43-anos-2026122016342788686",
+     "t": "Benfica vence dérbi frente ao Sporting com 3.º quarto demolidor",
+     "u": "https://www.abola.pt/noticias/benfica-vence-derbi-frente-ao-sporting-com-3o-quarto-demolidor-2026122018575738729",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Pouco mudou num ano no onze do FC Porto",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/pouco-mudou-num-ano-no-onze-do-fc-porto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "FC Porto com quatro saídas de grande exigência nos próximos cinco jogos",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/fc-porto-com-quatro-saidas-de-grande-exigencia-nos-proximos-cinco-jogos",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -153,8 +141,8 @@
      "alta": false
     },
     {
-     "t": "South Africa show a resilience that would not be needed if they started better | Daniel Gallan",
-     "u": "https://www.theguardian.com/sport/2026/dec/20/south-africa-england-first-test-day-four-wanderers-cricket",
+     "t": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+     "u": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
      "f": "The Guardian",
      "alta": false
     },
@@ -193,14 +181,8 @@
      "alta": false
     },
     {
-     "t": "Del \"quiero la Libertadores\" al gesto particular de Paredes: así fue el regreso de Carlos Bianchi a La Bombonera",
-     "u": "https://www.ole.com.ar/boca-juniors/carlos-bianchi-retorno-despedida-carlos-tevez-bombonera-canticos_0_TYowGiq4wt.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "La resurrección de Arsenal: le ganó a Camioneros por penales y volvió a la Primera Nacional",
-     "u": "https://www.ole.com.ar/futbol-ascenso/primera-b/arsenal-camioneros-primeranacional-primerab_0_lE7kLvHlRj.html",
+     "t": "Lisa, el padre del ascenso de Arsenal: \"El orgullo y las ganas de ganar nos identificaron\"",
+     "u": "https://www.ole.com.ar/futbol-ascenso/b-nacional/fabianlisa-arsenal-primeranacional-ascenso_0_byFUKZ8P0R.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +219,14 @@
    },
    "noticias": [
     {
-     "t": "Record de buts, huit surprises et la Ligue 1 au rendez-vous : les chiffres des 32es de finale de Coupe de France",
-     "u": "https://www.lequipe.fr/Football/Actualites/Record-de-buts-huit-surprises-et-la-ligue-1-au-rendez-vous-les-chiffres-des-32es-de-finale-de-coupe-de-france/1752399#at_medium=RSS_feeds",
+     "t": "Gonçalo Ramos à l'arrêt à l'AC Milan : les premiers mois ratés du plus gros transfert du club",
+     "u": "https://www.lequipe.fr/Football/Article/Goncalo-ramos-a-l-arret-a-l-ac-milan-les-premiers-mois-rates-du-plus-gros-transfert-du-club/1752357#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "« Il n'y a que de la joie, ça va être une belle fête pour tout le club » : le bonheur de défier une équipe de Ligue 1 en Coupe de France pour les amat",
-     "u": "https://www.lequipe.fr/Football/Actualites/-il-n-y-a-que-de-la-joie-ca-va-etre-une-belle-fete-pour-tout-le-club-le-bonheur-de-defier-une-equipe-de-ligue-1-en-coupe-de-france-pour-les-amateurs/1752393#at_medium=RSS_feeds",
+     "t": "« Un grand attaquant ne prend pas de jour off » : en Coupe de France comme en Ligue 1, Estéban Lepaul et Amine Gouiri empilent les buts avec Rennes et",
+     "u": "https://www.lequipe.fr/Football/Article/-un-grand-attaquant-ne-prend-pas-de-jour-off-en-coupe-de-france-comme-en-ligue-1-esteban-lepaul-et-amine-gouiri-empilent-les-buts-avec-rennes-et-l-om/1752338#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,23 +235,23 @@
  ],
  "destaques": [
   {
-   "t": "River-PI atualiza agenda de amistosos e vai encarar Piauí e Atlético-PI na pré-temporada",
-   "u": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/20/river-pi-atualiza-agenda-de-amistosos-apos-cancelamento-de-jogo-contra-o-fluminense-pi-sub-20.ghtml",
-   "f": "ge",
-   "alta": true,
+   "t": "Real Madrid bate La Coruña com dois gols de Mbappé e segue na caça ao Barcelona",
+   "u": "https://www.gazetaesportiva.com/campeonatos/laliga/real-madrid-vence-la-coruna-com-dois-gols-de-mbappe-e-pressiona-barcelona/",
+   "f": "Gazeta Esportiva",
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Arsenal vs. Manchester United: Gunners send Red Devils to bottom of Premier League table with tense 3-2 win",
-   "u": "https://www.cbssports.com/soccer/news/arsenal-vs-manchester-united-gunners-red-devils-bottom-premier-league-table-3-2-win/",
-   "f": "CBS Sports",
+   "t": "A revolution in Republic of Ireland's women's soccer: 'The support is enough to make you cry'",
+   "u": "https://sports.yahoo.com/womens-college-basketball/articles/revolution-republic-irelands-womens-soccer-053106061.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Real Madrid vence em casa do Deportivo com 'show' de Mbappé",
-   "u": "https://www.record.pt/internacional/paises/espanha/detalhe/20261220-122214-deportivo-real-madrid-em-direto",
-   "f": "Record",
+   "t": "Arsenal demorou apenas sete minutos a marcar ao Manchester United",
+   "u": "https://www.abola.pt/video/arsenal-demorou-apenas-sete-minutos-a-marcar-ao-manchester-united-2026122018101833590",
+   "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
@@ -302,8 +284,8 @@
    "pais": "IT"
   },
   {
-   "t": "Record de buts, huit surprises et la Ligue 1 au rendez-vous : les chiffres des 32es de finale de Coupe de France",
-   "u": "https://www.lequipe.fr/Football/Actualites/Record-de-buts-huit-surprises-et-la-ligue-1-au-rendez-vous-les-chiffres-des-32es-de-finale-de-coupe-de-france/1752399#at_medium=RSS_feeds",
+   "t": "Gonçalo Ramos à l'arrêt à l'AC Milan : les premiers mois ratés du plus gros transfert du club",
+   "u": "https://www.lequipe.fr/Football/Article/Goncalo-ramos-a-l-arret-a-l-ac-milan-les-premiers-mois-rates-du-plus-gros-transfert-du-club/1752357#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
