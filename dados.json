@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T03:58:35+00:00",
+ "atualizado": "2026-12-22T11:46:12+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -17,21 +17,21 @@
      "alta": false
     },
     {
-     "t": "Corinthians edita foto de Medina e tira escudo do Atlético-MG; surfista reage: \"Agora sim\"",
-     "u": "https://ge.globo.com/surfe/wsl/noticia/2026/12/21/corinthians-edita-foto-de-medina-e-tira-escudo-do-atletico-mg-surfista-reage-agora-sim.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Resumo da Central: Grêmio quer Everton Ribeiro, Vasco mira ex-Fla e São Paulo negocia com Lucas",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/21/resumo-da-central-gremio-quer-everton-ribeiro-vasco-mira-ex-fla-e-sao-paulo-negocia-com-lucas.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Tigres, do México, anuncia Tiago Nunes como novo técnico",
-     "u": "https://www.gazetaesportiva.com/futebol/mercado/tigres-mexico-tiago-nunes-tecnico/",
+     "t": "Juventus Roca conquista título brasileiro masculino de futebol 7 society; TeleAtlas leva título feminino",
+     "u": "https://www.gazetaesportiva.com/mais-esportes/juventus-roca-conquista-titulo-brasileiro-masculino-de-futebol-7-society-teleatlas-leva-titulo-feminino/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Confira os jogos do Athletic na Copa São Paulo de Futebol Júnior em 2027",
+     "u": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/22/confira-os-jogos-do-athletic-na-copa-sao-paulo-de-futebol-junior-em-2027.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Como o Atlético-MG acumulou frustrações com a função de 9 na temporada",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/como-o-atletico-mg-acumulou-frustracoes-com-a-funcao-de-9-na-temporada.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -45,6 +45,18 @@
    },
    "noticias": [
     {
+     "t": "Four Lazio Keys to Victory in Italian Super Cup: Exploit Vulnerable Inter Milan Backline & More",
+     "u": "https://sports.yahoo.com/soccer/articles/four-lazio-keys-victory-italian-113200943.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "\"They are within our reach\" – Klopp confident Germany can close gap on Spain, France and England",
+     "u": "https://sports.yahoo.com/soccer/articles/within-reach-klopp-confident-germany-113300796.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
      "t": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football",
      "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-vs-chiefs-monday-night-football/",
      "f": "CBS Sports",
@@ -54,18 +66,6 @@
      "t": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Patriots vs. Chiefs NFL Week 15 Monday Night Football",
      "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-patriots-vs-chiefs-nfl-week-15-monday-night-football/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Red Bulls and Red Cards: 2026 Ends With Dortmund Dropping Out of First",
-     "u": "https://sports.yahoo.com/soccer/articles/red-bulls-red-cards-2026-034222492.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Peyton Manning breaks down baseball’s influence on Patrick Mahomes’ success",
-     "u": "https://sports.yahoo.com/nfl/articles/peyton-manning-breaks-down-baseball-033830962.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "FC Porto: a razão para Martim Fernandes falhar o jogo em Famalicão",
-     "u": "https://www.abola.pt/noticias/fc-porto-a-razao-para-martim-fernandes-falhar-o-jogo-em-famalicao-2026122120252334181",
-     "f": "A Bola",
+     "t": "Fernando Mendes: «Saí do Sporting para o Benfica e estive 15 dias em Lagos, escondidinho»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/fernando-mendes-sai-do-sporting-para-o-benfica-e-estive-15-dias-em-lagos-escondidinho",
+     "f": "Record",
      "alta": true
     },
     {
-     "t": "Cleveland Cavaliers-New York Knicks, ao minuto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/cleveland-cavaliers-new-york-knicks-ao-minuto",
+     "t": "Milan não desiste de Endrick e o foco da próxima abordagem é Florentino Pérez",
+     "u": "https://www.record.pt/internacional/paises/italia/ac-milan/detalhe/milan-nao-desiste-de-endrick-e-o-foco-da-proxima-abordagem-e-florentino-perez",
      "f": "Record",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "«É uma pena Nuno Santos acabar a carreira sem ser internacional A»",
-     "u": "https://www.abola.pt/video/e-uma-pena-nuno-santos-acabar-a-carreira-sem-ser-internacional-a-2026122118274584645",
+     "t": "Vítor Matos prepara revolução no Estrasburgo e ex-Sporting de volta ao Chelsea",
+     "u": "https://www.abola.pt/noticias/vitor-matos-prepara-revolucao-no-estrasburgo-e-ex-sporting-de-volta-ao-chelsea-2026122210355006099",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "O interrogatório do Famalicão-FC Porto: coisas estranhas abalam a defesa",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/o-interrogatorio-do-famalicao-fc-porto-coisas-estranhas-abalam-a-defesa",
-     "f": "Record",
+     "t": "Internacional espanhol criticado por dar caviar à filha de 22 meses",
+     "u": "https://www.abola.pt/noticias/marcos-llorente-internacional-espanhol-criticado-por-dar-caviar-a-filha-de-22-meses-2026122209541367241",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,27 +113,27 @@
    },
    "noticias": [
     {
+     "t": "El Barça ya se ha movido para blindar a otras tres de sus joyas del Mundial Sub-17",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265814/barca-blindara-tres-joyas-mundial-sub-17.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "El Real Madrid se lleva una oda al baloncesto",
      "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "Ya hay horario para el Sporting-Barça de Copa",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265775/hay-horario-sporting-barca-copa-rey.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Raphinha lidera el cierre del año, Balde interesa en Italia y pendientes de Joan Garcia",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265712/raphinha-lidera-cierre-ano-balde-interesa-italia-pendientes-joan-garcia.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "Aldama supera a LeBron y Cooper Flagg en el mejor partido de un español esta temporada en la NBA",
      "u": "https://www.marca.com/baloncesto/nba/2026/12/18/aldama-supera-lebron-cooper-flagg-mejor-partido-espanol-temporada-nba.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Patri: \"El Barça es el club de mi vida\"",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265774/patri-barca-club-mi-vida.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
+     "t": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing",
+     "u": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
      "t": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
      "u": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "England assistant Barry on Ipswich job shortlist",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+     "t": "Rooney to star in new BBC football quiz show",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
-     "u": "https://www.skysports.com/boxing/news/12040/13626542/edgar-berlanga-will-fight-northern-irelands-unbeaten-connor-coyle-on-january-29-in-las-vegas-live-on-sky-sports",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "Stick or twist? The selection headaches facing England for second Test",
-     "u": "https://www.skysports.com/cricket/news/12040/13626484/england-selection-dilemma-with-jamie-smith-available-for-second-test-against-south-africa-analysed-by-michael-atherton-and-james-anderson",
-     "f": "Sky Sports",
+     "t": "With Smith set to return, what are England's options?",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
-     "u": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
-     "f": "Infobae",
-     "alta": true
-    },
-    {
      "t": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
      "u": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Inter Miami y Messi conocen rival y el camino en la Concachampions 2027, uno de los pocos torneos que Leo no pudo ganar",
-     "u": "https://www.ole.com.ar/messi/cuadro-concachampions-2027-inter-miami-messi-rival-camino-cartagines_0_XVdRBKD6Sn.html",
+     "t": "En uno de los partidos con más goles en la historia de los Mundiales, Inglaterra venció 6-4 a Francia y se quedó con el tercer puesto",
+     "u": "https://www.infobae.com/deportes/2026/07/18/francia-vs-inglaterra-en-vivo-por-el-tercer-puesto-del-mundial-2026-hora-tv-y-todo-lo-que-que-saber/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Seguí EN VIVO los sorteos de la Liga Profesional y de la Copa Argentina: horario, cómo ver y fixture",
+     "u": "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-vivo-dia-hora-tv-ver-fixture-cronograma-2027_0_n5DPYJxUqT.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Tapia recibió un reconocimiento en los Premios Olimpia y dejó un mensaje anti grieta para el fútbol argentino",
-     "u": "https://www.ole.com.ar/fuera-de-juego/tapia-premio-olimpia-distincion_0_3M4ObdjO2U.html",
+     "t": "Inter Miami y Messi conocen rival y el camino en la Concachampions 2027, uno de los pocos torneos que Leo no pudo ganar",
+     "u": "https://www.ole.com.ar/messi/cuadro-concachampions-2027-inter-miami-messi-rival-camino-cartagines_0_XVdRBKD6Sn.html",
      "f": "Olé",
      "alta": false
     }
@@ -227,6 +227,28 @@
      "alta": false
     }
    ]
+  },
+  {
+   "pais": "FR",
+   "nome": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia"
+   },
+   "noticias": [
+    {
+     "t": "La finale entre la France et l'Allemagne a été la plus regardée de l'histoire pour un Euro de handball féminin",
+     "u": "https://www.lequipe.fr/Medias/Actualites/La-finale-entre-la-france-et-l-allemagne-a-ete-la-plus-regardee-de-l-histoire-pour-un-euro-de-handball-feminin/1752670#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    },
+    {
+     "t": "Killian Hayes raconte ses six ans en NBA : « Quand on a commencé à me descendre un peu, ça m'a touché »",
+     "u": "https://www.lequipe.fr/Basket/Article/Killian-hayes-raconte-ses-six-ans-en-nba-quand-on-a-commence-a-me-descendre-un-peu-ca-m-a-touche/1752610#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    }
+   ]
   }
  ],
  "destaques": [
@@ -238,38 +260,38 @@
    "pais": "BR"
   },
   {
-   "t": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football",
-   "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-vs-chiefs-monday-night-football/",
-   "f": "CBS Sports",
+   "t": "Four Lazio Keys to Victory in Italian Super Cup: Exploit Vulnerable Inter Milan Backline & More",
+   "u": "https://sports.yahoo.com/soccer/articles/four-lazio-keys-victory-italian-113200943.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "FC Porto: a razão para Martim Fernandes falhar o jogo em Famalicão",
-   "u": "https://www.abola.pt/noticias/fc-porto-a-razao-para-martim-fernandes-falhar-o-jogo-em-famalicao-2026122120252334181",
-   "f": "A Bola",
+   "t": "Fernando Mendes: «Saí do Sporting para o Benfica e estive 15 dias em Lagos, escondidinho»",
+   "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/fernando-mendes-sai-do-sporting-para-o-benfica-e-estive-15-dias-em-lagos-escondidinho",
+   "f": "Record",
    "alta": true,
    "pais": "PT"
   },
   {
-   "t": "El Real Madrid se lleva una oda al baloncesto",
-   "u": "https://www.marca.com/baloncesto/euroliga/2026/12/17/real-madrid-lleva-oda-baloncesto.html",
-   "f": "Marca",
+   "t": "El Barça ya se ha movido para blindar a otras tres de sus joyas del Mundial Sub-17",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265814/barca-blindara-tres-joyas-mundial-sub-17.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
-   "u": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+   "t": "‘People ask me, do I play basketball?’ South Africa’s Marco Jansen on his towering presence and tough upbringing",
+   "u": "https://www.theguardian.com/sport/2026/dec/22/south-africa-marco-jansen-cricket-england-test-series",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
-   "u": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
+   "t": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+   "u": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
    "f": "Infobae",
-   "alta": true,
+   "alta": false,
    "pais": "AR"
   },
   {
@@ -278,6 +300,13 @@
    "f": "La Gazzetta dello Sport",
    "alta": false,
    "pais": "IT"
+  },
+  {
+   "t": "La finale entre la France et l'Allemagne a été la plus regardée de l'histoire pour un Euro de handball féminin",
+   "u": "https://www.lequipe.fr/Medias/Actualites/La-finale-entre-la-france-et-l-allemagne-a-ete-la-plus-regardee-de-l-histoire-pour-un-euro-de-handball-feminin/1752670#at_medium=RSS_feeds",
+   "f": "L'Équipe",
+   "alta": false,
+   "pais": "FR"
   }
  ],
  "jogos": []
