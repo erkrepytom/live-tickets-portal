@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T00:34:42+00:00",
+ "atualizado": "2026-12-23T07:22:29+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,21 +11,9 @@
    },
    "noticias": [
     {
-     "t": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália pela sexta vez",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/lazio-vence-a-inter-de-milao-e-conquista-a-supercopa-da-italia-pela-sexta-vez.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Isaksen brilha, Lazio bate a Inter de Milão e é hexa da Supercopa da Itália",
-     "u": "https://www.espn.com.br/futebol/artigo/_/id/17669367/isaksen-brilha-lazio-bate-inter-milao-hexa-supercopa-italia",
-     "f": "ESPN Brasil",
-     "alta": false
-    },
-    {
-     "t": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-     "u": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-     "f": "ESPN Brasil",
+     "t": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália",
+     "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-vence-inter-milao-titulo-supercopa-italia/",
+     "f": "Gazeta Esportiva",
      "alta": false
     },
     {
@@ -45,27 +33,27 @@
    },
    "noticias": [
     {
-     "t": "Pistons vs. Thunder prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
-     "u": "https://www.cbssports.com/betting/news/pistons-thunder-prediction-odds-start-time-2026-nba-picks-best-bets-tuesday-december-22/",
+     "t": "Isaksen double helps Lazio stun Inter Milan 2-1 to win the Italian Super Cup",
+     "u": "https://sports.yahoo.com/soccer/articles/isaksen-double-helps-lazio-stun-070000199.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
+     "u": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NBA owners unanimously approve Las Vegas expansion team",
-     "u": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-     "f": "ESPN",
+     "t": "NBA approves new franchise in Las Vegas worth a reported $13bn",
+     "u": "https://sports.yahoo.com/nba/articles/nba-approves-franchise-las-vegas-235225797.html",
+     "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Pistons vs. Thunder picks, odds, best bets, prediction, start time: 2026 NBA betting preview for Dec. 22",
-     "u": "https://www.cbssports.com/betting/news/pistons-vs-thunder-picks-odds-best-bets-prediction-start-time-2026-nba-betting-preview-for-dec-22/",
+     "t": "Mavericks vs. Warriors prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
+     "u": "https://www.cbssports.com/betting/news/mavericks-warriors-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-22/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "How fantasy baseball leagues should handle the MLB lockout",
-     "u": "https://www.espn.com/fantasy/baseball/story/_/id/49973103/fantasy-baseball-prepare-mlb-lockout-2027-league-manager",
-     "f": "ESPN MLB",
      "alta": false
     }
    ]
@@ -79,15 +67,27 @@
    },
    "noticias": [
     {
-     "t": "Mercado: Real Madrid fecha a porta à saída de ex-FC Porto e trava Manchester United",
-     "u": "https://www.abola.pt/noticias/mercado-real-madrid-fecha-a-porta-a-saida-de-ex-fc-porto-e-trava-manchester-united-2026122218104400126",
+     "t": "Paulo Fonseca: «É mais difícil ser árbitro em Portugal do que em França ou Itália»",
+     "u": "https://www.abola.pt/noticias/paulo-fonseca-e-mais-dificil-ser-arbitro-em-portugal-do-que-em-franca-ou-italia-2026122112224744110",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Benfica: há dores de cabeça para o dérbi com o Sporting",
-     "u": "https://www.abola.pt/noticias/benfica-ha-dores-de-cabeca-para-o-derbi-com-o-sporting-2026122215501514908",
+     "t": "Taça de Portugal: FC Porto, Benfica e Sporting já conhecem adversários",
+     "u": "https://www.abola.pt/noticias/taca-de-portugal-fc-porto-benfica-e-sporting-ja-conhecem-adversarios-2026122115141063432",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Filipa Patão: «O Benfica precisa de ter mais oposição e de outro tipo de estímulo»",
+     "u": "https://www.record.pt/futebol/futebol-feminino/detalhe/filipa-patao-aponta-o-dedo-benfica-precisa-ter-mais-oposicao",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Dragão expõe-se e paga por isso: os números da recente permeabilidade defensiva do FC Porto",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/dragao-expoe-se-e-paga-por-isso-os-numeros-da-recente-permeabilidade-defensiva-do-fc-porto",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -141,8 +141,8 @@
      "alta": false
     },
     {
-     "t": "Getting out and about on tour - and should England bring Smith back in?",
-     "u": "https://www.skysports.com/podcasts/36578/11933948/sky-sports-cricket-podcast-with-nasser-hussain-and-michael-atherton",
+     "t": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
+     "u": "https://www.skysports.com/football/news/12040/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
      "f": "Sky Sports",
      "alta": false
     },
@@ -153,9 +153,9 @@
      "alta": false
     },
     {
-     "t": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-     "u": "https://www.skysports.com/football/news/12040/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
-     "f": "Sky Sports",
+     "t": "How many Wimbledon champions do you know?",
+     "u": "https://www.bbc.co.uk/sport/tennis/articles/cx21gvgrykko?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -169,26 +169,26 @@
    },
    "noticias": [
     {
+     "t": "La reacción de Franco Colapinto en el sorteo del tradicional juego de Navidad de la Fórmula 1: a quién deberá hacerle un regalo",
+     "u": "https://www.infobae.com/deportes/2026/12/22/la-reaccion-de-franco-colapinto-en-el-sorteo-del-tradicional-juego-de-navidad-de-la-formula-1-a-quien-debera-hacerle-un-regalo/",
+     "f": "Infobae",
+     "alta": true
+    },
+    {
      "t": "Inter perdió ante Lazio en la final de la Supercopa de Italia: el gesto del Pupi Zanetti con Lautaro Martínez tras la derrota",
      "u": "https://www.infobae.com/deportes/2026/12/22/inter-perdio-ante-lazio-en-la-final-de-la-supercopa-de-italia-el-gesto-del-pupi-zanetti-con-lautaro-martinez-tras-la-derrota/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Surgió de Boca, descendió con un equipo brasileño, lo buscó River y está a un paso de jugar con Messi en el Inter Miami",
-     "u": "https://www.infobae.com/deportes/2026/12/23/surgio-de-boca-descendio-con-un-equipo-brasileno-lo-busco-river-y-esta-a-un-paso-de-jugar-con-messi-en-el-inter-miami/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Las claves de la Liga Profesional 2027",
-     "u": "https://www.ole.com.ar/futbol-primera/afa-primeradivision-apertura-clausura-boca-river_0_hZhnBbgFCh.html",
+     "t": "Facundo Campazzo fue expulsado en el partido del Real Madrid: ¿qué pasó?",
+     "u": "https://www.ole.com.ar/basquet/facundo-campazzo-expulsado-real-madrid-euroliga-paso_0_R65thR9ZSv.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Dybala llegó al país y le preguntaron por Boca: \"Con Paredes hablamos de muchas cosas...\"",
-     "u": "https://www.ole.com.ar/boca-juniors/dybala-pais-preguntaron-boca-paredes-hablamos-muchas-cosas_0_WNiwVaj3wJ.html",
+     "t": "Deportivo Madryn, la revancha con poder político, viento a favor y fútbol",
+     "u": "https://www.ole.com.ar/deportivo-madryn/ascenso-madryn-nacional-reducido-colon-fina_0_SytG1dqSO8.html",
      "f": "Olé",
      "alta": false
     }
@@ -203,14 +203,14 @@
    },
    "noticias": [
     {
-     "t": "Inter, sotto Natale l'Udinese è indigesta: Inzaghi suona l'allarme",
-     "u": "https://www.gazzetta.it/Calcio/Serie-A/Inter/08-12-2023/inter-udinese-i-precedenti-a-natale.shtml",
-     "f": "La Gazzetta dello Sport",
-     "alta": true
-    },
-    {
      "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
      "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
+     "f": "La Gazzetta dello Sport",
+     "alta": false
+    },
+    {
+     "t": "Juve-Napoli, in Serie A arriva la body cam: indossata da un bianconero per il riscaldamento",
+     "u": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/07-12-2023/juve-napoli-body-cam-su-un-bianconero-per-il-riscaldamento.shtml",
      "f": "La Gazzetta dello Sport",
      "alta": false
     }
@@ -225,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "La Lazio Rome confirme sa domination en Italie : l'équipe de Gattuso remporte la Supercoupe d'Italie en dominant l'Inter Milan grâce à un doublé de Gu",
-     "u": "https://www.lequipe.fr/Football/Actualites/La-lazio-rome-confirme-sa-domination-sur-le-foot-italien-l-equipe-de-gattuso-remporte-la-supercoupe-d-italie-en-dominant-l-inter-milan-grace-a-un-double-de-gustav-isaksen/1752805#at_medium=RSS_feeds",
+     "t": "Immanuel Quickley, Anthony Davis, Ausar Thompson... les stats marquantes en NBA de la nuit du 22 au 23 décembre 2026",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Immanuel-quickley-anthony-davis-ausar-thompson-les-stats-marquantes-en-nba-de-la-nuit-du-22-au-23-decembre-2026/1752833#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Le joli piqué de Gustav Isaksen qui donne l'avantage à la Lazio Rome contre l'Inter Milan en Supercoupe d'Italie",
-     "u": "https://www.lequipe.fr/Football/Actualites/Le-joli-pique-de-gustav-isaksen-qui-donne-l-avantage-a-la-lazio-rome-contre-l-inter-milan-en-super-coupe-d-italie/1752800#at_medium=RSS_feeds",
+     "t": "NBA : le résumé vidéo de Golden State Warriors - Dallas Mavericks",
+     "u": "https://www.lequipe.fr/Basket/Video/Nba-nba-le-resume-video-de-golden-state-warriors-dallas-mavericks/20248187#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,22 +241,22 @@
  ],
  "destaques": [
   {
-   "t": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália pela sexta vez",
-   "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/lazio-vence-a-inter-de-milao-e-conquista-a-supercopa-da-italia-pela-sexta-vez.ghtml",
-   "f": "ge",
+   "t": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália",
+   "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-vence-inter-milao-titulo-supercopa-italia/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Pistons vs. Thunder prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
-   "u": "https://www.cbssports.com/betting/news/pistons-thunder-prediction-odds-start-time-2026-nba-picks-best-bets-tuesday-december-22/",
-   "f": "CBS Sports",
+   "t": "Isaksen double helps Lazio stun Inter Milan 2-1 to win the Italian Super Cup",
+   "u": "https://sports.yahoo.com/soccer/articles/isaksen-double-helps-lazio-stun-070000199.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Mercado: Real Madrid fecha a porta à saída de ex-FC Porto e trava Manchester United",
-   "u": "https://www.abola.pt/noticias/mercado-real-madrid-fecha-a-porta-a-saida-de-ex-fc-porto-e-trava-manchester-united-2026122218104400126",
+   "t": "Paulo Fonseca: «É mais difícil ser árbitro em Portugal do que em França ou Itália»",
+   "u": "https://www.abola.pt/noticias/paulo-fonseca-e-mais-dificil-ser-arbitro-em-portugal-do-que-em-franca-ou-italia-2026122112224744110",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
@@ -276,22 +276,22 @@
    "pais": "GB"
   },
   {
-   "t": "Inter perdió ante Lazio en la final de la Supercopa de Italia: el gesto del Pupi Zanetti con Lautaro Martínez tras la derrota",
-   "u": "https://www.infobae.com/deportes/2026/12/22/inter-perdio-ante-lazio-en-la-final-de-la-supercopa-de-italia-el-gesto-del-pupi-zanetti-con-lautaro-martinez-tras-la-derrota/",
+   "t": "La reacción de Franco Colapinto en el sorteo del tradicional juego de Navidad de la Fórmula 1: a quién deberá hacerle un regalo",
+   "u": "https://www.infobae.com/deportes/2026/12/22/la-reaccion-de-franco-colapinto-en-el-sorteo-del-tradicional-juego-de-navidad-de-la-formula-1-a-quien-debera-hacerle-un-regalo/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
-   "t": "Inter, sotto Natale l'Udinese è indigesta: Inzaghi suona l'allarme",
-   "u": "https://www.gazzetta.it/Calcio/Serie-A/Inter/08-12-2023/inter-udinese-i-precedenti-a-natale.shtml",
+   "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
+   "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
    "f": "La Gazzetta dello Sport",
-   "alta": true,
+   "alta": false,
    "pais": "IT"
   },
   {
-   "t": "La Lazio Rome confirme sa domination en Italie : l'équipe de Gattuso remporte la Supercoupe d'Italie en dominant l'Inter Milan grâce à un doublé de Gu",
-   "u": "https://www.lequipe.fr/Football/Actualites/La-lazio-rome-confirme-sa-domination-sur-le-foot-italien-l-equipe-de-gattuso-remporte-la-supercoupe-d-italie-en-dominant-l-inter-milan-grace-a-un-double-de-gustav-isaksen/1752805#at_medium=RSS_feeds",
+   "t": "Immanuel Quickley, Anthony Davis, Ausar Thompson... les stats marquantes en NBA de la nuit du 22 au 23 décembre 2026",
+   "u": "https://www.lequipe.fr/Basket/Actualites/Immanuel-quickley-anthony-davis-ausar-thompson-les-stats-marquantes-en-nba-de-la-nuit-du-22-au-23-decembre-2026/1752833#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
