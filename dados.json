@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T15:52:08+00:00",
+ "atualizado": "2026-12-23T21:24:29+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália",
-     "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-vence-inter-milao-titulo-supercopa-italia/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Com golaço de Veneno, Atlético-MG empata jogo-treino com time comandado por ex-Real Madrid",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/com-golaco-de-veneno-atletico-mg-empata-jogo-treino-com-time-comandado-por-ex-real-madrid.ghtml",
+     "t": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Ídolo de Santos e São Paulo, Serginho Chulapa completa 73 anos: relembre fotos",
-     "u": "https://www.gazetaesportiva.com/times/santos/idolo-de-santos-e-sao-paulo-serginho-chulapa-completa-73-anos-relembre-fotos/",
+     "t": "A revanche de Gattuso: do fracasso com a Itália ao brilho na Lazio",
+     "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/gattuso-da-a-volta-por-cima-na-lazio-apos-fracasso-com-a-selecao-italiana/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Não é só Ronaldinho Gaúcho: por que clubes das divisões inferiores da Itália são alvos de investidores?",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/23/nao-e-so-ronaldinho-gaucho-por-que-clubes-das-divisoes-inferiores-da-italia-sao-alvos-de-investidores.ghtml",
-     "f": "ge",
+     "t": "Corinthians anuncia saída de diretora do futebol feminino",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-saida-iris-sesso-futebol-feminino/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "De troca com Botafogo a Ceni: como São Paulo tentou manter Artur e Iago",
+     "u": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670668/como-sao-paulo-tentou-manter-artur-iago-bastidores-troca-botafogo-rogerio-ceni",
+     "f": "ESPN Brasil",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Use DraftKings promo code to get $150 bonus bets for Liberty-New Mexico, 76ers-Rockets, college football bowls",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-liberty-new-mexico-76ers-rockets-college-football-bowls/",
+     "t": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+     "u": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-lineups-thursday-night-football-contests/",
+     "t": "Today's top games to watch, best bets, odds: Nuggets vs. Lakers, Poinsettia Bowl and more",
+     "u": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-nuggets-vs-lakers-poinsettia-bowl-and-more/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "15 bold sports business predictions for 2027: A long MLB lockout, an NFL media shakeup and where Aaron Rodgers will land",
-     "u": "https://sports.yahoo.com/general/article/15-bold-sports-business-predictions-for-2027-a-long-mlb-lockout-an-nfl-media-shakeup-and-where-aaron-rodgers-will-land-154125385.html",
-     "f": "Yahoo Sports",
+     "t": "NBA owners unanimously approve Las Vegas expansion team",
+     "u": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+     "f": "ESPN NBA",
      "alta": false
     },
     {
-     "t": "First since 1959! England script history as Joe Root, Ollie Robinson claim No.1 spots in Test rankings",
-     "u": "https://sports.yahoo.com/cricket/articles/first-since-1959-england-script-154400532.html",
-     "f": "Yahoo Sports",
+     "t": "How fantasy baseball leagues should handle the MLB lockout",
+     "u": "https://www.espn.com/fantasy/baseball/story/_/id/49973103/fantasy-baseball-prepare-mlb-lockout-2027-league-manager",
+     "f": "ESPN MLB",
      "alta": false
     }
    ]
@@ -85,21 +85,9 @@
      "alta": false
     },
     {
-     "t": "Paulo Fonseca: «Este jogo era tão decisivo quanto o com o Benfica»",
-     "u": "https://www.abola.pt/video/paulo-fonseca-este-jogo-era-tao-decisivo-quanto-o-com-o-benfica-2026122300002491894",
+     "t": "Umtiti apontado a um regresso à Serie A... como treinador",
+     "u": "https://www.abola.pt/noticias/umtiti-apontado-a-um-regresso-a-serie-a-como-treinador-2026122316300801642",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Rui Costa reúne-se com Câmara de Sintra: em causa está a criação de uma cidade desportiva do Benfica",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/rui-costa-reune-se-com-camara-de-sintra-em-casa-estara-a-criacao-de-uma-cidade-desportiva-do-benfica",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Jogadores do Corinthians em rebelião por salários em atraso e Yuri Alberto está de saída",
-     "u": "https://www.record.pt/internacional/paises/brasil/detalhe/jogadores-do-corinthians-em-rebeliao-por-salarios-em-atraso-e-yuri-alberto-esta-de-saida",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -113,6 +101,12 @@
    },
    "noticias": [
     {
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "f": "Marca",
+     "alta": true
+    },
+    {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
@@ -125,15 +119,9 @@
      "alta": false
     },
     {
-     "t": "Así queda la clasificación tras la victoria del Barça ante el ASVEL y la derrota del Real Madrid en Bolonia",
-     "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261222/1004266162/asi-queda-clasificacion-euroliga-importante-victoria-barca-asvel.html",
+     "t": "Un futurible fichaje de Barça y Atlético rompe el mercado",
+     "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261223/1004266202/gustavo-varela.html",
      "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
      "alta": false
     }
    ]
@@ -159,9 +147,9 @@
      "alta": false
     },
     {
-     "t": "How many Wimbledon champions do you know?",
-     "u": "https://www.bbc.co.uk/sport/tennis/articles/cx21gvgrykko?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
+     "u": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+     "f": "The Guardian",
      "alta": false
     },
     {
@@ -181,14 +169,14 @@
    },
    "noticias": [
     {
-     "t": "Inter perdió ante Lazio en la final de la Supercopa de Italia: el gesto del Pupi Zanetti con Lautaro Martínez tras la derrota",
-     "u": "https://www.infobae.com/deportes/2026/12/22/inter-perdio-ante-lazio-en-la-final-de-la-supercopa-de-italia-el-gesto-del-pupi-zanetti-con-lautaro-martinez-tras-la-derrota/",
-     "f": "Infobae",
+     "t": "La oferta de México que recibió Boca por Merentiel",
+     "u": "https://www.ole.com.ar/boca-juniors/oferta-mexico-recibio-boca-merentiel_0_DtP32vMfaf.html",
+     "f": "Olé",
      "alta": false
     },
     {
-     "t": "El tremendo sincericidio de Luis Enrique sobre el Barcelona: “No los quiero ver ni en pintura, pero contra el Real Madrid no me importaría enfrentarme",
-     "u": "https://www.ole.com.ar/futbol-internacional/champions/luisenrique-championsleague-parissaintgermain-barcelona-realmadrid-mourinho_0_xRWWoeXQdk.html",
+     "t": "De Talleres de Córdoba a figura en la Premier League: Piero Hincapié renovó con el Arsenal hasta 2032",
+     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/arsenal-premierleague-pierohincapie-mikelarteta-talleresdecordoba-bayerleverkusen-gunners_0_l3bHGkrktM.html",
      "f": "Olé",
      "alta": false
     },
@@ -199,9 +187,9 @@
      "alta": false
     },
     {
-     "t": "El informe de un ex ingeniero de Fórmula 1 sobre el rendimiento del Alpine en 2026: \"El coche no era rápido\"",
-     "u": "https://www.ole.com.ar/autos/principal-falencia-alpine-2026-complico-franco-colapinto-dejo-sabor-amargo_0_dmeKBPOFar.html",
-     "f": "Olé",
+     "t": "Newell’s y Real Madrid disputarán un partido de leyendas en Rosario: los detalles",
+     "u": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
+     "f": "Infobae",
      "alta": false
     }
    ]
@@ -237,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "À quelle heure et sur quelle chaîne voir Brooklyn Nets-San Antonio Spurs en NBA ?",
-     "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-brooklyn-nets-san-antonio-spurs-en-nba/1752641#at_medium=RSS_feeds",
+     "t": "Face au PSG en 16es de finale de Coupe de France, Concarneau évoluera en terrain connu au Roudourou de Guingamp",
+     "u": "https://www.lequipe.fr/Football/Actualites/Face-au-psg-en-16es-de-finale-de-coupe-de-france-concarneau-evoluera-en-terrain-connu-au-roudourou-de-guingamp/1752957#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Richards : « Je ne peux pas imaginer la Premier League sans Manchester United »",
-     "u": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-richards-je-ne-peux-pas-imaginer-la-premier-league-sans-manchester-united/20248204#at_medium=RSS_feeds",
+     "t": "Le défenseur Karl Konan prolonge au PSG jusqu'en 2030",
+     "u": "https://www.lequipe.fr/Handball/Actualites/Le-defenseur-karl-konan-prolonge-au-psg-jusqu-en-2030/1752971#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,15 +241,15 @@
  ],
  "destaques": [
   {
-   "t": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália",
-   "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/lazio-vence-inter-milao-titulo-supercopa-italia/",
-   "f": "Gazeta Esportiva",
+   "t": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+   "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Use DraftKings promo code to get $150 bonus bets for Liberty-New Mexico, 76ers-Rockets, college football bowls",
-   "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-liberty-new-mexico-76ers-rockets-college-football-bowls/",
+   "t": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+   "u": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
@@ -274,10 +262,10 @@
    "pais": "PT"
   },
   {
-   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+   "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+   "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
    "f": "Marca",
-   "alta": false,
+   "alta": true,
    "pais": "ES"
   },
   {
@@ -288,9 +276,9 @@
    "pais": "GB"
   },
   {
-   "t": "Inter perdió ante Lazio en la final de la Supercopa de Italia: el gesto del Pupi Zanetti con Lautaro Martínez tras la derrota",
-   "u": "https://www.infobae.com/deportes/2026/12/22/inter-perdio-ante-lazio-en-la-final-de-la-supercopa-de-italia-el-gesto-del-pupi-zanetti-con-lautaro-martinez-tras-la-derrota/",
-   "f": "Infobae",
+   "t": "La oferta de México que recibió Boca por Merentiel",
+   "u": "https://www.ole.com.ar/boca-juniors/oferta-mexico-recibio-boca-merentiel_0_DtP32vMfaf.html",
+   "f": "Olé",
    "alta": false,
    "pais": "AR"
   },
@@ -302,8 +290,8 @@
    "pais": "IT"
   },
   {
-   "t": "À quelle heure et sur quelle chaîne voir Brooklyn Nets-San Antonio Spurs en NBA ?",
-   "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-brooklyn-nets-san-antonio-spurs-en-nba/1752641#at_medium=RSS_feeds",
+   "t": "Face au PSG en 16es de finale de Coupe de France, Concarneau évoluera en terrain connu au Roudourou de Guingamp",
+   "u": "https://www.lequipe.fr/Football/Actualites/Face-au-psg-en-16es-de-finale-de-coupe-de-france-concarneau-evoluera-en-terrain-connu-au-roudourou-de-guingamp/1752957#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
