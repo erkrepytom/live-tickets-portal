@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T21:24:29+00:00",
+ "atualizado": "2026-12-24T02:44:50+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,8 +11,8 @@
    },
    "noticias": [
     {
-     "t": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
-     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+     "t": "Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
      "f": "ge",
      "alta": false
     },
@@ -23,15 +23,15 @@
      "alta": false
     },
     {
-     "t": "Corinthians anuncia saída de diretora do futebol feminino",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-saida-iris-sesso-futebol-feminino/",
-     "f": "Gazeta Esportiva",
+     "t": "Inter anuncia Duda Luizelli como gerente de futebol feminino",
+     "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-anuncia-duda-luizelli-como-gerente-de-futebol-feminino.ghtml",
+     "f": "ge",
      "alta": false
     },
     {
-     "t": "De troca com Botafogo a Ceni: como São Paulo tentou manter Artur e Iago",
-     "u": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670668/como-sao-paulo-tentou-manter-artur-iago-bastidores-troca-botafogo-rogerio-ceni",
-     "f": "ESPN Brasil",
+     "t": "Corinthians anuncia saída de diretora do futebol feminino",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-saida-iris-sesso-futebol-feminino/",
+     "f": "Gazeta Esportiva",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-     "u": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
+     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
+     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-new-mexico-liberty-nuggets-lakers-college-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Today's top games to watch, best bets, odds: Nuggets vs. Lakers, Poinsettia Bowl and more",
-     "u": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-nuggets-vs-lakers-poinsettia-bowl-and-more/",
+     "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-lineups-thursday-night-football-contests/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NBA owners unanimously approve Las Vegas expansion team",
-     "u": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-     "f": "ESPN NBA",
+     "t": "20 weirdest tech upgrades, rule experiments, and arena gimmicks in NBA history",
+     "u": "https://sports.yahoo.com/nba/articles/20-weirdest-tech-upgrades-rule-022248807.html",
+     "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "How fantasy baseball leagues should handle the MLB lockout",
-     "u": "https://www.espn.com/fantasy/baseball/story/_/id/49973103/fantasy-baseball-prepare-mlb-lockout-2027-league-manager",
-     "f": "ESPN MLB",
+     "t": "Charlie Becker declares for NFL draft: Scouting report and best fits",
+     "u": "https://sports.yahoo.com/nfl/articles/charlie-becker-declares-nfl-draft-023025425.html",
+     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,14 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Juvenis: FC Porto, Benfica e Sporting arrancam em casa na corrida ao título",
-     "u": "https://www.abola.pt/noticias/juvenis-fc-porto-benfica-e-sporting-arrancam-em-casa-na-corrida-ao-titulo-2026122315223314933",
+     "t": "Neemias Queta de regresso: Boston Celtics-Portland Trail Blazers, ao minuto",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-de-regresso-boston-celtics-portland-trail-blazers-ao-minuto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Jorge Jesus só não regressou ao Flamengo por 'culpa' do Benfica",
+     "u": "https://www.abola.pt/noticias/jorge-jesus-so-nao-regressou-ao-flamengo-por-culpa-do-benfica-2026122320541915345",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Umtiti apontado a um regresso à Serie A... como treinador",
-     "u": "https://www.abola.pt/noticias/umtiti-apontado-a-um-regresso-a-serie-a-como-treinador-2026122316300801642",
+     "t": "Nuno Santos presente até nos bastidores na vitória do Sporting frente ao Estoril",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/nuno-santos-presente-ate-nos-bastidores-na-vitoria-do-sporting-frente-ao-estoril",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Paulo Sousa apontado a um regresso à Serie A",
+     "u": "https://www.abola.pt/noticias/paulo-sousa-apontado-a-um-regresso-a-serie-a-2026122323331021439",
      "f": "A Bola",
      "alta": false
     }
@@ -101,28 +113,28 @@
    },
    "noticias": [
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
      "alta": true
     },
     {
-     "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+     "t": "Hay caso Mastantuono: el Real Madrid podría romper su cesión a la Fiorentina",
+     "u": "https://www.mundodeportivo.com/futbol/fichajes/20261223/1004266481/mastantuono.html",
+     "f": "Mundo Deportivo",
+     "alta": true
+    },
+    {
+     "t": "El Manchester City apalabra la renovación de una de sus figuras pese a la posible sanción",
+     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261223/1004266408/manchester-city-apalabra-renovacion-figuras-pese-posible-sancion.html",
+     "f": "Mundo Deportivo",
+     "alta": true
+    },
+    {
+     "t": "Así ha felicitado el Barça las fiestas a todos los culés",
+     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/asi-felicitado-barca-fiestas-todos-cules-video.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "El Barça, con todo de cara para ir al Mundial de Clubes de 2029",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266023/barca-cara-mundial-clubes-2029.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Un futurible fichaje de Barça y Atlético rompe el mercado",
-     "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261223/1004266202/gustavo-varela.html",
-     "f": "Mundo Deportivo",
-     "alta": false
+     "alta": true
     }
    ]
   },
@@ -135,8 +147,8 @@
    },
    "noticias": [
     {
-     "t": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
-     "u": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+     "t": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+     "u": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
      "f": "The Guardian",
      "alta": false
     },
@@ -147,15 +159,15 @@
      "alta": false
     },
     {
-     "t": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
-     "u": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+     "t": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
+     "u": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-     "u": "https://www.skysports.com/football/news/12040/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
-     "f": "Sky Sports",
+     "t": "What happened to former England international David Batty",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cp9jn090kv2o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -169,26 +181,14 @@
    },
    "noticias": [
     {
-     "t": "La oferta de México que recibió Boca por Merentiel",
-     "u": "https://www.ole.com.ar/boca-juniors/oferta-mexico-recibio-boca-merentiel_0_DtP32vMfaf.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "De Talleres de Córdoba a figura en la Premier League: Piero Hincapié renovó con el Arsenal hasta 2032",
-     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/arsenal-premierleague-pierohincapie-mikelarteta-talleresdecordoba-bayerleverkusen-gunners_0_l3bHGkrktM.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Con gol de Mbappé, Francia eliminó a Paraguay y se enfrentará a Marruecos en los cuartos del Mundial",
-     "u": "https://www.infobae.com/deportes/2026/07/04/francia-paraguay-en-vivo-por-los-16avos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+     "t": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
+     "u": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Newell’s y Real Madrid disputarán un partido de leyendas en Rosario: los detalles",
-     "u": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
+     "t": "La importante oferta que un club de México hizo por Merentiel que Boca rechazó",
+     "u": "https://www.infobae.com/deportes/2026/12/24/la-importante-oferta-que-un-club-de-mexico-hizo-por-merentiel-que-boca-rechazo/",
      "f": "Infobae",
      "alta": false
     }
@@ -225,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "Face au PSG en 16es de finale de Coupe de France, Concarneau évoluera en terrain connu au Roudourou de Guingamp",
-     "u": "https://www.lequipe.fr/Football/Actualites/Face-au-psg-en-16es-de-finale-de-coupe-de-france-concarneau-evoluera-en-terrain-connu-au-roudourou-de-guingamp/1752957#at_medium=RSS_feeds",
+     "t": "Une franchise NBA à Mexico ? Adam Silver ne dit pas non : « Je peux imaginer que l'on regarde là-bas »",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Une-franchise-nba-a-mexico-adam-silver-ne-dit-pas-non-je-peux-imaginer-que-l-on-regarde-la-bas/1753001#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Le défenseur Karl Konan prolonge au PSG jusqu'en 2030",
-     "u": "https://www.lequipe.fr/Handball/Actualites/Le-defenseur-karl-konan-prolonge-au-psg-jusqu-en-2030/1752971#at_medium=RSS_feeds",
+     "t": "Arsenal pourrait mettre fin au prêt du milieu de terrain Ethan Nwaneri au Borussia Dortmund",
+     "u": "https://www.lequipe.fr/Football/Actualites/Arsenal-pourrait-mettre-fin-au-pret-du-milieu-de-terrain-ethan-nwaneri-au-borussia-dortmund/1753000#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,44 +241,44 @@
  ],
  "destaques": [
   {
-   "t": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
-   "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+   "t": "Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro",
+   "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
    "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-   "u": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
+   "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
+   "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-new-mexico-liberty-nuggets-lakers-college-football/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Juvenis: FC Porto, Benfica e Sporting arrancam em casa na corrida ao título",
-   "u": "https://www.abola.pt/noticias/juvenis-fc-porto-benfica-e-sporting-arrancam-em-casa-na-corrida-ao-titulo-2026122315223314933",
-   "f": "A Bola",
+   "t": "Neemias Queta de regresso: Boston Celtics-Portland Trail Blazers, ao minuto",
+   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-de-regresso-boston-celtics-portland-trail-blazers-ao-minuto",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-   "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
    "f": "Marca",
    "alta": true,
    "pais": "ES"
   },
   {
-   "t": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
-   "u": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+   "t": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+   "u": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "La oferta de México que recibió Boca por Merentiel",
-   "u": "https://www.ole.com.ar/boca-juniors/oferta-mexico-recibio-boca-merentiel_0_DtP32vMfaf.html",
-   "f": "Olé",
+   "t": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
+   "u": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
@@ -290,8 +290,8 @@
    "pais": "IT"
   },
   {
-   "t": "Face au PSG en 16es de finale de Coupe de France, Concarneau évoluera en terrain connu au Roudourou de Guingamp",
-   "u": "https://www.lequipe.fr/Football/Actualites/Face-au-psg-en-16es-de-finale-de-coupe-de-france-concarneau-evoluera-en-terrain-connu-au-roudourou-de-guingamp/1752957#at_medium=RSS_feeds",
+   "t": "Une franchise NBA à Mexico ? Adam Silver ne dit pas non : « Je peux imaginer que l'on regarde là-bas »",
+   "u": "https://www.lequipe.fr/Basket/Actualites/Une-franchise-nba-a-mexico-adam-silver-ne-dit-pas-non-je-peux-imaginer-que-l-on-regarde-la-bas/1753001#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
