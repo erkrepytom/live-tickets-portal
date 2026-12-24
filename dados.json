@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T02:44:50+00:00",
+ "atualizado": "2026-12-24T10:40:10+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,20 +11,20 @@
    },
    "noticias": [
     {
-     "t": "Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
      "t": "A revanche de Gattuso: do fracasso com a Itália ao brilho na Lazio",
      "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/gattuso-da-a-volta-por-cima-na-lazio-apos-fracasso-com-a-selecao-italiana/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Inter anuncia Duda Luizelli como gerente de futebol feminino",
-     "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-anuncia-duda-luizelli-como-gerente-de-futebol-feminino.ghtml",
+     "t": "Botafogo tem quatro propostas por Danilo, que mantém o Palmeiras como prioridade; veja valores",
+     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-quatro-propostas-por-danilo-que-mantem-o-palmeiras-como-prioridade-veja-valores.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Jovens goleiros do Atlético-MG comentam relação com Everson e Delfim e revelam conselhos",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/jovens-goleiros-do-atletico-mg-comentam-relacao-com-everson-e-delfim-e-revelam-conselhos.ghtml",
      "f": "ge",
      "alta": false
     },
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
+     "t": "James Harden on becoming a top-10 assists leader in NBA history: 'It's elite, man'",
+     "u": "https://sports.yahoo.com/nba/articles/james-harden-becoming-top-10-102502022.html",
+     "f": "Yahoo Sports",
+     "alta": true
+    },
+    {
      "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
      "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-new-mexico-liberty-nuggets-lakers-college-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-lineups-thursday-night-football-contests/",
+     "t": "Every NBA Finals rematch to happen on Christmas Day: NY Knicks look to extend champions’ narrow lead",
+     "u": "https://sports.yahoo.com/nba/articles/every-nba-finals-rematch-happen-103000752.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+     "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-best-bets/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "20 weirdest tech upgrades, rule experiments, and arena gimmicks in NBA history",
-     "u": "https://sports.yahoo.com/nba/articles/20-weirdest-tech-upgrades-rule-022248807.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Charlie Becker declares for NFL draft: Scouting report and best fits",
-     "u": "https://sports.yahoo.com/nfl/articles/charlie-becker-declares-nfl-draft-023025425.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Neemias Queta de regresso: Boston Celtics-Portland Trail Blazers, ao minuto",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-de-regresso-boston-celtics-portland-trail-blazers-ao-minuto",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Jorge Jesus só não regressou ao Flamengo por 'culpa' do Benfica",
-     "u": "https://www.abola.pt/noticias/jorge-jesus-so-nao-regressou-ao-flamengo-por-culpa-do-benfica-2026122320541915345",
+     "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
+     "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Nuno Santos presente até nos bastidores na vitória do Sporting frente ao Estoril",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/nuno-santos-presente-ate-nos-bastidores-na-vitoria-do-sporting-frente-ao-estoril",
+     "t": "Jamal Murray endiabrado no triunfo dos Nuggets diante dos Lakers",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/los-angeles-lakers-denver-nuggets-ao-minuto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Paulo Sousa apontado a um regresso à Serie A",
-     "u": "https://www.abola.pt/noticias/paulo-sousa-apontado-a-um-regresso-a-serie-a-2026122323331021439",
+     "t": "«Dérbi Benfica-Sporting pode gerar consumos entre os 20 e os 30 milhões de euros»",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/derbi-benfica-sporting-pode-gerar-consumos-entre-os-20-e-os-30-milhoes-de-euros",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Engana-se quem pensa que eles já se reformaram: surpreenda-se com os craques que ainda jogam futebol",
+     "u": "https://www.abola.pt/noticias/engana-se-quem-pensa-que-eles-ja-se-reformaram-surpreenda-se-com-os-craques-que-ainda-jogam-futebol-2026122219575412962",
      "f": "A Bola",
      "alta": false
     }
@@ -113,28 +113,28 @@
    },
    "noticias": [
     {
+     "t": "La Liga F cambia de ritmo: el Real Madrid amenaza al Barça y el negocio busca despegar",
+     "u": "https://www.mundodeportivo.com/futbol/femenino/liga-f/20261224/1004266536/liga-f-cambia-ritmo-real-madrid-amenaza-barca-negocio-busca-despegar.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Hay caso Mastantuono: el Real Madrid podría romper su cesión a la Fiorentina",
-     "u": "https://www.mundodeportivo.com/futbol/fichajes/20261223/1004266481/mastantuono.html",
-     "f": "Mundo Deportivo",
-     "alta": true
-    },
-    {
-     "t": "El Manchester City apalabra la renovación de una de sus figuras pese a la posible sanción",
-     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261223/1004266408/manchester-city-apalabra-renovacion-figuras-pese-posible-sancion.html",
-     "f": "Mundo Deportivo",
-     "alta": true
-    },
-    {
-     "t": "Así ha felicitado el Barça las fiestas a todos los culés",
-     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/asi-felicitado-barca-fiestas-todos-cules-video.html",
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Aday Mara, un ‘loco’ que aterroriza a la NBA: exhibición bestial y récord sin despeinarse",
+     "u": "https://www.mundodeportivo.com/baloncesto/nba/20261224/1004266502/aday-mara-loco-aterroriza-nba-exhibicion-bestial-record-despeinarse.html",
+     "f": "Mundo Deportivo",
+     "alta": false
     }
    ]
   },
@@ -147,14 +147,20 @@
    },
    "noticias": [
     {
-     "t": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-     "u": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+     "t": "South Africa seamer Ngidi ruled out of Test series against England",
+     "u": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+     "u": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
-     "u": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+     "t": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
+     "u": "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide",
      "f": "Sky Sports",
      "alta": false
     },
@@ -162,12 +168,6 @@
      "t": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
      "u": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
      "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "What happened to former England international David Batty",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cp9jn090kv2o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,15 +181,21 @@
    },
    "noticias": [
     {
+     "t": "El calendario deportivo de fin de año con el Boxing Day de la Premier League, la NBA, el tenis y la pelea de Jake Paul en el foco",
+     "u": "https://www.infobae.com/deportes/2026/12/24/el-calendario-deportivo-de-fin-de-ano-con-el-boxing-day-de-la-premier-league-la-nba-el-tenis-y-la-pelea-de-jake-paul-en-el-foco/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
      "u": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La importante oferta que un club de México hizo por Merentiel que Boca rechazó",
-     "u": "https://www.infobae.com/deportes/2026/12/24/la-importante-oferta-que-un-club-de-mexico-hizo-por-merentiel-que-boca-rechazo/",
-     "f": "Infobae",
+     "t": "Pasillo del campeón: cómo nació uno de los gestos más memorables a nivel mundial y su historia en Argentina",
+     "u": "https://www.ole.com.ar/fuera-de-juego/historia-pasillo-campeon-futbol-argentino-espana-estudiantes-rosario-central-veron-pasillo-gate-espaldas_0_gbRAeTH7Dy.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -225,14 +231,14 @@
    },
    "noticias": [
     {
-     "t": "Une franchise NBA à Mexico ? Adam Silver ne dit pas non : « Je peux imaginer que l'on regarde là-bas »",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Une-franchise-nba-a-mexico-adam-silver-ne-dit-pas-non-je-peux-imaginer-que-l-on-regarde-la-bas/1753001#at_medium=RSS_feeds",
+     "t": "Wendie Renard, plus appelée en équipe de France depuis février 2025 : « Je sais que ce n'est pas une décision sportive »",
+     "u": "https://www.lequipe.fr/Football/Actualites/Wendie-renard-plus-appelee-en-equipe-de-france-depuis-fevrier-2025-je-sais-que-ce-n-est-pas-une-decision-sportive/1753038#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Arsenal pourrait mettre fin au prêt du milieu de terrain Ethan Nwaneri au Borussia Dortmund",
-     "u": "https://www.lequipe.fr/Football/Actualites/Arsenal-pourrait-mettre-fin-au-pret-du-milieu-de-terrain-ethan-nwaneri-au-borussia-dortmund/1753000#at_medium=RSS_feeds",
+     "t": "« Une grande fierté et des souvenirs qui ne me quitteront pas » : William Servat, une entente et un silence après son départ du XV de France",
+     "u": "https://www.lequipe.fr/Rugby/Article/-une-grande-fierte-et-des-souvenirs-qui-ne-me-quitteront-pas-william-servat-une-entente-et-un-silence-apres-son-depart-du-xv-de-france/1752987#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,43 +247,43 @@
  ],
  "destaques": [
   {
-   "t": "Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro",
-   "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
-   "f": "ge",
+   "t": "A revanche de Gattuso: do fracasso com a Itália ao brilho na Lazio",
+   "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/gattuso-da-a-volta-por-cima-na-lazio-apos-fracasso-com-a-selecao-italiana/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
-   "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-new-mexico-liberty-nuggets-lakers-college-football/",
-   "f": "CBS Sports",
-   "alta": false,
+   "t": "James Harden on becoming a top-10 assists leader in NBA history: 'It's elite, man'",
+   "u": "https://sports.yahoo.com/nba/articles/james-harden-becoming-top-10-102502022.html",
+   "f": "Yahoo Sports",
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "Neemias Queta de regresso: Boston Celtics-Portland Trail Blazers, ao minuto",
-   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-de-regresso-boston-celtics-portland-trail-blazers-ao-minuto",
-   "f": "Record",
+   "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
+   "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
+   "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-   "f": "Marca",
-   "alta": true,
+   "t": "La Liga F cambia de ritmo: el Real Madrid amenaza al Barça y el negocio busca despegar",
+   "u": "https://www.mundodeportivo.com/futbol/femenino/liga-f/20261224/1004266536/liga-f-cambia-ritmo-real-madrid-amenaza-barca-negocio-busca-despegar.html",
+   "f": "Mundo Deportivo",
+   "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-   "u": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-   "f": "The Guardian",
+   "t": "South Africa seamer Ngidi ruled out of Test series against England",
+   "u": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england",
+   "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
-   "u": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
+   "t": "El calendario deportivo de fin de año con el Boxing Day de la Premier League, la NBA, el tenis y la pelea de Jake Paul en el foco",
+   "u": "https://www.infobae.com/deportes/2026/12/24/el-calendario-deportivo-de-fin-de-ano-con-el-boxing-day-de-la-premier-league-la-nba-el-tenis-y-la-pelea-de-jake-paul-en-el-foco/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
@@ -290,8 +296,8 @@
    "pais": "IT"
   },
   {
-   "t": "Une franchise NBA à Mexico ? Adam Silver ne dit pas non : « Je peux imaginer que l'on regarde là-bas »",
-   "u": "https://www.lequipe.fr/Basket/Actualites/Une-franchise-nba-a-mexico-adam-silver-ne-dit-pas-non-je-peux-imaginer-que-l-on-regarde-la-bas/1753001#at_medium=RSS_feeds",
+   "t": "Wendie Renard, plus appelée en équipe de France depuis février 2025 : « Je sais que ce n'est pas une décision sportive »",
+   "u": "https://www.lequipe.fr/Football/Actualites/Wendie-renard-plus-appelee-en-equipe-de-france-depuis-fevrier-2025-je-sais-que-ce-n-est-pas-une-decision-sportive/1753038#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
