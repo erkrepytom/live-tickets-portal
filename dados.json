@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T17:49:58+00:00",
+ "atualizado": "2026-12-24T23:04:36+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,14 +11,14 @@
    },
    "noticias": [
     {
-     "t": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml",
+     "t": "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-gestor-de-performance-que-passou-pelo-futebol-espanhol-conheca.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã",
-     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/futebol-na-vespera-de-natal-botafogo-e-fluminense-protagonizaram-ceia-no-ano-de-inauguracao-do-maracana.ghtml",
+     "t": "Reedição das finais e reencontro de LeBron com os Lakers: saiba mais sobre a Rodada de Natal da NBA",
+     "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/24/reedicao-das-finais-e-reencontro-de-lebron-com-os-lakers-saiba-mais-sobre-a-rodada-de-natal-da-nba.ghtml",
      "f": "ge",
      "alta": false
     },
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Knicks vs. Spurs prediction, odds, time: 2026 Christmas Day NBA picks by proven model",
-     "u": "https://www.cbssports.com/betting/news/knicks-spurs-prediction-odds-time-2026-christmas-day-nba-picks/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
      "t": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-best-bets/",
+     "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-betting-advice/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "JJ Redick reaffirms belief in Lakers despite Nuggets’ drubbing",
-     "u": "https://sports.yahoo.com/general/articles/jj-redick-reaffirms-belief-lakers-173055448.html",
+     "t": "Lakers vs. 76ers prediction, odds, time: 2026 NBA picks for Christmas Day from proven model",
+     "u": "https://www.cbssports.com/betting/news/lakers-76ers-prediction-odds-time-2026-nba-picks-christmas-day/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Landon Sims has 3 total TDs, Wyoming beats New Mexico 34-26, wins New Mexico Bowl",
+     "u": "https://sports.yahoo.com/college-football/articles/landon-sims-3-total-tds-225942401.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Report: DeMar DeRozan's future with Nuggets in doubt after he removes himself from game",
-     "u": "https://sports.yahoo.com/nba/articles/report-demar-derozans-future-nuggets-174253195.html",
+     "t": "Nets' Mikel Brown Jr. ranked No. 4 in NBA.com's latest rookie ladder",
+     "u": "https://sports.yahoo.com/nba/articles/nets-mikel-brown-jr-ranked-224832202.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,21 +79,21 @@
    },
    "noticias": [
     {
-     "t": "Sporting sem tempo a perder antes da Luz: o plano de Paulo Fonseca para o Natal dos leões",
-     "u": "https://www.abola.pt/noticias/sporting-sem-tempo-a-perder-antes-da-luz-o-plano-de-paulo-fonseca-para-o-natal-dos-leoes-2026122413295918976",
+     "t": "«Isto é só o começo»: ex-colega aponta Prestianni a Real Madrid, PSG ou Barcelona",
+     "u": "https://www.abola.pt/noticias/isto-e-so-o-comeco-ex-colega-aponta-prestianni-a-real-madrid-psg-ou-barcelona-2026122415545608923",
      "f": "A Bola",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Garantem em Itália: Maxi Araújo já tem acordo com o Milan de Rúben Amorim",
+     "u": "https://www.abola.pt/noticias/garantem-em-italia-maxi-araujo-ja-tem-acordo-com-o-milan-de-ruben-amorim-2026122414394527347",
+     "f": "A Bola",
+     "alta": false
     },
     {
      "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
      "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
      "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
-     "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
-     "f": "A Bola",
      "alta": false
     },
     {
@@ -147,28 +147,28 @@
    },
    "noticias": [
     {
-     "t": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-     "u": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-     "f": "The Guardian",
-     "alta": true
-    },
-    {
-     "t": "Premier League stars name their team-mates 'firsts'!",
-     "u": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
+     "t": "Tribe a doubt for England's Boxing Day Test against South Africa",
+     "u": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
      "f": "Sky Sports",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-     "u": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+     "t": "'Green mamba' - South Africa expect snake of a pitch for second England Test",
+     "u": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-blow",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
+     "u": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
      "f": "The Guardian",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Name every team who has played in the Premier League",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo?at_medium=RSS&at_campaign=rss",
+     "t": "Barry to remain with England as Ipswich move off",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
-     "alta": true
+     "alta": false
     }
    ]
   },
@@ -187,20 +187,20 @@
      "alta": false
     },
     {
-     "t": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
-     "u": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
+     "t": "La importante oferta que un club de México hizo por Merentiel que Boca rechazó",
+     "u": "https://www.infobae.com/deportes/2026/12/24/la-importante-oferta-que-un-club-de-mexico-hizo-por-merentiel-que-boca-rechazo/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
-     "u": "https://www.ole.com.ar/boca-juniors/interes-boca-tiago-palacios-tomas-aranda-alan-velasco_0_PK5q18zkca.html",
+     "t": "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina",
+     "u": "https://www.ole.com.ar/boca-juniors/leandroparedes-ligaprofesional-lionelmessi-theguardian-boca-bombonera-mundial2026-roma_0_kXt6Buai95.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Fórmula 1: promocionó a Franco Colapinto en Williams y podría perder su puesto en 2027",
-     "u": "https://www.ole.com.ar/autos/james-vowles-franco-colapinto-christian-horner-williams-red-bull_0_0CXRQ6WTg5.html",
+     "t": "Precios de entradas para el fútbol argentino en 2027",
+     "u": "https://www.ole.com.ar/futbol-primera/afa-entradas-valores-precios-proxima-temporada-pesos-valores_0_Esdy0x3H9g.html",
      "f": "Olé",
      "alta": false
     }
@@ -215,16 +215,16 @@
    },
    "noticias": [
     {
-     "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
-     "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
-     "f": "La Gazzetta dello Sport",
-     "alta": false
-    },
-    {
      "t": "Juve-Napoli, in Serie A arriva la body cam: indossata da un bianconero per il riscaldamento",
      "u": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/07-12-2023/juve-napoli-body-cam-su-un-bianconero-per-il-riscaldamento.shtml",
      "f": "La Gazzetta dello Sport",
-     "alta": false
+     "alta": true
+    },
+    {
+     "t": "Inter, il piano recupero degli infortunati. Bastoni è il primo a rientrare",
+     "u": "https://www.gazzetta.it/Calcio/Serie-A/Inter/07-12-2023/inter-il-piano-recupero-degli-infortunati-bastoni-scalda-i-motori.shtml",
+     "f": "La Gazzetta dello Sport",
+     "alta": true
     }
    ]
   },
@@ -243,8 +243,8 @@
      "alta": false
     },
     {
-     "t": "Kvaratskhelia, Drogba, Payet... Le onze des meilleures recrues hivernales de l'histoire de la Ligue 1",
-     "u": "https://www.lequipe.fr/Football/Actualites/Kvaratskhelia-drogba-payet-quels-joueurs-composent-le-onze-des-meilleures-recrues-hivernales-de-l-histoire-de-la-ligue-1/1753077#at_medium=RSS_feeds",
+     "t": "Courrier, droits TV et politique : la querelle sans fin dans la gouvernance du football français",
+     "u": "https://www.lequipe.fr/Football/Article/Courrier-droits-tv-et-politique-la-querelle-sans-fin-dans-la-gouvernance-du-football-francais/1753123#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,24 +253,24 @@
  ],
  "destaques": [
   {
-   "t": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
-   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml",
+   "t": "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça",
+   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-gestor-de-performance-que-passou-pelo-futebol-espanhol-conheca.ghtml",
    "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Knicks vs. Spurs prediction, odds, time: 2026 Christmas Day NBA picks by proven model",
-   "u": "https://www.cbssports.com/betting/news/knicks-spurs-prediction-odds-time-2026-christmas-day-nba-picks/",
+   "t": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+   "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-betting-advice/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Sporting sem tempo a perder antes da Luz: o plano de Paulo Fonseca para o Natal dos leões",
-   "u": "https://www.abola.pt/noticias/sporting-sem-tempo-a-perder-antes-da-luz-o-plano-de-paulo-fonseca-para-o-natal-dos-leoes-2026122413295918976",
+   "t": "«Isto é só o começo»: ex-colega aponta Prestianni a Real Madrid, PSG ou Barcelona",
+   "u": "https://www.abola.pt/noticias/isto-e-so-o-comeco-ex-colega-aponta-prestianni-a-real-madrid-psg-ou-barcelona-2026122415545608923",
    "f": "A Bola",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
@@ -281,10 +281,10 @@
    "pais": "ES"
   },
   {
-   "t": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-   "u": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-   "f": "The Guardian",
-   "alta": true,
+   "t": "Tribe a doubt for England's Boxing Day Test against South Africa",
+   "u": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+   "f": "Sky Sports",
+   "alta": false,
    "pais": "GB"
   },
   {
@@ -295,10 +295,10 @@
    "pais": "AR"
   },
   {
-   "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
-   "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
+   "t": "Juve-Napoli, in Serie A arriva la body cam: indossata da un bianconero per il riscaldamento",
+   "u": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/07-12-2023/juve-napoli-body-cam-su-un-bianconero-per-il-riscaldamento.shtml",
    "f": "La Gazzetta dello Sport",
-   "alta": false,
+   "alta": true,
    "pais": "IT"
   },
   {
