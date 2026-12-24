@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:40:10+00:00",
+ "atualizado": "2026-12-24T17:49:58+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "A revanche de Gattuso: do fracasso com a Itália ao brilho na Lazio",
-     "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/gattuso-da-a-volta-por-cima-na-lazio-apos-fracasso-com-a-selecao-italiana/",
+     "t": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã",
+     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/futebol-na-vespera-de-natal-botafogo-e-fluminense-protagonizaram-ceia-no-ano-de-inauguracao-do-maracana.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Flamengo garante vaga no Super 8, e Franca chega à décima vitória seguida no NBB",
+     "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-flamengo-garante-vaga-na-copa-super-8-e-franca-chega-a-dez-vitorias-seguidas/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Botafogo tem quatro propostas por Danilo, que mantém o Palmeiras como prioridade; veja valores",
-     "u": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-quatro-propostas-por-danilo-que-mantem-o-palmeiras-como-prioridade-veja-valores.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Jovens goleiros do Atlético-MG comentam relação com Everson e Delfim e revelam conselhos",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/jovens-goleiros-do-atletico-mg-comentam-relacao-com-everson-e-delfim-e-revelam-conselhos.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Corinthians anuncia saída de diretora do futebol feminino",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-anuncia-saida-iris-sesso-futebol-feminino/",
+     "t": "Raio mata seis pessoas em partida de futebol na África do Sul",
+     "u": "https://www.gazetaesportiva.com/todas-as-noticias/raio-atinge-campo-de-futebol-na-africa-do-sul-e-deixa-seis-mortos/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "James Harden on becoming a top-10 assists leader in NBA history: 'It's elite, man'",
-     "u": "https://sports.yahoo.com/nba/articles/james-harden-becoming-top-10-102502022.html",
-     "f": "Yahoo Sports",
-     "alta": true
-    },
-    {
-     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for New Mexico-Liberty, Nuggets-Lakers, college football",
-     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-new-mexico-liberty-nuggets-lakers-college-football/",
+     "t": "Knicks vs. Spurs prediction, odds, time: 2026 Christmas Day NBA picks by proven model",
+     "u": "https://www.cbssports.com/betting/news/knicks-spurs-prediction-odds-time-2026-christmas-day-nba-picks/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Every NBA Finals rematch to happen on Christmas Day: NY Knicks look to extend champions’ narrow lead",
-     "u": "https://sports.yahoo.com/nba/articles/every-nba-finals-rematch-happen-103000752.html",
-     "f": "Yahoo Sports",
      "alta": false
     },
     {
      "t": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-best-bets/",
+     "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-best-bets/",
      "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "JJ Redick reaffirms belief in Lakers despite Nuggets’ drubbing",
+     "u": "https://sports.yahoo.com/general/articles/jj-redick-reaffirms-belief-lakers-173055448.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Report: DeMar DeRozan's future with Nuggets in doubt after he removes himself from game",
+     "u": "https://sports.yahoo.com/nba/articles/report-demar-derozans-future-nuggets-174253195.html",
+     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
+     "t": "Sporting sem tempo a perder antes da Luz: o plano de Paulo Fonseca para o Natal dos leões",
+     "u": "https://www.abola.pt/noticias/sporting-sem-tempo-a-perder-antes-da-luz-o-plano-de-paulo-fonseca-para-o-natal-dos-leoes-2026122413295918976",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
+     "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
+     "f": "Record",
+     "alta": false
+    },
+    {
      "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
      "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Jamal Murray endiabrado no triunfo dos Nuggets diante dos Lakers",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/los-angeles-lakers-denver-nuggets-ao-minuto",
+     "t": "Dérbi à vista sem dores de cabeça: Sporting na máxima força continua preparação para o jogo com o Benfica",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/derbi-a-vista-sem-dores-de-cabeca-sporting-na-maxima-forca-continua-preparacao-para-o-jogo-com-o-benfica",
      "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "«Dérbi Benfica-Sporting pode gerar consumos entre os 20 e os 30 milhões de euros»",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/derbi-benfica-sporting-pode-gerar-consumos-entre-os-20-e-os-30-milhoes-de-euros",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Engana-se quem pensa que eles já se reformaram: surpreenda-se com os craques que ainda jogam futebol",
-     "u": "https://www.abola.pt/noticias/engana-se-quem-pensa-que-eles-ja-se-reformaram-surpreenda-se-com-os-craques-que-ainda-jogam-futebol-2026122219575412962",
-     "f": "A Bola",
      "alta": false
     }
    ]
@@ -125,15 +125,15 @@
      "alta": false
     },
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
+     "t": "\"Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champions\"",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261224/1004266654/vinicius-llevar-arsenal-siguiente-nivel-ganar-champions.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Aday Mara, un ‘loco’ que aterroriza a la NBA: exhibición bestial y récord sin despeinarse",
-     "u": "https://www.mundodeportivo.com/baloncesto/nba/20261224/1004266502/aday-mara-loco-aterroriza-nba-exhibicion-bestial-record-despeinarse.html",
-     "f": "Mundo Deportivo",
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "f": "Marca",
      "alta": false
     }
    ]
@@ -147,28 +147,28 @@
    },
    "noticias": [
     {
-     "t": "South Africa seamer Ngidi ruled out of Test series against England",
-     "u": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
      "t": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
      "u": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
      "f": "The Guardian",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
-     "u": "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide",
+     "t": "Premier League stars name their team-mates 'firsts'!",
+     "u": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
      "f": "Sky Sports",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
-     "u": "https://www.theguardian.com/sport/2026/dec/23/alison-dos-santos-400m-hurdles-athletics-world-record-holder-karsten-warholm-rai-benjamin",
+     "t": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+     "u": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
      "f": "The Guardian",
-     "alta": false
+     "alta": true
+    },
+    {
+     "t": "Name every team who has played in the Premier League",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c80jgdvdpnvo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": true
     }
    ]
   },
@@ -193,8 +193,14 @@
      "alta": false
     },
     {
-     "t": "Pasillo del campeón: cómo nació uno de los gestos más memorables a nivel mundial y su historia en Argentina",
-     "u": "https://www.ole.com.ar/fuera-de-juego/historia-pasillo-campeon-futbol-argentino-espana-estudiantes-rosario-central-veron-pasillo-gate-espaldas_0_gbRAeTH7Dy.html",
+     "t": "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
+     "u": "https://www.ole.com.ar/boca-juniors/interes-boca-tiago-palacios-tomas-aranda-alan-velasco_0_PK5q18zkca.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Fórmula 1: promocionó a Franco Colapinto en Williams y podría perder su puesto en 2027",
+     "u": "https://www.ole.com.ar/autos/james-vowles-franco-colapinto-christian-horner-williams-red-bull_0_0CXRQ6WTg5.html",
      "f": "Olé",
      "alta": false
     }
@@ -231,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Wendie Renard, plus appelée en équipe de France depuis février 2025 : « Je sais que ce n'est pas une décision sportive »",
-     "u": "https://www.lequipe.fr/Football/Actualites/Wendie-renard-plus-appelee-en-equipe-de-france-depuis-fevrier-2025-je-sais-que-ce-n-est-pas-une-decision-sportive/1753038#at_medium=RSS_feeds",
+     "t": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
+     "u": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "« Une grande fierté et des souvenirs qui ne me quitteront pas » : William Servat, une entente et un silence après son départ du XV de France",
-     "u": "https://www.lequipe.fr/Rugby/Article/-une-grande-fierte-et-des-souvenirs-qui-ne-me-quitteront-pas-william-servat-une-entente-et-un-silence-apres-son-depart-du-xv-de-france/1752987#at_medium=RSS_feeds",
+     "t": "Kvaratskhelia, Drogba, Payet... Le onze des meilleures recrues hivernales de l'histoire de la Ligue 1",
+     "u": "https://www.lequipe.fr/Football/Actualites/Kvaratskhelia-drogba-payet-quels-joueurs-composent-le-onze-des-meilleures-recrues-hivernales-de-l-histoire-de-la-ligue-1/1753077#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -247,24 +253,24 @@
  ],
  "destaques": [
   {
-   "t": "A revanche de Gattuso: do fracasso com a Itália ao brilho na Lazio",
-   "u": "https://www.gazetaesportiva.com/campeonatos/serie-a/gattuso-da-a-volta-por-cima-na-lazio-apos-fracasso-com-a-selecao-italiana/",
-   "f": "Gazeta Esportiva",
+   "t": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
+   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "James Harden on becoming a top-10 assists leader in NBA history: 'It's elite, man'",
-   "u": "https://sports.yahoo.com/nba/articles/james-harden-becoming-top-10-102502022.html",
-   "f": "Yahoo Sports",
-   "alta": true,
+   "t": "Knicks vs. Spurs prediction, odds, time: 2026 Christmas Day NBA picks by proven model",
+   "u": "https://www.cbssports.com/betting/news/knicks-spurs-prediction-odds-time-2026-christmas-day-nba-picks/",
+   "f": "CBS Sports",
+   "alta": false,
    "pais": "US"
   },
   {
-   "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
-   "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
+   "t": "Sporting sem tempo a perder antes da Luz: o plano de Paulo Fonseca para o Natal dos leões",
+   "u": "https://www.abola.pt/noticias/sporting-sem-tempo-a-perder-antes-da-luz-o-plano-de-paulo-fonseca-para-o-natal-dos-leoes-2026122413295918976",
    "f": "A Bola",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
@@ -275,10 +281,10 @@
    "pais": "ES"
   },
   {
-   "t": "South Africa seamer Ngidi ruled out of Test series against England",
-   "u": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england",
-   "f": "Sky Sports",
-   "alta": false,
+   "t": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+   "u": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+   "f": "The Guardian",
+   "alta": true,
    "pais": "GB"
   },
   {
@@ -296,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Wendie Renard, plus appelée en équipe de France depuis février 2025 : « Je sais que ce n'est pas une décision sportive »",
-   "u": "https://www.lequipe.fr/Football/Actualites/Wendie-renard-plus-appelee-en-equipe-de-france-depuis-fevrier-2025-je-sais-que-ce-n-est-pas-une-decision-sportive/1753038#at_medium=RSS_feeds",
+   "t": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
+   "u": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
