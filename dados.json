@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T03:13:15+00:00",
+ "atualizado": "2026-12-25T10:48:18+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,9 +11,21 @@
    },
    "noticias": [
     {
+     "t": "De enxugar folha a reforços: veja cinco missões para o novo diretor de futebol do Atlético-MG",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/25/de-enxugar-folha-a-reforcos-veja-cinco-missoes-para-o-novo-diretor-de-futebol-do-atletico-mg.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
      "t": "Flamengo garante vaga no Super 8, e Franca chega à décima vitória seguida no NBB",
      "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-flamengo-garante-vaga-na-copa-super-8-e-franca-chega-a-dez-vitorias-seguidas/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Alvo de europeus, zagueiro do Grêmio mira sequência no Gauchão: \"Quero mostrar meu futebol\"",
+     "u": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/25/alvo-de-europeus-zagueiro-do-gremio-mira-sequencia-no-gauchao-quero-mostrar-meu-futebol.ghtml",
+     "f": "ge",
      "alta": false
     },
     {
@@ -33,27 +45,27 @@
    },
    "noticias": [
     {
+     "t": "Best NBA Christmas Day odds, parlay: Unwrapping a +600 five-legger featuring Spurs-Knicks & 76ers-Lakers",
+     "u": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Tribe to miss rest of England’s cricket tour of South Africa after eye surgery",
+     "u": "https://sports.yahoo.com/cricket/articles/tribe-miss-rest-england-cricket-102130577.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Endrick refuses to back down! Real Madrid starlet still pushing for January exit as AC Milan prepare €80m offer",
+     "u": "https://sports.yahoo.com/soccer/articles/endrick-refuses-back-down-real-100728161.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
      "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
      "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-tnf-lineups-thursday-night-football-contests/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans, NFL Thursday Night Football",
-     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-eagles-texans-nfl-thursday-night-football/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Dolphins’ Goggles Fix Shows Rookie WR Needs To Focus",
-     "u": "https://sports.yahoo.com/nfl/articles/dolphins-goggles-fix-shows-rookie-025100766.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Eagles go from first to worst in NFL in stunning fourth-down decline",
-     "u": "https://sports.yahoo.com/nfl/articles/eagles-first-worst-nfl-stunning-030148171.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -70,17 +82,11 @@
      "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
      "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
      "f": "Record",
-     "alta": true
-    },
-    {
-     "t": "«Isto é só o começo»: ex-colega aponta Prestianni a Real Madrid, PSG ou Barcelona",
-     "u": "https://www.abola.pt/noticias/isto-e-so-o-comeco-ex-colega-aponta-prestianni-a-real-madrid-psg-ou-barcelona-2026122415545608923",
-     "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
-     "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
+     "t": "Garantem em Itália: Maxi Araújo já tem acordo com o Milan de Rúben Amorim",
+     "u": "https://www.abola.pt/noticias/garantem-em-italia-maxi-araujo-ja-tem-acordo-com-o-milan-de-ruben-amorim-2026122414394527347",
      "f": "A Bola",
      "alta": false
     },
@@ -88,6 +94,12 @@
      "t": "Dérbi à vista sem dores de cabeça: Sporting na máxima força continua preparação para o jogo com o Benfica",
      "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/derbi-a-vista-sem-dores-de-cabeca-sporting-na-maxima-forca-continua-preparacao-para-o-jogo-com-o-benfica",
      "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Balanço de 2026: 10 figuras do futebol internacional",
+     "u": "https://www.abola.pt/noticias/balanco-de-2026-10-figuras-do-futebol-internacional-2026121713395036182",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -101,14 +113,14 @@
    },
    "noticias": [
     {
-     "t": "La Liga F cambia de ritmo: el Real Madrid amenaza al Barça y el negocio busca despegar",
-     "u": "https://www.mundodeportivo.com/futbol/femenino/liga-f/20261224/1004266536/liga-f-cambia-ritmo-real-madrid-amenaza-barca-negocio-busca-despegar.html",
-     "f": "Mundo Deportivo",
+     "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+     "f": "Marca",
      "alta": false
     },
     {
-     "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
      "alta": false
     },
@@ -119,9 +131,9 @@
      "alta": false
     },
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
+     "t": "Raphinha: \"Yo también sueño con la Champions y con ganarlo todo\"",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266653/raphinha-sueno-champions.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -135,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Ipswich fail to reach agreement with England's Barry as new head coach",
-     "u": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-     "f": "Sky Sports",
-     "alta": true
-    },
-    {
-     "t": "Tribe a doubt for England's Boxing Day Test against South Africa",
-     "u": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit | Mark Ramprakash",
-     "u": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+     "t": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
+     "u": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Barry to remain with England as Ipswich move off",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing",
+     "u": "https://www.skysports.com/cricket/news/12040/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+     "u": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+     "u": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -169,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "El calendario deportivo de fin de año con el Boxing Day de la Premier League, la NBA, el tenis y la pelea de Jake Paul en el foco",
-     "u": "https://www.infobae.com/deportes/2026/12/24/el-calendario-deportivo-de-fin-de-ano-con-el-boxing-day-de-la-premier-league-la-nba-el-tenis-y-la-pelea-de-jake-paul-en-el-foco/",
+     "t": "Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oportunidades”",
+     "u": "https://www.infobae.com/deportes/2026/12/25/fue-multicampeona-con-boca-y-paso-de-jugar-sin-estructura-a-formar-a-las-juveniles-argentinas-por-ser-mujeres-no-teniamos-las-mismas-oportunidades/",
      "f": "Infobae",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "La importante oferta que un club de México hizo por Merentiel que Boca rechazó",
-     "u": "https://www.infobae.com/deportes/2026/12/24/la-importante-oferta-que-un-club-de-mexico-hizo-por-merentiel-que-boca-rechazo/",
+     "t": "Las piezas clave de River Plate que Matías Biscay se llevó a Huracán tras dejar el cuerpo técnico de Marcelo Gallardo",
+     "u": "https://www.infobae.com/deportes/2026/12/24/las-piezas-clave-de-river-plate-que-matias-biscay-se-llevo-a-huracan-tras-dejar-el-cuerpo-tecnico-de-marcelo-gallardo/",
      "f": "Infobae",
+     "alta": true
+    },
+    {
+     "t": "La Navidad en la que la Selección fue campeona de la Copa América ante Brasil",
+     "u": "https://www.ole.com.ar/seleccion/seleccion-argentina-brasil-copa-america-nochebuena-navidad_0_lwxvoFAhlb.html",
+     "f": "Olé",
      "alta": false
     },
     {
      "t": "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina",
      "u": "https://www.ole.com.ar/boca-juniors/leandroparedes-ligaprofesional-lionelmessi-theguardian-boca-bombonera-mundial2026-roma_0_kXt6Buai95.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Precios de entradas para el fútbol argentino en 2027",
-     "u": "https://www.ole.com.ar/futbol-primera/afa-entradas-valores-precios-proxima-temporada-pesos-valores_0_Esdy0x3H9g.html",
      "f": "Olé",
      "alta": false
     }
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
-     "u": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds",
+     "t": "À quelle heure et sur quelle chaîne voir New York Knicks-San Antonio Spurs en NBA ?",
+     "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-new-york-knicks-san-antonio-spurs-en-nba/1752852#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Courrier, droits TV et politique : la querelle sans fin dans la gouvernance du football français",
-     "u": "https://www.lequipe.fr/Football/Article/Courrier-droits-tv-et-politique-la-querelle-sans-fin-dans-la-gouvernance-du-football-francais/1753123#at_medium=RSS_feeds",
+     "t": "À quelle heure et sur quelle chaîne voir Los Angeles Lakers-Philadelphia 76ers en NBA ?",
+     "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-los-angeles-lakers-philadelphia-76ers-en-nba/1752907#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,15 +253,15 @@
  ],
  "destaques": [
   {
-   "t": "Flamengo garante vaga no Super 8, e Franca chega à décima vitória seguida no NBB",
-   "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-flamengo-garante-vaga-na-copa-super-8-e-franca-chega-a-dez-vitorias-seguidas/",
-   "f": "Gazeta Esportiva",
+   "t": "De enxugar folha a reforços: veja cinco missões para o novo diretor de futebol do Atlético-MG",
+   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/25/de-enxugar-folha-a-reforcos-veja-cinco-missoes-para-o-novo-diretor-de-futebol-do-atletico-mg.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-   "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-tnf-lineups-thursday-night-football-contests/",
+   "t": "Best NBA Christmas Day odds, parlay: Unwrapping a +600 five-legger featuring Spurs-Knicks & 76ers-Lakers",
+   "u": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
@@ -258,28 +270,28 @@
    "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
    "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
    "f": "Record",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
-   "t": "La Liga F cambia de ritmo: el Real Madrid amenaza al Barça y el negocio busca despegar",
-   "u": "https://www.mundodeportivo.com/futbol/femenino/liga-f/20261224/1004266536/liga-f-cambia-ritmo-real-madrid-amenaza-barca-negocio-busca-despegar.html",
-   "f": "Mundo Deportivo",
+   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Ipswich fail to reach agreement with England's Barry as new head coach",
-   "u": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-   "f": "Sky Sports",
-   "alta": true,
+   "t": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
+   "u": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+   "f": "The Guardian",
+   "alta": false,
    "pais": "GB"
   },
   {
-   "t": "El calendario deportivo de fin de año con el Boxing Day de la Premier League, la NBA, el tenis y la pelea de Jake Paul en el foco",
-   "u": "https://www.infobae.com/deportes/2026/12/24/el-calendario-deportivo-de-fin-de-ano-con-el-boxing-day-de-la-premier-league-la-nba-el-tenis-y-la-pelea-de-jake-paul-en-el-foco/",
+   "t": "Fue multicampeona con Boca y pasó de jugar sin estructura a formar a las juveniles argentinas: “Por ser mujeres no teníamos las mismas oportunidades”",
+   "u": "https://www.infobae.com/deportes/2026/12/25/fue-multicampeona-con-boca-y-paso-de-jugar-sin-estructura-a-formar-a-las-juveniles-argentinas-por-ser-mujeres-no-teniamos-las-mismas-oportunidades/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -290,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
-   "u": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds",
+   "t": "À quelle heure et sur quelle chaîne voir New York Knicks-San Antonio Spurs en NBA ?",
+   "u": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-new-york-knicks-san-antonio-spurs-en-nba/1752852#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
