@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T23:04:36+00:00",
+ "atualizado": "2026-12-25T03:13:15+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -10,18 +10,6 @@
     "es": "Brasil"
    },
    "noticias": [
-    {
-     "t": "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-gestor-de-performance-que-passou-pelo-futebol-espanhol-conheca.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Reedição das finais e reencontro de LeBron com os Lakers: saiba mais sobre a Rodada de Natal da NBA",
-     "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/24/reedicao-das-finais-e-reencontro-de-lebron-com-os-lakers-saiba-mais-sobre-a-rodada-de-natal-da-nba.ghtml",
-     "f": "ge",
-     "alta": false
-    },
     {
      "t": "Flamengo garante vaga no Super 8, e Franca chega à décima vitória seguida no NBB",
      "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-flamengo-garante-vaga-na-copa-super-8-e-franca-chega-a-dez-vitorias-seguidas/",
@@ -45,26 +33,26 @@
    },
    "noticias": [
     {
-     "t": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-betting-advice/",
+     "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-tnf-lineups-thursday-night-football-contests/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Lakers vs. 76ers prediction, odds, time: 2026 NBA picks for Christmas Day from proven model",
-     "u": "https://www.cbssports.com/betting/news/lakers-76ers-prediction-odds-time-2026-nba-picks-christmas-day/",
+     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans, NFL Thursday Night Football",
+     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-eagles-texans-nfl-thursday-night-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Landon Sims has 3 total TDs, Wyoming beats New Mexico 34-26, wins New Mexico Bowl",
-     "u": "https://sports.yahoo.com/college-football/articles/landon-sims-3-total-tds-225942401.html",
+     "t": "Dolphins’ Goggles Fix Shows Rookie WR Needs To Focus",
+     "u": "https://sports.yahoo.com/nfl/articles/dolphins-goggles-fix-shows-rookie-025100766.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Nets' Mikel Brown Jr. ranked No. 4 in NBA.com's latest rookie ladder",
-     "u": "https://sports.yahoo.com/nba/articles/nets-mikel-brown-jr-ranked-224832202.html",
+     "t": "Eagles go from first to worst in NFL in stunning fourth-down decline",
+     "u": "https://sports.yahoo.com/nfl/articles/eagles-first-worst-nfl-stunning-030148171.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,21 +67,21 @@
    },
    "noticias": [
     {
+     "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
+     "f": "Record",
+     "alta": true
+    },
+    {
      "t": "«Isto é só o começo»: ex-colega aponta Prestianni a Real Madrid, PSG ou Barcelona",
      "u": "https://www.abola.pt/noticias/isto-e-so-o-comeco-ex-colega-aponta-prestianni-a-real-madrid-psg-ou-barcelona-2026122415545608923",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Garantem em Itália: Maxi Araújo já tem acordo com o Milan de Rúben Amorim",
-     "u": "https://www.abola.pt/noticias/garantem-em-italia-maxi-araujo-ja-tem-acordo-com-o-milan-de-ruben-amorim-2026122414394527347",
+     "t": "Prestianni sai frustrado e faz mira ao Benfica-Sporting",
+     "u": "https://www.abola.pt/noticias/prestianni-sai-frustrado-e-faz-mira-ao-benfica-sporting-2026122216115556500",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
-     "f": "Record",
      "alta": false
     },
     {
@@ -147,14 +135,14 @@
    },
    "noticias": [
     {
-     "t": "Tribe a doubt for England's Boxing Day Test against South Africa",
-     "u": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+     "t": "Ipswich fail to reach agreement with England's Barry as new head coach",
+     "u": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
      "f": "Sky Sports",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "'Green mamba' - South Africa expect snake of a pitch for second England Test",
-     "u": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-blow",
+     "t": "Tribe a doubt for England's Boxing Day Test against South Africa",
+     "u": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
      "f": "Sky Sports",
      "alta": false
     },
@@ -215,16 +203,16 @@
    },
    "noticias": [
     {
+     "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
+     "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
+     "f": "La Gazzetta dello Sport",
+     "alta": false
+    },
+    {
      "t": "Juve-Napoli, in Serie A arriva la body cam: indossata da un bianconero per il riscaldamento",
      "u": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/07-12-2023/juve-napoli-body-cam-su-un-bianconero-per-il-riscaldamento.shtml",
      "f": "La Gazzetta dello Sport",
-     "alta": true
-    },
-    {
-     "t": "Inter, il piano recupero degli infortunati. Bastoni è il primo a rientrare",
-     "u": "https://www.gazzetta.it/Calcio/Serie-A/Inter/07-12-2023/inter-il-piano-recupero-degli-infortunati-bastoni-scalda-i-motori.shtml",
-     "f": "La Gazzetta dello Sport",
-     "alta": true
+     "alta": false
     }
    ]
   },
@@ -253,24 +241,24 @@
  ],
  "destaques": [
   {
-   "t": "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça",
-   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-gestor-de-performance-que-passou-pelo-futebol-espanhol-conheca.ghtml",
-   "f": "ge",
+   "t": "Flamengo garante vaga no Super 8, e Franca chega à décima vitória seguida no NBB",
+   "u": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/nbb-flamengo-garante-vaga-na-copa-super-8-e-franca-chega-a-dez-vitorias-seguidas/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-   "u": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-betting-advice/",
+   "t": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+   "u": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-tnf-lineups-thursday-night-football-contests/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "«Isto é só o começo»: ex-colega aponta Prestianni a Real Madrid, PSG ou Barcelona",
-   "u": "https://www.abola.pt/noticias/isto-e-so-o-comeco-ex-colega-aponta-prestianni-a-real-madrid-psg-ou-barcelona-2026122415545608923",
-   "f": "A Bola",
-   "alta": false,
+   "t": "Nem Barcelona, nem Real Madrid: Luis Enrique revela o clube que o poderá fazer regressar a Espanha",
+   "u": "https://www.record.pt/multimedia/videos/detalhe/nem-barcelona-nem-real-madrid-luis-enrique-revela-o-clube-que-o-podera-fazer-regressar-a-espanha",
+   "f": "Record",
+   "alta": true,
    "pais": "PT"
   },
   {
@@ -281,10 +269,10 @@
    "pais": "ES"
   },
   {
-   "t": "Tribe a doubt for England's Boxing Day Test against South Africa",
-   "u": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+   "t": "Ipswich fail to reach agreement with England's Barry as new head coach",
+   "u": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
    "f": "Sky Sports",
-   "alta": false,
+   "alta": true,
    "pais": "GB"
   },
   {
@@ -295,10 +283,10 @@
    "pais": "AR"
   },
   {
-   "t": "Juve-Napoli, in Serie A arriva la body cam: indossata da un bianconero per il riscaldamento",
-   "u": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/07-12-2023/juve-napoli-body-cam-su-un-bianconero-per-il-riscaldamento.shtml",
+   "t": "Inter, sprint per Djalò: si punta al blitz prima di Capodanno. Ma Juve e Atletico...",
+   "u": "https://www.gazzetta.it/Calcio/Calciomercato/Inter/07-12-2023/inter-su-djalo-lo-vogliono-anche-juve-e-atletico-la-trattativa.shtml",
    "f": "La Gazzetta dello Sport",
-   "alta": true,
+   "alta": false,
    "pais": "IT"
   },
   {
