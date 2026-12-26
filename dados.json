@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T23:08:25+00:00",
+ "atualizado": "2026-12-26T03:08:01+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -14,18 +14,6 @@
      "t": "Palmeiras fecha 2026 com títulos e melhor aproveitamento entre clubes da Série A",
      "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-fecha-2026-com-titulos-e-melhor-aproveitamento-entre-clubes-da-serie-a/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Torcida do Flamengo elege vitória sobre o Cruzeiro na Libertadores como o melhor jogo de 2026; veja votação",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/torcida-do-flamengo-elege-vitoria-sobre-o-cruzeiro-na-libertadores-como-o-melhor-jogo-de-2026-veja-votacao.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Wembanyama anota 41 pontos, e Spurs vencem Knicks no Madison Square Garden",
-     "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/25/wembanyama-anota-41-pontos-e-spurs-vencem-knicks-no-madison-square-garden.ghtml",
-     "f": "ge",
      "alta": false
     },
     {
@@ -45,13 +33,7 @@
    },
    "noticias": [
     {
-     "t": "Lakers’ JJ Redick gets 100% real on LeBron James, Austin Reaves’ relationship ahead of Christmas game",
-     "u": "https://sports.yahoo.com/nba/articles/lakers-jj-redick-gets-100-224353381.html",
-     "f": "Yahoo Sports",
-     "alta": true
-    },
-    {
-     "t": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
+     "t": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
      "u": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
      "f": "CBS Sports",
      "alta": false
@@ -63,8 +45,14 @@
      "alta": false
     },
     {
-     "t": "Bucks terminate Gary Trent Jr.'s contract after NBA cap-circumvention probe",
-     "u": "https://sports.yahoo.com/nba/articles/bucks-terminate-gary-trent-jr-225744650.html",
+     "t": "‘Austin Reaves Is SICK of LeFlop,’ ‘He’s Not Wrong’ — NBA Fans Side With Lakers Guard After He Mocks LeBron James for Flopping on Christmas",
+     "u": "https://sports.yahoo.com/nba/articles/austin-reaves-sick-leflop-not-023413206.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
+     "u": "https://sports.yahoo.com/nba/articles/christmas-family-time-lebron-bronny-024235884.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -82,24 +70,24 @@
      "t": "Boston Celtics esmagam Miami Heat com números impressionantes e Neemias Queta em bom plano",
      "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/boston-celtics-miami-heat-em-direto-neemias-queta-em-acao",
      "f": "Record",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "José Chieira: «A forma como os poderes se afetam no FC Porto e no Sporting é claramente diferente»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/jose-chieira-a-forma-como-os-poderes-se-afetam-no-fc-porto-e-no-sporting-e-claramente-diferente",
+     "t": "Luto em Itália: jogador de 19 anos morre durante o sono",
+     "u": "https://www.abola.pt/noticias/luto-em-italia-jogador-de-19-anos-morre-durante-o-sono-2026122518513207147",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Raphinha ambiciona «ganhar tudo» no Barcelona e aponta a Messi: «Se continuar assim...»",
+     "u": "https://www.abola.pt/noticias/raphinha-ambiciona-ganhar-tudo-no-barcelona-e-aponta-a-messi-se-continuar-assim-2026122514465846174",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Inclusão adoça Natal de Pana Napana: Como o ex-internacional guineense ganhou nova vida",
+     "u": "https://www.record.pt/futebol/futebol-nacional/detalhe/inclusao-adoca-natal-de-pana-napana-como-o-ex-internacional-guineense-ganhou-nova-vida",
      "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Internacional português pisca o olho a Amorim: «Milan é um grandíssimo clube»",
-     "u": "https://www.abola.pt/noticias/internacional-portugues-pisca-o-olho-a-amorim-milan-e-um-grandissimo-clube-2026122522013431671",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Mbappé persegue registo de Ronaldo no Real Madrid",
-     "u": "https://www.abola.pt/noticias/mbappe-persegue-registo-de-ronaldo-no-real-madrid-2026122517530848480",
-     "f": "A Bola",
      "alta": false
     }
    ]
@@ -116,25 +104,25 @@
      "t": "La segunda paliza más bestia en la historia de la NBA en Navidad: los Celtics humillan a los Heat",
      "u": "https://www.mundodeportivo.com/baloncesto/nba/20261225/1004266853/heat-celtics.html",
      "f": "Mundo Deportivo",
-     "alta": false
+     "alta": true
     },
     {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
-     "alta": false
+     "alta": true
     },
     {
      "t": "En Inglaterra vinculan a un nuevo central con el Barça",
      "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266764/inglaterra-vinculan-nuevo-central-barca.html",
      "f": "Mundo Deportivo",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "t": "Así ha felicitado el Barça las fiestas a todos los culés",
+     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/asi-felicitado-barca-fiestas-todos-cules-video.html",
      "f": "Marca",
-     "alta": false
+     "alta": true
     }
    ]
   },
@@ -181,18 +169,6 @@
    },
    "noticias": [
     {
-     "t": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial",
-     "u": "https://www.ole.com.ar/boca-juniors/obsesion-boca-estrellas-futbol-yamal-vinicius-evra-gatusso_0_BAiyU3FkLm.html",
-     "f": "Olé",
-     "alta": true
-    },
-    {
-     "t": "Más del Ascenso que de Primera: el Top 10 de los goleadores 2026 en todo el fútbol argentino y los dos asteriscos...",
-     "u": "https://www.ole.com.ar/futbol-primera/ranking-top-10-goleadores-futbolargentino-2026-asteriscos-martin-pino-tarragona-luis-silba-merentiel-alex-arce-modica-ronaldo-martinez-jordy-caicedo_0_26kARZ7qjE.html",
-     "f": "Olé",
-     "alta": true
-    },
-    {
      "t": "River Plate busca dar otro golpe en el mercado de pases: inició gestiones por un goleador que disputó el Mundial 2026",
      "u": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
      "f": "Infobae",
@@ -202,6 +178,18 @@
      "t": "La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes",
      "u": "https://www.infobae.com/deportes/2026/12/25/la-navidad-de-las-figuras-de-boca-juniors-y-river-plate-la-fiesta-de-di-lollo-el-asado-de-otamendi-y-la-foto-familiar-de-paredes/",
      "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "El posteo navideño de Salah que desató la polémica y la banca de un ex Liverpool",
+     "u": "https://www.ole.com.ar/futbol-internacional/posteo-navidad-navideno-mohamed-salah-criticas-turquia-defensa-banca-ex-liverpool-dejan-lovren-companero-dijo-paso_0_MgHRNMwGXO.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "El juvenil de River que seguirá jugando en Flamengo",
+     "u": "https://www.ole.com.ar/river-plate/river-plate-juan-sayago_0_7eyN6HGR1X.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -238,24 +226,24 @@
    "pais": "BR"
   },
   {
-   "t": "Lakers’ JJ Redick gets 100% real on LeBron James, Austin Reaves’ relationship ahead of Christmas game",
-   "u": "https://sports.yahoo.com/nba/articles/lakers-jj-redick-gets-100-224353381.html",
-   "f": "Yahoo Sports",
-   "alta": true,
+   "t": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
+   "u": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "f": "CBS Sports",
+   "alta": false,
    "pais": "US"
   },
   {
    "t": "Boston Celtics esmagam Miami Heat com números impressionantes e Neemias Queta em bom plano",
    "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/boston-celtics-miami-heat-em-direto-neemias-queta-em-acao",
    "f": "Record",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
    "t": "La segunda paliza más bestia en la historia de la NBA en Navidad: los Celtics humillan a los Heat",
    "u": "https://www.mundodeportivo.com/baloncesto/nba/20261225/1004266853/heat-celtics.html",
    "f": "Mundo Deportivo",
-   "alta": false,
+   "alta": true,
    "pais": "ES"
   },
   {
@@ -266,10 +254,10 @@
    "pais": "GB"
   },
   {
-   "t": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial",
-   "u": "https://www.ole.com.ar/boca-juniors/obsesion-boca-estrellas-futbol-yamal-vinicius-evra-gatusso_0_BAiyU3FkLm.html",
-   "f": "Olé",
-   "alta": true,
+   "t": "River Plate busca dar otro golpe en el mercado de pases: inició gestiones por un goleador que disputó el Mundial 2026",
+   "u": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
+   "f": "Infobae",
+   "alta": false,
    "pais": "AR"
   },
   {
