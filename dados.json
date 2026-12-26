@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T16:31:41+00:00",
+ "atualizado": "2026-12-26T20:58:42+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
+     "t": "Newcastle x Manchester City - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
+     "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês",
+     "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-newcastle-e-manchester-city-pelo-campeonato-ingles/",
+     "f": "Gazeta Esportiva",
+     "alta": true
+    },
+    {
+     "t": "Como técnico do sub-20 do Atlético-MG projeta atacante elogiado por ex-Real Madrid",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/como-tecnico-do-sub-20-do-atletico-mg-projeta-atacante-elogiado-por-ex-real-madrid.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
      "t": "Barça embalado ameaça Real Madrid com mais um ano sem títulos",
      "u": "https://www.gazetaesportiva.com/campeonatos/laliga/barca-embalado-ameaca-real-madrid-com-mais-um-ano-sem-titulos/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Flamengo chega a acordo com o River Plate para renovar empréstimo de Juan Sayago",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/26/flamengo-chega-a-acordo-com-o-river-plate-para-renovar-emprestimo-de-juan-sayago.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Rei da América 2026: Gómez e Flaco, do Palmeiras, concorrem com Messi e Paredes",
-     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/rei-da-america-2026-gomez-e-flaco-do-palmeiras-concorrem-com-messi-e-paredes.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Palmeiras fecha 2026 com títulos e melhor aproveitamento entre clubes da Série A",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-fecha-2026-com-titulos-e-melhor-aproveitamento-entre-clubes-da-serie-a/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
+     "t": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
+     "u": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
      "t": "Use DraftKings promo code to get $150 bonus bets for Bengals-Colts, Commanders-Vikings, NFL, college football",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-bengals-colts-commanders-vikings-nfl-college-football/",
+     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bengals-colts-commanders-vikings-nfl-college-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 26",
-     "u": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-december-26/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Bavuma battles before England dismiss SA for 247",
-     "u": "https://sports.yahoo.com/cricket/articles/bavuma-battles-england-dismiss-sa-154234816.html",
+     "t": "Bayern Munich make enquiries over Manchester United forward Marcus Rashford",
+     "u": "https://sports.yahoo.com/soccer/articles/bayern-munich-enquiries-over-manchester-204300017.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "“Beyond Ridiculous” – Coco Gauff’s Ex-Coach Brutally Slams Baylor Over Signing ATP World No. 194 Amid Raging College Tennis Debate",
-     "u": "https://sports.yahoo.com/college-sports/articles/beyond-ridiculous-coco-gauff-ex-160850463.html",
+     "t": "Hurt, Lady Wolves eager for Mid-America challenges",
+     "u": "https://sports.yahoo.com/womens-college-basketball/articles/hurt-lady-wolves-eager-mid-205100285.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
+     "t": "FC Porto B: «O grupo apresentou-se revoltado, triste e desiludido»",
+     "u": "https://www.abola.pt/noticias/fc-porto-b-o-grupo-apresentou-se-revoltado-triste-e-desiludido-2026122616555601306",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
      "t": "«Hamilton ameaçou o estatuto de menino bonito de Leclerc na Ferrari»",
      "u": "https://www.abola.pt/noticias/hamilton-ameacou-o-estatuto-de-menino-bonito-de-leclerc-na-ferrari-2026122614305748845",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Extremo do Cruzeiro comenta conversas com o Benfica: «Entreguei-as ao meu empresário...»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/extremo-do-cruzeiro-comenta-conversas-com-o-benfica-entreguei-as-ao-meu-empresario",
+     "t": "Há portugueses que vão ao Dubai ver as vistas e tirar fotografias com arranha-céus, outros procuram troféus nos Globe Soccer Awards",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/ha-portugueses-que-vao-ao-dubai-ver-as-vistas-e-tirar-fotografias-com-arranha-ceus-outros-procuram-trofeus-nos-globe-soccer-awards",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Extremo do Cruzeiro e o interesse do Benfica: «Está a ser tratado pelo meu empresário»",
-     "u": "https://www.abola.pt/noticias/extremo-do-cruzeiro-e-o-interesse-do-benfica-esta-a-ser-tratado-pelo-meu-empresario-2026122614103780728",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Clubes da Premier League podem tentar acordo por Samu antes de renovar com o FC Porto",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/clubes-da-premier-league-podem-tentar-acordo-por-samu-antes-de-renovar-com-o-fc-porto",
+     "t": "Plantel do PSG foi comer gelados na Turquia... e Nuno Mendes foi um dos que 'sofreu'",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/plantel-do-psg-foi-comer-gelados-na-turquia-e-nuno-mendes-foi-um-dos-que-sofreu",
      "f": "Record",
      "alta": false
     }
@@ -113,12 +113,6 @@
    },
    "noticias": [
     {
-     "t": "Simeone: en Italia ven un dominó de fichas que afecta a Atlético, Juventus, Nápoles y Al-Hilal",
-     "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261226/1004266899/simeone-italia-ven-domino-fichas-afecta-atletico-juventus-napoles-hilal.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "El Barça-Real Madrid de Navidad se verá en abierto",
      "u": "https://www.mundodeportivo.com/baloncesto/acb/20261226/1004266882/barca-real-madrid-navidad-vera-abierto.html",
      "f": "Mundo Deportivo",
@@ -128,6 +122,12 @@
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Antonio Pérez, tras ser nombrado Mejor jugador del Mundo: \"Quiero la Champions con el Barça\"",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266960/antonio-perez-nombrado-mejor-jugador-mundo-quiero-champions-barca.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -147,12 +147,6 @@
    },
    "noticias": [
     {
-     "t": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-     "u": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-     "f": "The Guardian",
-     "alta": true
-    },
-    {
      "t": "Bavuma battles before England dismiss South Africa for 247",
      "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
@@ -165,9 +159,15 @@
      "alta": false
     },
     {
-     "t": "England shred SA top order before battling Bavuma fifty and Root injury scare",
-     "u": "https://www.skysports.com/cricket/news/12040/13627528/england-shred-south-africa-top-order-on-day-one-of-second-test-before-battling-temba-bavuma-fifty-and-joe-root-scare",
-     "f": "Sky Sports",
+     "t": "Newcastle United v Manchester City: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "En el Olimpia de Francia, el fútbol casi no existe: Mbappé terminó noveno",
-     "u": "https://www.ole.com.ar/poli/kylianmbappe-paulseixas-lequipe-championdeschampionsfrance_0_EiUeN2QiOz.html",
+     "t": "La jugada de Pochettino para salvar al Manchester United: ¿va por el delantero de la gran polémica del Mundial 2026?",
+     "u": "https://www.ole.com.ar/futbol-internacional/delantero-pochettino-manchester-united-polemica-mundial_0_LgcD3qSY15.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "El nuevo reconocimiento mundial a la Bombonera que enorgullece a Boca",
-     "u": "https://www.ole.com.ar/boca-juniors/nuevo-reconocimiento-mundial-bombonera-boca_0_9Z5TuugDhq.html",
+     "t": "Crystal Palace vs. Arsenal, por la Premier League: día, horario, posibles formaciones y dónde ver",
+     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/crystal-palace-vs-arsenal-horario-tv-formaciones-premier-league_0_llrQlMSmZT.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "River Plate busca dar otro golpe en el mercado de pases: inició gestiones por un goleador que disputó el Mundial 2026",
-     "u": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
+     "t": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
+     "u": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes",
-     "u": "https://www.infobae.com/deportes/2026/12/25/la-navidad-de-las-figuras-de-boca-juniors-y-river-plate-la-fiesta-de-di-lollo-el-asado-de-otamendi-y-la-foto-familiar-de-paredes/",
+     "t": "“Un dolor que resulta inexplicable”: conmoción en Italia por la muerte de un futbolista de 19 años",
+     "u": "https://www.infobae.com/deportes/2026/12/26/un-dolor-que-resulta-inexplicable-conmocion-en-italia-por-la-muerte-de-un-futbolista-de-19-anos/",
      "f": "Infobae",
      "alta": false
     }
@@ -227,47 +227,69 @@
      "alta": false
     }
    ]
+  },
+  {
+   "pais": "FR",
+   "nome": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia"
+   },
+   "noticias": [
+    {
+     "t": "Rattrapé par Hull City, Liverpool reste au pied du podium de la Premier League",
+     "u": "https://www.lequipe.fr/Football/Actualites/Rattrape-par-hull-city-liverpool-reste-au-pied-du-podium-de-la-premier-league/1753311#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    },
+    {
+     "t": "Paul Seixas, élu champion des champions France 2026 : « Je ne suis plus le gamin qui regarde la télé, je suis le gamin dans la télé »",
+     "u": "https://www.lequipe.fr/Cyclisme-sur-route/Article/Grand-recit-paul-seixas-elu-champion-des-champions-france-2026-je-ne-suis-plus-le-gamin-qui-regarde-la-tele-je-suis-le-gamin-dans-la-tele/1753206#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    }
+   ]
   }
  ],
  "destaques": [
   {
-   "t": "Barça embalado ameaça Real Madrid com mais um ano sem títulos",
-   "u": "https://www.gazetaesportiva.com/campeonatos/laliga/barca-embalado-ameaca-real-madrid-com-mais-um-ano-sem-titulos/",
-   "f": "Gazeta Esportiva",
-   "alta": false,
+   "t": "Newcastle x Manchester City - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
+   "f": "ge",
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Use DraftKings promo code to get $150 bonus bets for Bengals-Colts, Commanders-Vikings, NFL, college football",
-   "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-bengals-colts-commanders-vikings-nfl-college-football/",
+   "t": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
+   "u": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "«Hamilton ameaçou o estatuto de menino bonito de Leclerc na Ferrari»",
-   "u": "https://www.abola.pt/noticias/hamilton-ameacou-o-estatuto-de-menino-bonito-de-leclerc-na-ferrari-2026122614305748845",
+   "t": "FC Porto B: «O grupo apresentou-se revoltado, triste e desiludido»",
+   "u": "https://www.abola.pt/noticias/fc-porto-b-o-grupo-apresentou-se-revoltado-triste-e-desiludido-2026122616555601306",
    "f": "A Bola",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
-   "t": "Simeone: en Italia ven un dominó de fichas que afecta a Atlético, Juventus, Nápoles y Al-Hilal",
-   "u": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261226/1004266899/simeone-italia-ven-domino-fichas-afecta-atletico-juventus-napoles-hilal.html",
+   "t": "El Barça-Real Madrid de Navidad se verá en abierto",
+   "u": "https://www.mundodeportivo.com/baloncesto/acb/20261226/1004266882/barca-real-madrid-navidad-vera-abierto.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-   "u": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
-   "f": "The Guardian",
-   "alta": true,
+   "t": "Bavuma battles before England dismiss South Africa for 247",
+   "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC Sport",
+   "alta": false,
    "pais": "GB"
   },
   {
-   "t": "En el Olimpia de Francia, el fútbol casi no existe: Mbappé terminó noveno",
-   "u": "https://www.ole.com.ar/poli/kylianmbappe-paulseixas-lequipe-championdeschampionsfrance_0_EiUeN2QiOz.html",
+   "t": "La jugada de Pochettino para salvar al Manchester United: ¿va por el delantero de la gran polémica del Mundial 2026?",
+   "u": "https://www.ole.com.ar/futbol-internacional/delantero-pochettino-manchester-united-polemica-mundial_0_LgcD3qSY15.html",
    "f": "Olé",
    "alta": false,
    "pais": "AR"
@@ -278,6 +300,13 @@
    "f": "La Gazzetta dello Sport",
    "alta": false,
    "pais": "IT"
+  },
+  {
+   "t": "Rattrapé par Hull City, Liverpool reste au pied du podium de la Premier League",
+   "u": "https://www.lequipe.fr/Football/Actualites/Rattrape-par-hull-city-liverpool-reste-au-pied-du-podium-de-la-premier-league/1753311#at_medium=RSS_feeds",
+   "f": "L'Équipe",
+   "alta": false,
+   "pais": "FR"
   }
  ],
  "jogos": []
