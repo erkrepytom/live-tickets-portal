@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T03:08:01+00:00",
+ "atualizado": "2026-12-26T10:17:40+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -21,6 +21,18 @@
      "u": "https://www.gazetaesportiva.com/futebol/mercado/ex-inter-e-porto-atacante-walter-vai-disputar-a-quinta-divisao-do-campeonato-paulista/",
      "f": "Gazeta Esportiva",
      "alta": false
+    },
+    {
+     "t": "Santos aposta na Libertadores para recuperar os mais de 7 mil inscritos perdidos no programa Sócio Rei",
+     "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/26/santos-aposta-na-libertadores-para-recuperar-os-mais-de-7-mil-inscritos-perdidos-no-programa-socio-rei.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Com investimento de R$ 200 milhões, ataque tem piores médias de gols do Atlético-MG no século",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/com-investimento-de-r-200-milhoes-ataque-tem-piores-medias-de-gols-do-atletico-mg-no-seculo.ghtml",
+     "f": "ge",
+     "alta": false
     }
    ]
   },
@@ -33,9 +45,15 @@
    },
    "noticias": [
     {
-     "t": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
-     "u": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-     "f": "CBS Sports",
+     "t": "Today in Boston Celtics history: NBA's first All-Black starting five",
+     "u": "https://sports.yahoo.com/nba/articles/today-boston-celtics-history-nbas-100157672.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Report – Tottenham Join Race to Sign Inter Star Striker in January",
+     "u": "https://sports.yahoo.com/soccer/articles/report-tottenham-join-race-sign-100500289.html",
+     "f": "Yahoo Sports",
      "alta": false
     },
     {
@@ -45,15 +63,9 @@
      "alta": false
     },
     {
-     "t": "‘Austin Reaves Is SICK of LeFlop,’ ‘He’s Not Wrong’ — NBA Fans Side With Lakers Guard After He Mocks LeBron James for Flopping on Christmas",
-     "u": "https://sports.yahoo.com/nba/articles/austin-reaves-sick-leflop-not-023413206.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
-     "u": "https://sports.yahoo.com/nba/articles/christmas-family-time-lebron-bronny-024235884.html",
-     "f": "Yahoo Sports",
+     "t": "Lakers vs. 76ers prediction, odds, time: 2026 NBA picks for Christmas Day from proven model",
+     "u": "https://www.cbssports.com/betting/news/lakers-76ers-prediction-odds-game-time-2026-christmas-day-nba-picks-lebron-james-return-to-los-angeles/",
+     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -67,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Boston Celtics esmagam Miami Heat com números impressionantes e Neemias Queta em bom plano",
-     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/boston-celtics-miami-heat-em-direto-neemias-queta-em-acao",
+     "t": "Do Benfica-Sporting à Premier League: que jogos de futebol pode seguir entre o Natal e a passagem de Ano",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/do-benfica-sporting-a-premier-league-que-jogos-de-futebol-pode-seguir-entre-o-natal-e-a-passagem-de-ano",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Luto em Itália: jogador de 19 anos morre durante o sono",
-     "u": "https://www.abola.pt/noticias/luto-em-italia-jogador-de-19-anos-morre-durante-o-sono-2026122518513207147",
+     "t": "Olise e Camavinga celebram Natal na NBA",
+     "u": "https://www.abola.pt/noticias/olise-e-camavinga-celebram-natal-na-nba-2026122609001127051",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Raphinha ambiciona «ganhar tudo» no Barcelona e aponta a Messi: «Se continuar assim...»",
-     "u": "https://www.abola.pt/noticias/raphinha-ambiciona-ganhar-tudo-no-barcelona-e-aponta-a-messi-se-continuar-assim-2026122514465846174",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Inclusão adoça Natal de Pana Napana: Como o ex-internacional guineense ganhou nova vida",
-     "u": "https://www.record.pt/futebol/futebol-nacional/detalhe/inclusao-adoca-natal-de-pana-napana-como-o-ex-internacional-guineense-ganhou-nova-vida",
+     "t": "Diogo Costa: «Ganhar uma Champions pelo FC Porto... Choraria por horas»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/fc-porto/detalhe/diogo-costa-ganhar-uma-champions-pelo-fc-porto-choraria-por-horas",
      "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Momento de aflição na NBA: dançarina dos Miami Heat sofre convulsões durante atuação",
+     "u": "https://www.abola.pt/noticias/momento-de-aflicao-na-nba-dancarina-dos-miami-heat-sofre-convulsoes-durante-atuacao-2026122515092930690",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -104,25 +116,25 @@
      "t": "La segunda paliza más bestia en la historia de la NBA en Navidad: los Celtics humillan a los Heat",
      "u": "https://www.mundodeportivo.com/baloncesto/nba/20261225/1004266853/heat-celtics.html",
      "f": "Mundo Deportivo",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "El Barça-Real Madrid de Navidad se verá en abierto",
+     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261226/1004266882/barca-real-madrid-navidad-vera-abierto.html",
+     "f": "Mundo Deportivo",
+     "alta": false
     },
     {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "En Inglaterra vinculan a un nuevo central con el Barça",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266764/inglaterra-vinculan-nuevo-central-barca.html",
-     "f": "Mundo Deportivo",
-     "alta": true
-    },
-    {
-     "t": "Así ha felicitado el Barça las fiestas a todos los culés",
-     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/asi-felicitado-barca-fiestas-todos-cules-video.html",
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
-     "alta": true
+     "alta": false
     }
    ]
   },
@@ -135,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
-     "u": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+     "t": "South Africa v England: second men’s cricket Test, day one – live",
+     "u": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing",
-     "u": "https://www.skysports.com/cricket/news/12040/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-     "u": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
-     "u": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+     "t": "NBA Christmas 2026: Wembanyama pours in 41 as Spurs, Celtics, Sixers, Thunder and Nuggets win",
+     "u": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
      "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "South Africa 72-4 at lunch as England seamers strike in morning session LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13627435/south-africa-vs-england-second-test-day-one-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Scorecard: South Africa vs England, second Test, Centurion",
+     "u": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,14 +193,14 @@
      "alta": false
     },
     {
-     "t": "El posteo navideño de Salah que desató la polémica y la banca de un ex Liverpool",
-     "u": "https://www.ole.com.ar/futbol-internacional/posteo-navidad-navideno-mohamed-salah-criticas-turquia-defensa-banca-ex-liverpool-dejan-lovren-companero-dijo-paso_0_MgHRNMwGXO.html",
+     "t": "Calendario de la Fórmula 1: la agenda de Franco Colapinto para el 2027",
+     "u": "https://www.ole.com.ar/autos/calendario-formula-1-agenda-franco-colapinto-2027_0_xLEFbHB9KK.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "El juvenil de River que seguirá jugando en Flamengo",
-     "u": "https://www.ole.com.ar/river-plate/river-plate-juan-sayago_0_7eyN6HGR1X.html",
+     "t": "Traigan copas: todos los campeones del fútbol argentino en 2026",
+     "u": "https://www.ole.com.ar/futbol-primera/repaso-campeones-futbol-argentino-2026-primera-ascenso-boca-lanus-river-belgrano-rosario-central-estudiantes-godoy-cruz-san-martin-formosa-excursionsitas-lujan_0_FBDG9qCGLF.html",
      "f": "Olé",
      "alta": false
     }
@@ -226,15 +238,15 @@
    "pais": "BR"
   },
   {
-   "t": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
-   "u": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "f": "CBS Sports",
+   "t": "Today in Boston Celtics history: NBA's first All-Black starting five",
+   "u": "https://sports.yahoo.com/nba/articles/today-boston-celtics-history-nbas-100157672.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Boston Celtics esmagam Miami Heat com números impressionantes e Neemias Queta em bom plano",
-   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/boston-celtics-miami-heat-em-direto-neemias-queta-em-acao",
+   "t": "Do Benfica-Sporting à Premier League: que jogos de futebol pode seguir entre o Natal e a passagem de Ano",
+   "u": "https://www.record.pt/multimedia/videos/detalhe/do-benfica-sporting-a-premier-league-que-jogos-de-futebol-pode-seguir-entre-o-natal-e-a-passagem-de-ano",
    "f": "Record",
    "alta": false,
    "pais": "PT"
@@ -243,12 +255,12 @@
    "t": "La segunda paliza más bestia en la historia de la NBA en Navidad: los Celtics humillan a los Heat",
    "u": "https://www.mundodeportivo.com/baloncesto/nba/20261225/1004266853/heat-celtics.html",
    "f": "Mundo Deportivo",
-   "alta": true,
+   "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
-   "u": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+   "t": "South Africa v England: second men’s cricket Test, day one – live",
+   "u": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
