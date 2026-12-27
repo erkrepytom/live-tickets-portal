@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T07:23:57+00:00",
+ "atualizado": "2026-12-27T15:27:39+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
-     "u": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
-     "f": "ESPN Brasil",
+     "t": "Venda de ingressos para Palmeiras x Flamengo na Supercopa começa nesta segunda-feira; veja detalhes",
+     "u": "https://www.gazetaesportiva.com/campeonatos/supercopa-do-brasil/venda-de-ingressos-para-palmeiras-x-flamengo-na-supercopa-comeca-nesta-segunda-feira-veja-detalhes/",
+     "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-     "u": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-     "f": "ESPN Brasil",
+     "t": "Veja como foi o último treino do Crystal Palace para receber o líder Arsenal pela Premier League",
+     "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-como-foi-o-ultimo-treinod-do-crystal-palace-para-receber-o-lider-arsenal-pela-premier-league/",
+     "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Entenda os motivos para Palmeiras contratar Lucas Barbosa e usar \"cláusula Real Madrid\" com Belé",
-     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/entenda-os-motivos-para-palmeiras-contratar-lucas-barbosa-e-usar-clausula-real-madrid-com-bele.ghtml",
+     "t": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Time forte x dívida: Santos precisa reduzir folha salarial, mas esbarra em projeto para Libertadores",
-     "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/time-forte-x-divida-santos-precisa-reduzir-folha-salarial-mas-esbarra-em-projeto-para-libertadores.ghtml",
+     "t": "Coventry City x Chelsea - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Real Madrid in talks with La Liga club over loan of young midfield prodigy",
-     "u": "https://sports.yahoo.com/soccer/articles/real-madrid-talks-la-liga-070000131.html",
+     "t": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
+     "u": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
+     "f": "CBS Sports",
+     "alta": true
+    },
+    {
+     "t": "(Video): What Joao Pedro did in goal celebration shows something about Chelsea’s squad",
+     "u": "https://sports.yahoo.com/soccer/articles/video-joao-pedro-did-goal-150900787.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
-     "u": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
+     "t": "Rumoured PSG €100m interest in Serie A attacker doesn’t ring true",
+     "u": "https://sports.yahoo.com/soccer/articles/rumoured-psg-100m-interest-serie-150800885.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Use FanDuel promo code to get $150 in bonus bets for Chiefs vs. 49ers, Jaguars vs. Cowboys, Sunday NFL Week 16",
+     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets",
-     "u": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-     "f": "ESPN",
-     "alta": false
-    },
-    {
-     "t": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-     "u": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-     "f": "ESPN NBA",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Vítor Pereira: «Em Inglaterra, Marco Silva teve a estabilidade que faltou a Ruben Amorim»",
-     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/vitor-pereira-em-inglaterra-marco-silva-teve-a-estabilidade-que-faltou-a-ruben-amorim",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Vítor Pereira de olhos postos no regresso a Inglaterra: «Preciso de mudar a imagem do bombeiro»",
-     "u": "https://www.record.pt/internacional/detalhe/vitor-pereira-de-olhos-postos-no-regresso-a-inglaterra-preciso-de-mudar-a-imagem-do-bombeiro",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Mercado Sporting: central da Juventus oferecido, mas leão tem outro plano",
-     "u": "https://www.abola.pt/noticias/mercado-sporting-central-da-juventus-oferecido-mas-leao-tem-outro-plano-2026122519112970270",
+     "t": "Benfica: Schjelderup promete aquecer mercado de inverno em Inglaterra",
+     "u": "https://www.abola.pt/noticias/benfica-schjelderup-promete-aquecer-mercado-de-inverno-em-inglaterra-2026122714142399411",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Adeptos do Botafogo querem saída de ex-Benfica",
-     "u": "https://www.abola.pt/noticias/adeptos-do-botafogo-querem-saida-de-ex-benfica-2026122519503755651",
+     "t": "«Cresci num bairro difícil»: Leão abre o livro e vai de Sporting a Milan... e Ronaldo",
+     "u": "https://www.abola.pt/noticias/cresci-num-bairro-dificil-leao-abre-o-livro-e-vai-de-sporting-a-milan-e-ronaldo-2026122714312477193",
      "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Coventry-Chelsea, em direto",
+     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/coventry-chelsea-em-direto",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Oficial: Benfica anuncia renovação com jovem promessa do Seixal",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/oficial-benfica-anuncia-renovacao-com-jovem-promessa-do-seixal",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -119,12 +119,6 @@
      "alta": false
     },
     {
-     "t": "El Madrid de Mou, el que más lejos está del Barça desde la Navidad de 2017 en la Liga",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004266604/madrid-mou-lejos-barca-2017.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
@@ -134,6 +128,12 @@
      "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
      "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "3-0: El Barça empieza LaLiga FC Futures con un recital",
+     "u": "https://www.mundodeportivo.com/futbol/20261227/1004267166/barca-empieza-laliga-fc-futures.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Bavuma battles before England dismiss South Africa for 247",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-     "u": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+     "t": "South Africa v England: second Test, day two – live",
+     "u": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Ground staff remove boundary stakes after injury to England captain Joe Root",
-     "u": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
-     "f": "The Guardian",
+     "t": "South Africa two down after taking narrow lead over England LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+     "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-     "u": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "'England have a problem!' - South Africa rip through top order early on day two!",
+     "u": "https://www.skysports.com/watch/video/13627793/south-africa-vs-england-2nd-test-duckett-removed-early-after-beauty-from-rabada",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
+     "u": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
+     "f": "The Guardian",
      "alta": false
     }
    ]
@@ -181,27 +181,27 @@
    },
    "noticias": [
     {
+     "t": "Sin lugar en Inglaterra, Garnacho aparece en el radar de la Roma",
+     "u": "https://www.ole.com.ar/futbol-internacional/lugar-inglaterra-garnacho-radar-roma-italia-chelsea-aston-villa-inglaterra-mercado-pases_0_vcH92URyAR.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Operativo salida: Boca ya acordó tres préstamos de la lista de prescindibles del Vasco",
+     "u": "https://www.ole.com.ar/boca-juniors/operativo-salida-boca-acordo-prestamos-lista-prescindibles-vasco_0_ECQsH1zy4j.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "La prohibición de “nueve días” que afecta a Alpine y el resto de los equipos de Fórmula 1 hasta el inicio del nuevo año",
+     "u": "https://www.infobae.com/deportes/2026/12/27/la-prohibicion-de-nueve-dias-que-afecta-a-alpine-y-el-resto-de-los-equipos-de-formula-1-hasta-el-inicio-del-nuevo-ano/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
      "u": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
      "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Video: el jugador del Real Madrid que tuvo que ser evacuado de un recital por una avalancha de fanáticos",
-     "u": "https://www.ole.com.ar/futbol-internacional/video-yan-diomande-real-madrid-costa-marfil-evacuado-recital-paso_0_aIIArSAoOA.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Del segundo blooper seguido de Donnarumma al tenso cruce de Enzo Fernández con un español: las perlitas del triunfo de Manchester City",
-     "u": "https://www.infobae.com/deportes/2026/12/26/del-segundo-blooper-seguido-de-donnarumma-al-tenso-cruce-de-enzo-fernandez-con-un-espanol-las-perlitas-del-triunfo-de-manchester-city/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Video: con doble blooper del arquero, el insólito gol del Notts County en el ascenso de Inglaterra",
-     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/video-insolito-gol-notts-county-efl-league-one-tercera-division-inglaterra-blooper-arquero_0_KCtRP3GvmF.html",
-     "f": "Olé",
      "alta": false
     }
    ]
@@ -227,49 +227,27 @@
      "alta": false
     }
    ]
-  },
-  {
-   "pais": "FR",
-   "nome": {
-    "pt": "França",
-    "en": "France",
-    "es": "Francia"
-   },
-   "noticias": [
-    {
-     "t": "Pendant les fêtes, Arsenal va dormir à la maison et tenter de retrouver des couleurs en Premier League",
-     "u": "https://www.lequipe.fr/Football/Article/Pendant-les-fetes-arsenal-va-dormir-a-la-maison-et-tenter-de-retrouver-des-couleurs/1753272#at_medium=RSS_feeds",
-     "f": "L'Équipe",
-     "alta": false
-    },
-    {
-     "t": "Manchester City s'impose à Newcastle et revient à trois points d'Arsenal",
-     "u": "https://www.lequipe.fr/Football/Actualites/Manchester-city-s-impose-a-newcastle-et-revient-a-trois-points-d-arsenal/1753334#at_medium=RSS_feeds",
-     "f": "L'Équipe",
-     "alta": false
-    }
-   ]
   }
  ],
  "destaques": [
   {
-   "t": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
-   "u": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
-   "f": "ESPN Brasil",
+   "t": "Venda de ingressos para Palmeiras x Flamengo na Supercopa começa nesta segunda-feira; veja detalhes",
+   "u": "https://www.gazetaesportiva.com/campeonatos/supercopa-do-brasil/venda-de-ingressos-para-palmeiras-x-flamengo-na-supercopa-comeca-nesta-segunda-feira-veja-detalhes/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Real Madrid in talks with La Liga club over loan of young midfield prodigy",
-   "u": "https://sports.yahoo.com/soccer/articles/real-madrid-talks-la-liga-070000131.html",
-   "f": "Yahoo Sports",
-   "alta": false,
+   "t": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
+   "u": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
+   "f": "CBS Sports",
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "Vítor Pereira: «Em Inglaterra, Marco Silva teve a estabilidade que faltou a Ruben Amorim»",
-   "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/vitor-pereira-em-inglaterra-marco-silva-teve-a-estabilidade-que-faltou-a-ruben-amorim",
-   "f": "Record",
+   "t": "Benfica: Schjelderup promete aquecer mercado de inverno em Inglaterra",
+   "u": "https://www.abola.pt/noticias/benfica-schjelderup-promete-aquecer-mercado-de-inverno-em-inglaterra-2026122714142399411",
+   "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
@@ -281,16 +259,16 @@
    "pais": "ES"
   },
   {
-   "t": "Bavuma battles before England dismiss South Africa for 247",
-   "u": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC Sport",
+   "t": "South Africa v England: second Test, day two – live",
+   "u": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
+   "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
-   "u": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
-   "f": "Infobae",
+   "t": "Sin lugar en Inglaterra, Garnacho aparece en el radar de la Roma",
+   "u": "https://www.ole.com.ar/futbol-internacional/lugar-inglaterra-garnacho-radar-roma-italia-chelsea-aston-villa-inglaterra-mercado-pases_0_vcH92URyAR.html",
+   "f": "Olé",
    "alta": false,
    "pais": "AR"
   },
@@ -300,13 +278,6 @@
    "f": "La Gazzetta dello Sport",
    "alta": false,
    "pais": "IT"
-  },
-  {
-   "t": "Pendant les fêtes, Arsenal va dormir à la maison et tenter de retrouver des couleurs en Premier League",
-   "u": "https://www.lequipe.fr/Football/Article/Pendant-les-fetes-arsenal-va-dormir-a-la-maison-et-tenter-de-retrouver-des-couleurs/1753272#at_medium=RSS_feeds",
-   "f": "L'Équipe",
-   "alta": false,
-   "pais": "FR"
   }
  ],
  "jogos": []
