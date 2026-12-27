@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T15:27:39+00:00",
+ "atualizado": "2026-12-27T20:46:16+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Venda de ingressos para Palmeiras x Flamengo na Supercopa começa nesta segunda-feira; veja detalhes",
-     "u": "https://www.gazetaesportiva.com/campeonatos/supercopa-do-brasil/venda-de-ingressos-para-palmeiras-x-flamengo-na-supercopa-comeca-nesta-segunda-feira-veja-detalhes/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
      "t": "Veja como foi o último treino do Crystal Palace para receber o líder Arsenal pela Premier League",
      "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-como-foi-o-ultimo-treinod-do-crystal-palace-para-receber-o-lider-arsenal-pela-premier-league/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
+     "t": "Crystal Palace x Arsenal - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
      "f": "ge",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Coventry City x Chelsea - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
+     "t": "Veja fotos da partida entre Crystal Palace e Arsenal pelo Campeonato Inglês",
+     "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-crystal-palace-e-arsenal-pelo-campeonato-ingles/",
+     "f": "Gazeta Esportiva",
+     "alta": true
+    },
+    {
+     "t": "Afastado por problemas pessoais, zagueiro do Atlético-MG comenta futuro",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/afastado-por-problemas-pessoais-zagueiro-do-atletico-mg-comenta-futuro.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
-     "u": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
+     "t": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model",
+     "u": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-time-nfl-week-16-monday-night-football-picks/",
      "f": "CBS Sports",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "(Video): What Joao Pedro did in goal celebration shows something about Chelsea’s squad",
-     "u": "https://sports.yahoo.com/soccer/articles/video-joao-pedro-did-goal-150900787.html",
+     "t": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineup advice for 'Sunday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-cowboys-jaguars-daily-fantasy-picks-lineup-advice-sunday-night-football/",
+     "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "Week 10 Fantasy Basketball Week Ahead: Wemby dominates on Christmas, Lakers lose Dončić",
+     "u": "https://sports.yahoo.com/fantasy/articles/week-10-fantasy-basketball-week-203000642.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Rumoured PSG €100m interest in Serie A attacker doesn’t ring true",
-     "u": "https://sports.yahoo.com/soccer/articles/rumoured-psg-100m-interest-serie-150800885.html",
+     "t": "Tiger Woods hopeful for busy PGA Tour, majors season as he returns for TGL opener: 'I would like to play more'",
+     "u": "https://sports.yahoo.com/golf/breaking-news/article/tiger-woods-hopeful-for-busy-pga-tour-majors-season-as-he-returns-for-tgl-opener-i-would-like-to-play-more-203822757.html",
      "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Use FanDuel promo code to get $150 in bonus bets for Chiefs vs. 49ers, Jaguars vs. Cowboys, Sunday NFL Week 16",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-chiefs-vs-49ers-jaguars-vs-cowboys-sunday-nfl-week-16/",
-     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Benfica: Schjelderup promete aquecer mercado de inverno em Inglaterra",
-     "u": "https://www.abola.pt/noticias/benfica-schjelderup-promete-aquecer-mercado-de-inverno-em-inglaterra-2026122714142399411",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "«Cresci num bairro difícil»: Leão abre o livro e vai de Sporting a Milan... e Ronaldo",
-     "u": "https://www.abola.pt/noticias/cresci-num-bairro-dificil-leao-abre-o-livro-e-vai-de-sporting-a-milan-e-ronaldo-2026122714312477193",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Coventry-Chelsea, em direto",
-     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/coventry-chelsea-em-direto",
+     "t": "Verstappen ponderou deixar a Fórmula 1: «Cheguei a dizer em casa: 'Este pode muito bem ser o meu último ano'»",
+     "u": "https://www.record.pt/modalidades/motores/formula-1/detalhe/verstappen-ponderou-dizer-adeus-cheguei-mesmo-a-dizer-em-casa-este-pode-muito-bem-ser-o-meu-ultimo-ano",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Oficial: Benfica anuncia renovação com jovem promessa do Seixal",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/oficial-benfica-anuncia-renovacao-com-jovem-promessa-do-seixal",
+     "t": "Mercado: Inter já ronda o Manchester City, à espera de saldos",
+     "u": "https://www.abola.pt/noticias/mercado-inter-ja-ronda-o-manchester-city-a-espera-de-saldos-2026122710194516123",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Benfica: Marco Silva já tem plano definido para o dérbi com o Sporting",
+     "u": "https://www.abola.pt/noticias/benfica-marco-silva-ja-tem-plano-definido-para-o-derbi-com-o-sporting-2026122712124837873",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Donnarumma pode regressar a Milão... mas para o Inter",
+     "u": "https://www.record.pt/internacional/detalhe/donnarumma-pode-regressar-a-milao-mas-para-o-inter",
      "f": "Record",
      "alta": false
     }
@@ -113,8 +113,14 @@
    },
    "noticias": [
     {
-     "t": "Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto",
-     "u": "https://www.mundodeportivo.com/horarios/baloncesto/20261225/1004266825/horario-canal-ver-tv-barca-real-madrid-basket-liga-endesa.html",
+     "t": "Barça - Real Madrid, en directo",
+     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004266144/barca-real-madrid-directo-liga-endesa-baloncesto-clasico-vivo.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "5-2: El Barça sella el segundo puesto con un partidazo ante Inter",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267275/5-2-barca-sella-segundo-puesto-partidazo-inter.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -129,12 +135,6 @@
      "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
      "alta": false
-    },
-    {
-     "t": "3-0: El Barça empieza LaLiga FC Futures con un recital",
-     "u": "https://www.mundodeportivo.com/futbol/20261227/1004267166/barca-empieza-laliga-fc-futures.html",
-     "f": "Mundo Deportivo",
-     "alta": false
     }
    ]
   },
@@ -147,13 +147,7 @@
    },
    "noticias": [
     {
-     "t": "South Africa v England: second Test, day two – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "South Africa two down after taking narrow lead over England LIVE!",
+     "t": "South Africa build 63-run lead over England on day two - as it happened",
      "u": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
      "f": "Sky Sports",
      "alta": false
@@ -162,6 +156,12 @@
      "t": "'England have a problem!' - South Africa rip through top order early on day two!",
      "u": "https://www.skysports.com/watch/video/13627793/south-africa-vs-england-2nd-test-duckett-removed-early-after-beauty-from-rabada",
      "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+     "u": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+     "f": "The Guardian",
      "alta": false
     },
     {
@@ -181,27 +181,27 @@
    },
    "noticias": [
     {
-     "t": "Sin lugar en Inglaterra, Garnacho aparece en el radar de la Roma",
-     "u": "https://www.ole.com.ar/futbol-internacional/lugar-inglaterra-garnacho-radar-roma-italia-chelsea-aston-villa-inglaterra-mercado-pases_0_vcH92URyAR.html",
+     "t": "Atento, Boca: desde México vienen por un jugador que perdió mucho terreno con el Vasco",
+     "u": "https://www.ole.com.ar/boca-juniors/williams-alarcon-mexico-boca-necaxa-oferta-salida-mercado-pases_0_9ZiRjUkwfz.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Operativo salida: Boca ya acordó tres préstamos de la lista de prescindibles del Vasco",
-     "u": "https://www.ole.com.ar/boca-juniors/operativo-salida-boca-acordo-prestamos-lista-prescindibles-vasco_0_ECQsH1zy4j.html",
+     "t": "La concluyente sentencia de una ex figura de la F1 sobre la interna de Ferrari: “Leclerc subestimó a Hamilton”",
+     "u": "https://www.infobae.com/deportes/2026/12/27/la-concluyente-sentencia-de-una-ex-figura-de-la-f1-sobre-la-interna-de-ferrari-leclerc-subestimo-a-hamilton/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Impacto en la Fórmula 1 por la revelación de Max Verstappen: “Durante varios meses pensé en retirarme”",
+     "u": "https://www.infobae.com/deportes/2026/12/27/impacto-en-la-formula-1-por-la-revelacion-de-max-verstappen-durante-varios-meses-pense-en-retirarme/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "El Inter Miami de Messi piensa en 2027: SuperDraft, mercado activo y Concachampions en la mira",
+     "u": "https://www.ole.com.ar/futbol-internacional/mls/inter-miami-mercado-pases-superdraf-mls-concachampions-messi-refuerzos_0_pmsYaHd8QI.html",
      "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "La prohibición de “nueve días” que afecta a Alpine y el resto de los equipos de Fórmula 1 hasta el inicio del nuevo año",
-     "u": "https://www.infobae.com/deportes/2026/12/27/la-prohibicion-de-nueve-dias-que-afecta-a-alpine-y-el-resto-de-los-equipos-de-formula-1-hasta-el-inicio-del-nuevo-ano/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
-     "u": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
-     "f": "Infobae",
      "alta": false
     }
    ]
@@ -227,47 +227,69 @@
      "alta": false
     }
    ]
+  },
+  {
+   "pais": "FR",
+   "nome": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia"
+   },
+   "noticias": [
+    {
+     "t": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
+     "u": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    },
+    {
+     "t": "Vainqueur de Nottingham Forest, Manchester United quitte la dernière place et sort provisoirement de la zone rouge en Premier League",
+     "u": "https://www.lequipe.fr/Football/Actualites/Vainqueur-de-nottingham-forest-manchester-united-quitte-la-derniere-place-et-sort-provisoirement-de-la-zone-rouge-en-premier-league/1753419#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    }
+   ]
   }
  ],
  "destaques": [
   {
-   "t": "Venda de ingressos para Palmeiras x Flamengo na Supercopa começa nesta segunda-feira; veja detalhes",
-   "u": "https://www.gazetaesportiva.com/campeonatos/supercopa-do-brasil/venda-de-ingressos-para-palmeiras-x-flamengo-na-supercopa-comeca-nesta-segunda-feira-veja-detalhes/",
+   "t": "Veja como foi o último treino do Crystal Palace para receber o líder Arsenal pela Premier League",
+   "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-como-foi-o-ultimo-treinod-do-crystal-palace-para-receber-o-lider-arsenal-pela-premier-league/",
    "f": "Gazeta Esportiva",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
-   "u": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
+   "t": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model",
+   "u": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-time-nfl-week-16-monday-night-football-picks/",
    "f": "CBS Sports",
-   "alta": true,
+   "alta": false,
    "pais": "US"
   },
   {
-   "t": "Benfica: Schjelderup promete aquecer mercado de inverno em Inglaterra",
-   "u": "https://www.abola.pt/noticias/benfica-schjelderup-promete-aquecer-mercado-de-inverno-em-inglaterra-2026122714142399411",
-   "f": "A Bola",
+   "t": "Verstappen ponderou deixar a Fórmula 1: «Cheguei a dizer em casa: 'Este pode muito bem ser o meu último ano'»",
+   "u": "https://www.record.pt/modalidades/motores/formula-1/detalhe/verstappen-ponderou-dizer-adeus-cheguei-mesmo-a-dizer-em-casa-este-pode-muito-bem-ser-o-meu-ultimo-ano",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto",
-   "u": "https://www.mundodeportivo.com/horarios/baloncesto/20261225/1004266825/horario-canal-ver-tv-barca-real-madrid-basket-liga-endesa.html",
+   "t": "Barça - Real Madrid, en directo",
+   "u": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004266144/barca-real-madrid-directo-liga-endesa-baloncesto-clasico-vivo.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "South Africa v England: second Test, day two – live",
-   "u": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
-   "f": "The Guardian",
+   "t": "South Africa build 63-run lead over England on day two - as it happened",
+   "u": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+   "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Sin lugar en Inglaterra, Garnacho aparece en el radar de la Roma",
-   "u": "https://www.ole.com.ar/futbol-internacional/lugar-inglaterra-garnacho-radar-roma-italia-chelsea-aston-villa-inglaterra-mercado-pases_0_vcH92URyAR.html",
+   "t": "Atento, Boca: desde México vienen por un jugador que perdió mucho terreno con el Vasco",
+   "u": "https://www.ole.com.ar/boca-juniors/williams-alarcon-mexico-boca-necaxa-oferta-salida-mercado-pases_0_9ZiRjUkwfz.html",
    "f": "Olé",
    "alta": false,
    "pais": "AR"
@@ -278,6 +300,13 @@
    "f": "La Gazzetta dello Sport",
    "alta": false,
    "pais": "IT"
+  },
+  {
+   "t": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
+   "u": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds",
+   "f": "L'Équipe",
+   "alta": false,
+   "pais": "FR"
   }
  ],
  "jogos": []
