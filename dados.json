@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T00:56:58+00:00",
+ "atualizado": "2026-12-27T07:23:57+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
+     "t": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
+     "u": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
+     "f": "ESPN Brasil",
+     "alta": false
+    },
+    {
      "t": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
      "u": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
      "f": "ESPN Brasil",
      "alta": false
     },
     {
-     "t": "Barça embalado ameaça Real Madrid com mais um ano sem títulos",
-     "u": "https://www.gazetaesportiva.com/campeonatos/laliga/barca-embalado-ameaca-real-madrid-com-mais-um-ano-sem-titulos/",
-     "f": "Gazeta Esportiva",
+     "t": "Entenda os motivos para Palmeiras contratar Lucas Barbosa e usar \"cláusula Real Madrid\" com Belé",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/entenda-os-motivos-para-palmeiras-contratar-lucas-barbosa-e-usar-clausula-real-madrid-com-bele.ghtml",
+     "f": "ge",
      "alta": false
     },
     {
-     "t": "Botafogo acerta contratação do volante Jair, do Vasco",
-     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-     "f": "ESPN Brasil",
-     "alta": false
-    },
-    {
-     "t": "Manchester City supera falha de Donnarumma e vence Newcastle fora de casa",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
+     "t": "Time forte x dívida: Santos precisa reduzir folha salarial, mas esbarra em projeto para Libertadores",
+     "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/time-forte-x-divida-santos-precisa-reduzir-folha-salarial-mas-esbarra-em-projeto-para-libertadores.ghtml",
      "f": "ge",
      "alta": false
     }
@@ -45,9 +45,9 @@
    },
    "noticias": [
     {
-     "t": "Use DraftKings promo code to get $150 bonus bets for Commanders vs. Vikings, NFL, college football",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-commanders-vs-vikings-nfl-college-football/",
-     "f": "CBS Sports",
+     "t": "Real Madrid in talks with La Liga club over loan of young midfield prodigy",
+     "u": "https://sports.yahoo.com/soccer/articles/real-madrid-talks-la-liga-070000131.html",
+     "f": "Yahoo Sports",
      "alta": false
     },
     {
@@ -79,14 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Adeptos do Botafogo querem saída de ex-Benfica",
-     "u": "https://www.abola.pt/noticias/adeptos-do-botafogo-querem-saida-de-ex-benfica-2026122519503755651",
+     "t": "Vítor Pereira: «Em Inglaterra, Marco Silva teve a estabilidade que faltou a Ruben Amorim»",
+     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/vitor-pereira-em-inglaterra-marco-silva-teve-a-estabilidade-que-faltou-a-ruben-amorim",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Vítor Pereira de olhos postos no regresso a Inglaterra: «Preciso de mudar a imagem do bombeiro»",
+     "u": "https://www.record.pt/internacional/detalhe/vitor-pereira-de-olhos-postos-no-regresso-a-inglaterra-preciso-de-mudar-a-imagem-do-bombeiro",
+     "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Mercado Sporting: central da Juventus oferecido, mas leão tem outro plano",
+     "u": "https://www.abola.pt/noticias/mercado-sporting-central-da-juventus-oferecido-mas-leao-tem-outro-plano-2026122519112970270",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "FC Porto quer fechar o ano em beleza na fortaleza azul e branca",
-     "u": "https://www.abola.pt/noticias/fc-porto-quer-fechar-o-ano-em-beleza-na-fortaleza-azul-e-branca-2026122512030812095",
+     "t": "Adeptos do Botafogo querem saída de ex-Benfica",
+     "u": "https://www.abola.pt/noticias/adeptos-do-botafogo-querem-saida-de-ex-benfica-2026122519503755651",
      "f": "A Bola",
      "alta": false
     }
@@ -101,8 +113,14 @@
    },
    "noticias": [
     {
-     "t": "El Barça-Real Madrid de Navidad se verá en abierto",
-     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261226/1004266882/barca-real-madrid-navidad-vera-abierto.html",
+     "t": "Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto",
+     "u": "https://www.mundodeportivo.com/horarios/baloncesto/20261225/1004266825/horario-canal-ver-tv-barca-real-madrid-basket-liga-endesa.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "El Madrid de Mou, el que más lejos está del Barça desde la Navidad de 2017 en la Liga",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004266604/madrid-mou-lejos-barca-2017.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -110,12 +128,6 @@
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "Antonio Pérez, tras ser nombrado Mejor jugador del Mundo: \"Quiero la Champions con el Barça\"",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266960/antonio-perez-nombrado-mejor-jugador-mundo-quiero-champions-barca.html",
-     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -169,15 +181,15 @@
    },
    "noticias": [
     {
-     "t": "Vuelven y se van: Boca analiza ofertas por dos jugadores que el Vasco no tiene en cuenta",
-     "u": "https://www.ole.com.ar/boca-juniors/vuelven-van-boca-analiza-ofertas-jugadores-vasco-cuenta_0_ZTGVppJwYx.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
      "t": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
      "u": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
      "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Video: el jugador del Real Madrid que tuvo que ser evacuado de un recital por una avalancha de fanáticos",
+     "u": "https://www.ole.com.ar/futbol-internacional/video-yan-diomande-real-madrid-costa-marfil-evacuado-recital-paso_0_aIIArSAoOA.html",
+     "f": "Olé",
      "alta": false
     },
     {
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Manchester City s'impose à Newcastle et revient à trois points d'Arsenal",
-     "u": "https://www.lequipe.fr/Football/Actualites/Manchester-city-s-impose-a-newcastle-et-revient-a-trois-points-d-arsenal/1753334#at_medium=RSS_feeds",
+     "t": "Pendant les fêtes, Arsenal va dormir à la maison et tenter de retrouver des couleurs en Premier League",
+     "u": "https://www.lequipe.fr/Football/Article/Pendant-les-fetes-arsenal-va-dormir-a-la-maison-et-tenter-de-retrouver-des-couleurs/1753272#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Faute de main contre le PSG, ballon qui glisse contre Arsenal : Gianluigi Donnarumma a déjà commis 7 erreurs menant à un but cette saison",
-     "u": "https://www.lequipe.fr/Football/Actualites/Faute-de-main-contre-le-psg-ballon-qui-glisse-contre-arsenal-gianluigi-donnarumma-a-deja-commis-7-erreurs-menant-a-un-but-cette-saison/1753340#at_medium=RSS_feeds",
+     "t": "Manchester City s'impose à Newcastle et revient à trois points d'Arsenal",
+     "u": "https://www.lequipe.fr/Football/Actualites/Manchester-city-s-impose-a-newcastle-et-revient-a-trois-points-d-arsenal/1753334#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,29 +253,29 @@
  ],
  "destaques": [
   {
-   "t": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "u": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "t": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
+   "u": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
    "f": "ESPN Brasil",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Use DraftKings promo code to get $150 bonus bets for Commanders vs. Vikings, NFL, college football",
-   "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-commanders-vs-vikings-nfl-college-football/",
-   "f": "CBS Sports",
+   "t": "Real Madrid in talks with La Liga club over loan of young midfield prodigy",
+   "u": "https://sports.yahoo.com/soccer/articles/real-madrid-talks-la-liga-070000131.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Adeptos do Botafogo querem saída de ex-Benfica",
-   "u": "https://www.abola.pt/noticias/adeptos-do-botafogo-querem-saida-de-ex-benfica-2026122519503755651",
-   "f": "A Bola",
+   "t": "Vítor Pereira: «Em Inglaterra, Marco Silva teve a estabilidade que faltou a Ruben Amorim»",
+   "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/vitor-pereira-em-inglaterra-marco-silva-teve-a-estabilidade-que-faltou-a-ruben-amorim",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "El Barça-Real Madrid de Navidad se verá en abierto",
-   "u": "https://www.mundodeportivo.com/baloncesto/acb/20261226/1004266882/barca-real-madrid-navidad-vera-abierto.html",
+   "t": "Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto",
+   "u": "https://www.mundodeportivo.com/horarios/baloncesto/20261225/1004266825/horario-canal-ver-tv-barca-real-madrid-basket-liga-endesa.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
@@ -276,9 +288,9 @@
    "pais": "GB"
   },
   {
-   "t": "Vuelven y se van: Boca analiza ofertas por dos jugadores que el Vasco no tiene en cuenta",
-   "u": "https://www.ole.com.ar/boca-juniors/vuelven-van-boca-analiza-ofertas-jugadores-vasco-cuenta_0_ZTGVppJwYx.html",
-   "f": "Olé",
+   "t": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
+   "u": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
@@ -290,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Manchester City s'impose à Newcastle et revient à trois points d'Arsenal",
-   "u": "https://www.lequipe.fr/Football/Actualites/Manchester-city-s-impose-a-newcastle-et-revient-a-trois-points-d-arsenal/1753334#at_medium=RSS_feeds",
+   "t": "Pendant les fêtes, Arsenal va dormir à la maison et tenter de retrouver des couleurs en Premier League",
+   "u": "https://www.lequipe.fr/Football/Article/Pendant-les-fetes-arsenal-va-dormir-a-la-maison-et-tenter-de-retrouver-des-couleurs/1753272#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
