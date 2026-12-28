@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T20:46:16+00:00",
+ "atualizado": "2026-12-28T01:21:05+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,27 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Veja como foi o último treino do Crystal Palace para receber o líder Arsenal pela Premier League",
-     "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-como-foi-o-ultimo-treinod-do-crystal-palace-para-receber-o-lider-arsenal-pela-premier-league/",
+     "t": "Volante ex-Corinthians e Palmeiras, Bruno Henrique se despede do Inter: “Não da maneira que gostaria”",
+     "u": "https://www.gazetaesportiva.com/times/internacional/bruno-henrique-se-despede-internacional/",
      "f": "Gazeta Esportiva",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Crystal Palace x Arsenal - Campeonato Inglês 2026/27 - Ao vivo - globoesporte.com",
+     "t": "Arsenal empata com Crystal Palace e vê cair diferença para o Manchester City",
      "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
      "f": "ge",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Veja fotos da partida entre Crystal Palace e Arsenal pelo Campeonato Inglês",
-     "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-crystal-palace-e-arsenal-pelo-campeonato-ingles/",
-     "f": "Gazeta Esportiva",
-     "alta": true
-    },
-    {
-     "t": "Afastado por problemas pessoais, zagueiro do Atlético-MG comenta futuro",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/afastado-por-problemas-pessoais-zagueiro-do-atletico-mg-comenta-futuro.ghtml",
+     "t": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
      "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Maresca sugere que Donnarumma pode precisar descansar após nova falha pelo Manchester City",
+     "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-sugere-que-donnarumma-pode-precisar-descansar-apos-nova-falha-pelo-manchester-city/",
+     "f": "Gazeta Esportiva",
      "alta": false
     }
    ]
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-time-nfl-week-16-monday-night-football-picks/",
+     "t": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+     "u": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineup advice for 'Sunday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-cowboys-jaguars-daily-fantasy-picks-lineup-advice-sunday-night-football/",
+     "t": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Week 10 Fantasy Basketball Week Ahead: Wemby dominates on Christmas, Lakers lose Dončić",
-     "u": "https://sports.yahoo.com/fantasy/articles/week-10-fantasy-basketball-week-203000642.html",
+     "t": "The Fastest Man in Gen4 Testing Isn’t Our Mexico City Pick",
+     "u": "https://sports.yahoo.com/f1/articles/fastest-man-gen4-testing-isn-010000552.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Tiger Woods hopeful for busy PGA Tour, majors season as he returns for TGL opener: 'I would like to play more'",
-     "u": "https://sports.yahoo.com/golf/breaking-news/article/tiger-woods-hopeful-for-busy-pga-tour-majors-season-as-he-returns-for-tgl-opener-i-would-like-to-play-more-203822757.html",
+     "t": "Bruins vs. Devils Score, Live Updates, Highlights From NHL Game",
+     "u": "https://sports.yahoo.com/nhl/articles/bruins-vs-devils-score-live-230001128.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "Verstappen ponderou deixar a Fórmula 1: «Cheguei a dizer em casa: 'Este pode muito bem ser o meu último ano'»",
-     "u": "https://www.record.pt/modalidades/motores/formula-1/detalhe/verstappen-ponderou-dizer-adeus-cheguei-mesmo-a-dizer-em-casa-este-pode-muito-bem-ser-o-meu-ultimo-ano",
+     "t": "Globe Soccer Awards: Dubai veste-se de gala para receber figuras do futebol mundial (e portugueses não faltam)",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/globe-soccer-awards-dubai-veste-se-de-gala-para-receber-figuras-do-futebol-mundial-e-portugueses-nao-faltam",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Mercado: Inter já ronda o Manchester City, à espera de saldos",
-     "u": "https://www.abola.pt/noticias/mercado-inter-ja-ronda-o-manchester-city-a-espera-de-saldos-2026122710194516123",
+     "t": "Benfica: Schjelderup promete aquecer mercado de inverno em Inglaterra",
+     "u": "https://www.abola.pt/noticias/benfica-schjelderup-promete-aquecer-mercado-de-inverno-em-inglaterra-2026122714142399411",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Benfica: Marco Silva já tem plano definido para o dérbi com o Sporting",
-     "u": "https://www.abola.pt/noticias/benfica-marco-silva-ja-tem-plano-definido-para-o-derbi-com-o-sporting-2026122712124837873",
+     "t": "«Cresci num bairro difícil»: Leão abre o livro e vai de Sporting a Milan... e Ronaldo",
+     "u": "https://www.abola.pt/noticias/cresci-num-bairro-dificil-leao-abre-o-livro-e-vai-de-sporting-a-milan-e-ronaldo-2026122714312477193",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Donnarumma pode regressar a Milão... mas para o Inter",
-     "u": "https://www.record.pt/internacional/detalhe/donnarumma-pode-regressar-a-milao-mas-para-o-inter",
+     "t": "Mateus Pivô recebeu alta hospitalar após concussão sofrida frente ao FC Porto B",
+     "u": "https://www.record.pt/futebol/futebol-nacional/2--liga/avs-sad/detalhe/mateus-pivo-recebeu-alta-hospitalar-apos-concussao-sofrida-frente-ao-fc-porto-b",
      "f": "Record",
      "alta": false
     }
@@ -113,12 +113,6 @@
    },
    "noticias": [
     {
-     "t": "Barça - Real Madrid, en directo",
-     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004266144/barca-real-madrid-directo-liga-endesa-baloncesto-clasico-vivo.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "5-2: El Barça sella el segundo puesto con un partidazo ante Inter",
      "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267275/5-2-barca-sella-segundo-puesto-partidazo-inter.html",
      "f": "Mundo Deportivo",
@@ -128,6 +122,12 @@
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "El 1x1 del Barça ante el Real Madrid",
+     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004267286/1x1-barca-real-madrid.html",
+     "f": "Mundo Deportivo",
      "alta": false
     },
     {
@@ -147,14 +147,8 @@
    },
    "noticias": [
     {
-     "t": "South Africa build 63-run lead over England on day two - as it happened",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "'England have a problem!' - South Africa rip through top order early on day two!",
-     "u": "https://www.skysports.com/watch/video/13627793/south-africa-vs-england-2nd-test-duckett-removed-early-after-beauty-from-rabada",
+     "t": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+     "u": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
      "f": "Sky Sports",
      "alta": false
     },
@@ -165,9 +159,15 @@
      "alta": false
     },
     {
-     "t": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
-     "u": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
+     "t": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+     "u": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
      "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Disasi header earns Palace deserved draw against Arsenal",
+     "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,12 +181,6 @@
    },
    "noticias": [
     {
-     "t": "Atento, Boca: desde México vienen por un jugador que perdió mucho terreno con el Vasco",
-     "u": "https://www.ole.com.ar/boca-juniors/williams-alarcon-mexico-boca-necaxa-oferta-salida-mercado-pases_0_9ZiRjUkwfz.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
      "t": "La concluyente sentencia de una ex figura de la F1 sobre la interna de Ferrari: “Leclerc subestimó a Hamilton”",
      "u": "https://www.infobae.com/deportes/2026/12/27/la-concluyente-sentencia-de-una-ex-figura-de-la-f1-sobre-la-interna-de-ferrari-leclerc-subestimo-a-hamilton/",
      "f": "Infobae",
@@ -199,8 +193,8 @@
      "alta": false
     },
     {
-     "t": "El Inter Miami de Messi piensa en 2027: SuperDraft, mercado activo y Concachampions en la mira",
-     "u": "https://www.ole.com.ar/futbol-internacional/mls/inter-miami-mercado-pases-superdraf-mls-concachampions-messi-refuerzos_0_pmsYaHd8QI.html",
+     "t": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
+     "u": "https://www.ole.com.ar/boca-juniors/refuerzo-millonario-palmeiras-recopa-sudamericana-boca-2027_0_7v3kN2rh0k.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +231,14 @@
    },
    "noticias": [
     {
-     "t": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
-     "u": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds",
+     "t": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
+     "u": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Vainqueur de Nottingham Forest, Manchester United quitte la dernière place et sort provisoirement de la zone rouge en Premier League",
-     "u": "https://www.lequipe.fr/Football/Actualites/Vainqueur-de-nottingham-forest-manchester-united-quitte-la-derniere-place-et-sort-provisoirement-de-la-zone-rouge-en-premier-league/1753419#at_medium=RSS_feeds",
+     "t": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
+     "u": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,44 +247,44 @@
  ],
  "destaques": [
   {
-   "t": "Veja como foi o último treino do Crystal Palace para receber o líder Arsenal pela Premier League",
-   "u": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-como-foi-o-ultimo-treinod-do-crystal-palace-para-receber-o-lider-arsenal-pela-premier-league/",
+   "t": "Volante ex-Corinthians e Palmeiras, Bruno Henrique se despede do Inter: “Não da maneira que gostaria”",
+   "u": "https://www.gazetaesportiva.com/times/internacional/bruno-henrique-se-despede-internacional/",
    "f": "Gazeta Esportiva",
-   "alta": true,
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Giants vs. Lions prediction, odds, time: NFL Week 16 'Monday Night Football' picks from proven model",
-   "u": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-time-nfl-week-16-monday-night-football-picks/",
+   "t": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+   "u": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Verstappen ponderou deixar a Fórmula 1: «Cheguei a dizer em casa: 'Este pode muito bem ser o meu último ano'»",
-   "u": "https://www.record.pt/modalidades/motores/formula-1/detalhe/verstappen-ponderou-dizer-adeus-cheguei-mesmo-a-dizer-em-casa-este-pode-muito-bem-ser-o-meu-ultimo-ano",
+   "t": "Globe Soccer Awards: Dubai veste-se de gala para receber figuras do futebol mundial (e portugueses não faltam)",
+   "u": "https://www.record.pt/multimedia/videos/detalhe/globe-soccer-awards-dubai-veste-se-de-gala-para-receber-figuras-do-futebol-mundial-e-portugueses-nao-faltam",
    "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Barça - Real Madrid, en directo",
-   "u": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004266144/barca-real-madrid-directo-liga-endesa-baloncesto-clasico-vivo.html",
+   "t": "5-2: El Barça sella el segundo puesto con un partidazo ante Inter",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267275/5-2-barca-sella-segundo-puesto-partidazo-inter.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "South Africa build 63-run lead over England on day two - as it happened",
-   "u": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+   "t": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+   "u": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
    "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Atento, Boca: desde México vienen por un jugador que perdió mucho terreno con el Vasco",
-   "u": "https://www.ole.com.ar/boca-juniors/williams-alarcon-mexico-boca-necaxa-oferta-salida-mercado-pases_0_9ZiRjUkwfz.html",
-   "f": "Olé",
+   "t": "La concluyente sentencia de una ex figura de la F1 sobre la interna de Ferrari: “Leclerc subestimó a Hamilton”",
+   "u": "https://www.infobae.com/deportes/2026/12/27/la-concluyente-sentencia-de-una-ex-figura-de-la-f1-sobre-la-interna-de-ferrari-leclerc-subestimo-a-hamilton/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
@@ -302,10 +296,10 @@
    "pais": "IT"
   },
   {
-   "t": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
-   "u": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds",
+   "t": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
+   "u": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": false,
+   "alta": true,
    "pais": "FR"
   }
  ],
