@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T01:21:05+00:00",
+ "atualizado": "2026-12-28T09:57:33+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -17,14 +17,14 @@
      "alta": false
     },
     {
-     "t": "Arsenal empata com Crystal Palace e vê cair diferença para o Manchester City",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
+     "t": "Ex-Flamengo se firma no Atlético-MG e termina temporada com os melhores números da carreira",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/ex-flamengo-se-firma-no-atletico-mg-e-termina-temporada-com-os-melhores-numeros-da-carreira.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
+     "t": "Ex-Arsenal diz que Vini Jr. usou clube para melhorar contrato com o Real Madrid",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/28/ex-arsenal-diz-que-vini-jr-usou-clube-para-melhorar-contrato-com-o-real-madrid.ghtml",
      "f": "ge",
      "alta": false
     },
@@ -51,20 +51,20 @@
      "alta": false
     },
     {
+     "t": "Bedingham hits brilliant century as South Africa take control against England",
+     "u": "https://sports.yahoo.com/cricket/articles/runs-flow-freely-south-africa-090615019.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
      "t": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
      "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "The Fastest Man in Gen4 Testing Isn’t Our Mexico City Pick",
-     "u": "https://sports.yahoo.com/f1/articles/fastest-man-gen4-testing-isn-010000552.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Bruins vs. Devils Score, Live Updates, Highlights From NHL Game",
-     "u": "https://sports.yahoo.com/nhl/articles/bruins-vs-devils-score-live-230001128.html",
+     "t": "Former Man City star Kevin De Bruyne nears Napoli exit amid improved PSV bid",
+     "u": "https://sports.yahoo.com/soccer/articles/former-man-city-star-kevin-094015536.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Globe Soccer Awards: Dubai veste-se de gala para receber figuras do futebol mundial (e portugueses não faltam)",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/globe-soccer-awards-dubai-veste-se-de-gala-para-receber-figuras-do-futebol-mundial-e-portugueses-nao-faltam",
+     "t": "Preços dos bilhetes para jogo do PSG na Taça de França geram revolta",
+     "u": "https://www.record.pt/internacional/paises/franca/detalhe/precos-dos-bilhetes-para-jogo-do-psg-na-taca-de-franca-geram-revolta",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Benfica: Schjelderup promete aquecer mercado de inverno em Inglaterra",
-     "u": "https://www.abola.pt/noticias/benfica-schjelderup-promete-aquecer-mercado-de-inverno-em-inglaterra-2026122714142399411",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "«Cresci num bairro difícil»: Leão abre o livro e vai de Sporting a Milan... e Ronaldo",
-     "u": "https://www.abola.pt/noticias/cresci-num-bairro-dificil-leao-abre-o-livro-e-vai-de-sporting-a-milan-e-ronaldo-2026122714312477193",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Mateus Pivô recebeu alta hospitalar após concussão sofrida frente ao FC Porto B",
-     "u": "https://www.record.pt/futebol/futebol-nacional/2--liga/avs-sad/detalhe/mateus-pivo-recebeu-alta-hospitalar-apos-concussao-sofrida-frente-ao-fc-porto-b",
+     "t": "Médio do Corinthians associado ao Benfica a caminho do Nápoles",
+     "u": "https://www.record.pt/internacional/paises/italia/napoles/detalhe/medio-do-corinthians-associado-ao-benfica-a-caminho-do-napoles",
      "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "NBA: Warriors ganham na reta final mas perdem Stephen Curry",
+     "u": "https://www.abola.pt/noticias/nba-warriors-ganham-na-reta-final-mas-perdem-stephen-curry-2026122809362218724",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Verstappen: «Abandonar a F1? Pensei nisso muitas vezes»",
+     "u": "https://www.abola.pt/noticias/verstappen-abandonar-a-f1-pensei-nisso-muitas-vezes-2026122717160832074",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,27 +113,27 @@
    },
    "noticias": [
     {
-     "t": "5-2: El Barça sella el segundo puesto con un partidazo ante Inter",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267275/5-2-barca-sella-segundo-puesto-partidazo-inter.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "El 1x1 del Barça ante el Real Madrid",
-     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004267286/1x1-barca-real-madrid.html",
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Sigue la jornada del lunes de LaLiga FC Futures, en streaming",
+     "u": "https://www.mundodeportivo.com/futbol/20261228/1004267324/sigue-jornada-lunes-laliga-fc-futures-streaming.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
+     "t": "Excelente para Flick y su Barça",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267271/excelente-flick-barca.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,8 +147,20 @@
    },
    "noticias": [
     {
-     "t": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-     "u": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+     "t": "South Africa lead over England passes 150 after Bedingham ton LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "South Africa v England: second men’s cricket Test, day three – live",
+     "u": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Scorecard: South Africa vs England, second Test, Centurion",
+     "u": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
      "f": "Sky Sports",
      "alta": false
     },
@@ -156,18 +168,6 @@
      "t": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
      "u": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
      "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
-     "u": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Disasi header earns Palace deserved draw against Arsenal",
-     "u": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -187,14 +187,20 @@
      "alta": false
     },
     {
-     "t": "Impacto en la Fórmula 1 por la revelación de Max Verstappen: “Durante varios meses pensé en retirarme”",
-     "u": "https://www.infobae.com/deportes/2026/12/27/impacto-en-la-formula-1-por-la-revelacion-de-max-verstappen-durante-varios-meses-pense-en-retirarme/",
+     "t": "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
+     "u": "https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/",
      "f": "Infobae",
      "alta": false
     },
     {
      "t": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
      "u": "https://www.ole.com.ar/boca-juniors/refuerzo-millonario-palmeiras-recopa-sudamericana-boca-2027_0_7v3kN2rh0k.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Agenda deportiva de hoy, lunes 28 de diciembre: partidos, horario y TV para ver fútbol, básquet y más",
+     "u": "https://www.ole.com.ar/agenda-deportiva/agenda-deportiva-lunes-28-diciembre-hora-ver-tv-online-formaciones_0_QosBsWm4Ec.html",
      "f": "Olé",
      "alta": false
     }
@@ -221,28 +227,6 @@
      "alta": false
     }
    ]
-  },
-  {
-   "pais": "FR",
-   "nome": {
-    "pt": "França",
-    "en": "France",
-    "es": "Francia"
-   },
-   "noticias": [
-    {
-     "t": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
-     "u": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds",
-     "f": "L'Équipe",
-     "alta": true
-    },
-    {
-     "t": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
-     "u": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds",
-     "f": "L'Équipe",
-     "alta": false
-    }
-   ]
   }
  ],
  "destaques": [
@@ -261,22 +245,22 @@
    "pais": "US"
   },
   {
-   "t": "Globe Soccer Awards: Dubai veste-se de gala para receber figuras do futebol mundial (e portugueses não faltam)",
-   "u": "https://www.record.pt/multimedia/videos/detalhe/globe-soccer-awards-dubai-veste-se-de-gala-para-receber-figuras-do-futebol-mundial-e-portugueses-nao-faltam",
+   "t": "Preços dos bilhetes para jogo do PSG na Taça de França geram revolta",
+   "u": "https://www.record.pt/internacional/paises/franca/detalhe/precos-dos-bilhetes-para-jogo-do-psg-na-taca-de-franca-geram-revolta",
    "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "5-2: El Barça sella el segundo puesto con un partidazo ante Inter",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267275/5-2-barca-sella-segundo-puesto-partidazo-inter.html",
-   "f": "Mundo Deportivo",
+   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+   "f": "Marca",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-   "u": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+   "t": "South Africa lead over England passes 150 after Bedingham ton LIVE!",
+   "u": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
    "f": "Sky Sports",
    "alta": false,
    "pais": "GB"
@@ -294,13 +278,6 @@
    "f": "La Gazzetta dello Sport",
    "alta": false,
    "pais": "IT"
-  },
-  {
-   "t": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
-   "u": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds",
-   "f": "L'Équipe",
-   "alta": true,
-   "pais": "FR"
   }
  ],
  "jogos": []
