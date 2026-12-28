@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T09:57:33+00:00",
+ "atualizado": "2026-12-28T20:54:39+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Volante ex-Corinthians e Palmeiras, Bruno Henrique se despede do Inter: “Não da maneira que gostaria”",
-     "u": "https://www.gazetaesportiva.com/times/internacional/bruno-henrique-se-despede-internacional/",
+     "t": "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG",
+     "u": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/28/campeao-brasileiro-por-corinthians-e-cruzeiro-acerta-com-o-america-mg.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Amadense x Cruzeiro - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+     "u": "https://ge.globo.com/mg/triangulo-mineiro/futebol/copa-sp-de-futebol-junior/jogo/08-01-2027/amadense-cruzeiro.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Scarpa desabafa sobre dispensa no Atlético-MG: “Fiquei surpreso”",
+     "u": "https://www.gazetaesportiva.com/times/atletico-mg/scarpa-desabafa-sobre-dispensa-no-atletico-mg-fiquei-surpreso/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Ex-Flamengo se firma no Atlético-MG e termina temporada com os melhores números da carreira",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/ex-flamengo-se-firma-no-atletico-mg-e-termina-temporada-com-os-melhores-numeros-da-carreira.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Ex-Arsenal diz que Vini Jr. usou clube para melhorar contrato com o Real Madrid",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/28/ex-arsenal-diz-que-vini-jr-usou-clube-para-melhorar-contrato-com-o-real-madrid.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Maresca sugere que Donnarumma pode precisar descansar após nova falha pelo Manchester City",
-     "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-sugere-que-donnarumma-pode-precisar-descansar-apos-nova-falha-pelo-manchester-city/",
+     "t": "São Paulo chega a acordo com o Vasco para contratar Adson",
+     "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-adson-vasco/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
-     "u": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Bedingham hits brilliant century as South Africa take control against England",
-     "u": "https://sports.yahoo.com/cricket/articles/runs-flow-freely-south-africa-090615019.html",
+     "t": "From France: Rayan Cherki Begins to Consider Manchester City Exit in January",
+     "u": "https://sports.yahoo.com/soccer/articles/france-rayan-cherki-begins-consider-203600061.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
-     "u": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
+     "t": "Jeff Teague recalls negative aspects of playing with Jaylen Brown on Boston Celtics",
+     "u": "https://sports.yahoo.com/nba/articles/jeff-teague-recalls-negative-aspects-203805372.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "NFL DFS, Lions vs. Giants: Daily Fantasy picks, lineups, advice for 'Monday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-lions-giants-daily-fantasy-picks-fanduel-draftkings-lineups-monday-night-football-contests/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Former Man City star Kevin De Bruyne nears Napoli exit amid improved PSV bid",
-     "u": "https://sports.yahoo.com/soccer/articles/former-man-city-star-kevin-094015536.html",
-     "f": "Yahoo Sports",
+     "t": "Giants vs. Lions prediction, odds, time: Week 16 'Monday Night Football' picks from proven model",
+     "u": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-game-time-nfl-week-16-monday-night-football-picks-best-bets/",
+     "f": "CBS Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Preços dos bilhetes para jogo do PSG na Taça de França geram revolta",
-     "u": "https://www.record.pt/internacional/paises/franca/detalhe/precos-dos-bilhetes-para-jogo-do-psg-na-taca-de-franca-geram-revolta",
+     "t": "FC Porto defronta Nacional com homenagem a Pinto da Costa na camisola",
+     "u": "https://www.abola.pt/noticias/fc-porto-defronta-nacional-com-homenagem-a-pinto-da-costa-na-camisola-2026122818595938645",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
+     "t": "Mil golos e elogios a outras estrelas do futebol mundial: ideias chave das palavras de Cristiano Ronaldo nos Globe Soccer Awards",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/mil-golos-e-elogios-a-outras-estrelas-do-futebol-mundial-ideias-chave-das-palavras-de-cristiano-ronaldo-nos-globe-soccer-awards",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Médio do Corinthians associado ao Benfica a caminho do Nápoles",
-     "u": "https://www.record.pt/internacional/paises/italia/napoles/detalhe/medio-do-corinthians-associado-ao-benfica-a-caminho-do-napoles",
+     "t": "Triatlo: Vasco Vilaça vai defender título Mundial numa prova única em Hamburgo",
+     "u": "https://www.abola.pt/noticias/triatlo-vasco-vilaca-vai-defender-titulo-mundial-numa-prova-unica-em-hamburgo-2026122817434545161",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Prodígio marroquino que foi apontado ao Benfica pondera não renovar com o Chelsea",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/prodigio-marroquino-apontado-ao-benfica-pondera-nao-renovar-com-o-chelsea",
      "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "NBA: Warriors ganham na reta final mas perdem Stephen Curry",
-     "u": "https://www.abola.pt/noticias/nba-warriors-ganham-na-reta-final-mas-perdem-stephen-curry-2026122809362218724",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Verstappen: «Abandonar a F1? Pensei nisso muitas vezes»",
-     "u": "https://www.abola.pt/noticias/verstappen-abandonar-a-f1-pensei-nisso-muitas-vezes-2026122717160832074",
-     "f": "A Bola",
      "alta": false
     }
    ]
@@ -119,20 +119,20 @@
      "alta": false
     },
     {
+     "t": "La respuesta del Manchester United al Bayern por Rashford",
+     "u": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267595/respuesta-manchester-united-bayern-rashford.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
      "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "Sigue la jornada del lunes de LaLiga FC Futures, en streaming",
-     "u": "https://www.mundodeportivo.com/futbol/20261228/1004267324/sigue-jornada-lunes-laliga-fc-futures-streaming.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "Excelente para Flick y su Barça",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267271/excelente-flick-barca.html",
+     "t": "1-2: El Barça no puede con el PSG y dice adiós",
+     "u": "https://www.mundodeportivo.com/futbol/20261228/1004267655/barca-acaba-psg-planta-semifinales.html",
      "f": "Mundo Deportivo",
      "alta": false
     }
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "South Africa lead over England passes 150 after Bedingham ton LIVE!",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "South Africa v England: second men’s cricket Test, day three – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+     "t": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
+     "u": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Scorecard: South Africa vs England, second Test, Centurion",
-     "u": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
+     "t": "Bedingham's monster knock spurs South Africa to big lead over England",
+     "u": "https://www.skysports.com/cricket/news/12040/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
-     "u": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
-     "f": "The Guardian",
+     "t": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Stokesian Sonny shows he can handle the heat",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "La concluyente sentencia de una ex figura de la F1 sobre la interna de Ferrari: “Leclerc subestimó a Hamilton”",
-     "u": "https://www.infobae.com/deportes/2026/12/27/la-concluyente-sentencia-de-una-ex-figura-de-la-f1-sobre-la-interna-de-ferrari-leclerc-subestimo-a-hamilton/",
+     "t": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
+     "u": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La nueva estrella que compró Palmeiras para reforzar su ataque de cara a la Recopa Sudamericana ante Boca Juniors",
-     "u": "https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/",
+     "t": "Show de Colapinto en el Festival de Goodwood: el dato clave sobre su futuro y la frase que encendió la previa de Argentina-Inglaterra",
+     "u": "https://www.infobae.com/deportes/2026/07/12/show-de-colapinto-en-el-festival-de-la-velocidad-de-goodwood-de-la-frase-sobre-su-futuro-a-encender-la-previa-de-argentina-inglaterra/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Atención, Boca: Palmeiras tiene cerrado un refuerzo millonario para la Recopa",
-     "u": "https://www.ole.com.ar/boca-juniors/refuerzo-millonario-palmeiras-recopa-sudamericana-boca-2027_0_7v3kN2rh0k.html",
+     "t": "¿Qué club ganó el premio por el que competían River y Boca en los Globe Soccer Awards?",
+     "u": "https://www.ole.com.ar/futbol-internacional/club-gano-premio-competian-river-boca-globe-soccer-awards-ahly-egipto-fans-historic-club-award_0_1I9CnHReE1.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "Agenda deportiva de hoy, lunes 28 de diciembre: partidos, horario y TV para ver fútbol, básquet y más",
-     "u": "https://www.ole.com.ar/agenda-deportiva/agenda-deportiva-lunes-28-diciembre-hora-ver-tv-online-formaciones_0_QosBsWm4Ec.html",
+     "t": "El arquero que descendió en Brasil y está cerca de ser compañero de Messi en Inter Miami",
+     "u": "https://www.ole.com.ar/mls/inter-miami/sergio-rochet-refuerzo-inter-miami-descendo-inter-porto-alegre_0_PxXTMRfBXV.html",
      "f": "Olé",
      "alta": false
     }
@@ -231,24 +231,24 @@
  ],
  "destaques": [
   {
-   "t": "Volante ex-Corinthians e Palmeiras, Bruno Henrique se despede do Inter: “Não da maneira que gostaria”",
-   "u": "https://www.gazetaesportiva.com/times/internacional/bruno-henrique-se-despede-internacional/",
-   "f": "Gazeta Esportiva",
+   "t": "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG",
+   "u": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/28/campeao-brasileiro-por-corinthians-e-cruzeiro-acerta-com-o-america-mg.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
-   "u": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
-   "f": "CBS Sports",
+   "t": "From France: Rayan Cherki Begins to Consider Manchester City Exit in January",
+   "u": "https://sports.yahoo.com/soccer/articles/france-rayan-cherki-begins-consider-203600061.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Preços dos bilhetes para jogo do PSG na Taça de França geram revolta",
-   "u": "https://www.record.pt/internacional/paises/franca/detalhe/precos-dos-bilhetes-para-jogo-do-psg-na-taca-de-franca-geram-revolta",
-   "f": "Record",
-   "alta": false,
+   "t": "FC Porto defronta Nacional com homenagem a Pinto da Costa na camisola",
+   "u": "https://www.abola.pt/noticias/fc-porto-defronta-nacional-com-homenagem-a-pinto-da-costa-na-camisola-2026122818595938645",
+   "f": "A Bola",
+   "alta": true,
    "pais": "PT"
   },
   {
@@ -259,15 +259,15 @@
    "pais": "ES"
   },
   {
-   "t": "South Africa lead over England passes 150 after Bedingham ton LIVE!",
-   "u": "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
-   "f": "Sky Sports",
+   "t": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
+   "u": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+   "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "La concluyente sentencia de una ex figura de la F1 sobre la interna de Ferrari: “Leclerc subestimó a Hamilton”",
-   "u": "https://www.infobae.com/deportes/2026/12/27/la-concluyente-sentencia-de-una-ex-figura-de-la-f1-sobre-la-interna-de-ferrari-leclerc-subestimo-a-hamilton/",
+   "t": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
+   "u": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
