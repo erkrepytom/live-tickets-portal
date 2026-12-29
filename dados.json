@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T20:54:39+00:00",
+ "atualizado": "2026-12-29T03:46:43+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG",
-     "u": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/28/campeao-brasileiro-por-corinthians-e-cruzeiro-acerta-com-o-america-mg.ghtml",
+     "t": "Donovan Mitchell dá caneta em Jayson Tatum e pontua contra os Celtics; veja",
+     "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/28/donovan-mitchell-da-caneta-em-jayton-tatum-e-pontua-contra-os-celtics-veja.ghtml",
+     "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "Resumo da Central: acordo de Santos e Cruzeiro por Gabigol, e Dudu e Scarpa fora do Atlético-MG",
+     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/28/resumo-da-central-acordo-de-santos-e-cruzeiro-por-gabigol-e-dudu-e-scarpa-fora-do-atletico-mg.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "Amadense x Cruzeiro - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-     "u": "https://ge.globo.com/mg/triangulo-mineiro/futebol/copa-sp-de-futebol-junior/jogo/08-01-2027/amadense-cruzeiro.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Scarpa desabafa sobre dispensa no Atlético-MG: “Fiquei surpreso”",
-     "u": "https://www.gazetaesportiva.com/times/atletico-mg/scarpa-desabafa-sobre-dispensa-no-atletico-mg-fiquei-surpreso/",
+     "t": "Vice de futebol do Inter vê chance remota de manter Alan Patrick em 2027",
+     "u": "https://www.gazetaesportiva.com/times/internacional/inter-admite-poucas-chances-de-permanencia-de-alan-patrick/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "São Paulo chega a acordo com o Vasco para contratar Adson",
-     "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-adson-vasco/",
+     "t": "Coordenador da base do Palmeiras comenta situação de Endrick no Real Madrid e dá conselho a ex-Palmeiras",
+     "u": "https://www.gazetaesportiva.com/endrick/jp-sampaio-palmeiras-da-conselho-para-endrick-real-madrid/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "From France: Rayan Cherki Begins to Consider Manchester City Exit in January",
-     "u": "https://sports.yahoo.com/soccer/articles/france-rayan-cherki-begins-consider-203600061.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "Jeff Teague recalls negative aspects of playing with Jaylen Brown on Boston Celtics",
-     "u": "https://sports.yahoo.com/nba/articles/jeff-teague-recalls-negative-aspects-203805372.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "NFL DFS, Lions vs. Giants: Daily Fantasy picks, lineups, advice for 'Monday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-lions-giants-daily-fantasy-picks-fanduel-draftkings-lineups-monday-night-football-contests/",
+     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Giants vs. Lions prediction, odds, time: Week 16 'Monday Night Football' picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-game-time-nfl-week-16-monday-night-football-picks-best-bets/",
+     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lions-Giants, Monday Night Football, NFL betting",
+     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-lions-giants-monday-night-football-nfl-betting/",
      "f": "CBS Sports",
+     "alta": false
+    },
+    {
+     "t": "‘I Would Like To See Them Roll the Dice’ — LA Radio Host Makes Case for Lakers To Take ‘Massive Risk’ on DeMar DeRozan After Abrupt Nuggets Exit",
+     "u": "https://sports.yahoo.com/nba/articles/see-them-roll-dice-la-032959846.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Giants-Lions live updates: John Harbaugh aiming for huge comeback on ‘Monday Night Football’",
+     "u": "https://sports.yahoo.com/nfl/articles/giants-lions-monday-night-football-024853921.html",
+     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "FC Porto defronta Nacional com homenagem a Pinto da Costa na camisola",
-     "u": "https://www.abola.pt/noticias/fc-porto-defronta-nacional-com-homenagem-a-pinto-da-costa-na-camisola-2026122818595938645",
+     "t": "FC Porto faz estágio em Tróia antes do clássico com o Benfica",
+     "u": "https://www.abola.pt/noticias/fc-porto-faz-estagio-em-troia-antes-do-classico-com-o-benfica-2026122814202252253",
      "f": "A Bola",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Mil golos e elogios a outras estrelas do futebol mundial: ideias chave das palavras de Cristiano Ronaldo nos Globe Soccer Awards",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/mil-golos-e-elogios-a-outras-estrelas-do-futebol-mundial-ideias-chave-das-palavras-de-cristiano-ronaldo-nos-globe-soccer-awards",
+     "t": "Benfica-Sporting: sem lugar a amizades",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/benfica-sporting-sem-lugar-a-amizades",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Triatlo: Vasco Vilaça vai defender título Mundial numa prova única em Hamburgo",
-     "u": "https://www.abola.pt/noticias/triatlo-vasco-vilaca-vai-defender-titulo-mundial-numa-prova-unica-em-hamburgo-2026122817434545161",
+     "t": "Avançam em Itália: Milan prepara €100 milhões para atacar o campeonato",
+     "u": "https://www.abola.pt/noticias/avancam-em-italia-milan-prepara-euro100-milhoes-para-atacar-o-campeonato-2026122815301318223",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Prodígio marroquino que foi apontado ao Benfica pondera não renovar com o Chelsea",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/prodigio-marroquino-apontado-ao-benfica-pondera-nao-renovar-com-o-chelsea",
+     "t": "Duda Sampaio deixa o Corinthians e torna-se a venda mais cara do futebol feminino brasileiro",
+     "u": "https://www.record.pt/futebol/futebol-feminino/detalhe/duda-sampaio-deixa-o-corinthians-e-torna-se-a-venda-mais-cara-do-futebol-feminino-brasileiro",
      "f": "Record",
      "alta": false
     }
@@ -113,27 +113,27 @@
    },
    "noticias": [
     {
+     "t": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267614/md-dubai-fc-barcelona-protagonista-noche-globe-soccer-awards.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "1-2: El Barça no puede con el PSG y dice adiós a LaLiga FC Futures",
+     "u": "https://www.mundodeportivo.com/futbol/20261228/1004267655/barca-acaba-psg-planta-semifinales.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
      "alta": false
     },
     {
-     "t": "La respuesta del Manchester United al Bayern por Rashford",
-     "u": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267595/respuesta-manchester-united-bayern-rashford.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
      "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "1-2: El Barça no puede con el PSG y dice adiós",
-     "u": "https://www.mundodeportivo.com/futbol/20261228/1004267655/barca-acaba-psg-planta-semifinales.html",
-     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,8 +147,14 @@
    },
    "noticias": [
     {
-     "t": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
-     "u": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+     "t": "Welsh rugby's reasons to be optimistic in 2027",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": true
+    },
+    {
+     "t": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+     "u": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
      "f": "The Guardian",
      "alta": false
     },
@@ -163,12 +169,6 @@
      "u": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
-    },
-    {
-     "t": "Stokesian Sonny shows he can handle the heat",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
     }
    ]
   },
@@ -181,26 +181,26 @@
    },
    "noticias": [
     {
+     "t": "Las burlas de las promesas del PSG a los juveniles del Barcelona en un torneo Sub 12 que causaron indignación",
+     "u": "https://www.infobae.com/deportes/2026/12/29/las-burlas-de-las-promesas-del-psg-a-los-juveniles-del-barcelona-en-un-torneo-sub-12-que-causaron-indignacion/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
      "u": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Show de Colapinto en el Festival de Goodwood: el dato clave sobre su futuro y la frase que encendió la previa de Argentina-Inglaterra",
-     "u": "https://www.infobae.com/deportes/2026/07/12/show-de-colapinto-en-el-festival-de-la-velocidad-de-goodwood-de-la-frase-sobre-su-futuro-a-encender-la-previa-de-argentina-inglaterra/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "¿Qué club ganó el premio por el que competían River y Boca en los Globe Soccer Awards?",
-     "u": "https://www.ole.com.ar/futbol-internacional/club-gano-premio-competian-river-boca-globe-soccer-awards-ahly-egipto-fans-historic-club-award_0_1I9CnHReE1.html",
+     "t": "Santos piensa en la Libertadores y no se desarma: Gabigol sigue por un año más",
+     "u": "https://www.ole.com.ar/futbol-internacional/gabigol-sigue-santos-prestamo-cruzeiro-copa-libertadores_0_SqDPihEKQo.html",
      "f": "Olé",
      "alta": false
     },
     {
-     "t": "El arquero que descendió en Brasil y está cerca de ser compañero de Messi en Inter Miami",
-     "u": "https://www.ole.com.ar/mls/inter-miami/sergio-rochet-refuerzo-inter-miami-descendo-inter-porto-alegre_0_PxXTMRfBXV.html",
+     "t": "Lionel Messi, de mate y relax en Rosario: ¿cuándo vuelve a entrenar con Inter Miami?",
+     "u": "https://www.ole.com.ar/messi/lionel-messi-vacaciones-foto-mate-relax-rosario-vuelve-entrenar-inter-miami_0_ueAYDT5jcR.html",
      "f": "Olé",
      "alta": false
     }
@@ -231,43 +231,43 @@
  ],
  "destaques": [
   {
-   "t": "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG",
-   "u": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/28/campeao-brasileiro-por-corinthians-e-cruzeiro-acerta-com-o-america-mg.ghtml",
+   "t": "Donovan Mitchell dá caneta em Jayson Tatum e pontua contra os Celtics; veja",
+   "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/28/donovan-mitchell-da-caneta-em-jayton-tatum-e-pontua-contra-os-celtics-veja.ghtml",
    "f": "ge",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "From France: Rayan Cherki Begins to Consider Manchester City Exit in January",
-   "u": "https://sports.yahoo.com/soccer/articles/france-rayan-cherki-begins-consider-203600061.html",
-   "f": "Yahoo Sports",
+   "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+   "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+   "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "FC Porto defronta Nacional com homenagem a Pinto da Costa na camisola",
-   "u": "https://www.abola.pt/noticias/fc-porto-defronta-nacional-com-homenagem-a-pinto-da-costa-na-camisola-2026122818595938645",
+   "t": "FC Porto faz estágio em Tróia antes do clássico com o Benfica",
+   "u": "https://www.abola.pt/noticias/fc-porto-faz-estagio-em-troia-antes-do-classico-com-o-benfica-2026122814202252253",
    "f": "A Bola",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-   "f": "Marca",
+   "t": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
+   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267614/md-dubai-fc-barcelona-protagonista-noche-globe-soccer-awards.html",
+   "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
-   "u": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
-   "f": "The Guardian",
-   "alta": false,
+   "t": "Welsh rugby's reasons to be optimistic in 2027",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC Sport",
+   "alta": true,
    "pais": "GB"
   },
   {
-   "t": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
-   "u": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
+   "t": "Las burlas de las promesas del PSG a los juveniles del Barcelona en un torneo Sub 12 que causaron indignación",
+   "u": "https://www.infobae.com/deportes/2026/12/29/las-burlas-de-las-promesas-del-psg-a-los-juveniles-del-barcelona-en-un-torneo-sub-12-que-causaron-indignacion/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
