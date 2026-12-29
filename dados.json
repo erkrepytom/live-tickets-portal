@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T12:47:17+00:00",
+ "atualizado": "2026-12-29T20:52:22+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,28 +11,28 @@
    },
    "noticias": [
     {
-     "t": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
-     "u": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
+     "t": "Santo André x Cruzeiro - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+     "u": "https://ge.globo.com/mg/triangulo-mineiro/futebol/copa-sp-de-futebol-junior/jogo/11-01-2027/santo-andre-cruzeiro.ghtml",
      "f": "ge",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Vice de futebol do Inter vê chance remota de manter Alan Patrick em 2027",
-     "u": "https://www.gazetaesportiva.com/times/internacional/inter-admite-poucas-chances-de-permanencia-de-alan-patrick/",
+     "t": "Crias de Cotia, ex-atletas do São Paulo se enfrentam na Inglaterra: “Amizade muito boa”",
+     "u": "https://www.gazetaesportiva.com/futebol/futebol-internacional/crias-de-cotia-sao-paulo-se-enfrentam-inglaterra/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Ex-São Paulo, Hudson é anunciado como diretor de futebol do Athletic",
-     "u": "https://www.gazetaesportiva.com/todas-as-noticias/hudson-ex-sao-paulo-diretor-futebol-athletic/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Morre esposa de atacante destaque do México na Copa do Mundo 2026",
-     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/29/morre-esposa-de-atacante-destaque-do-mexico-na-copa-do-mundo-2026.ghtml",
+     "t": "Campeão mundial pelo São Paulo, Thiago Ribeiro chega a clube do AM e fala sobre estreia: \"Quero fazer gols\"",
+     "u": "https://ge.globo.com/am/futebol/times/fast/noticia/2026/12/29/campeao-mundial-pelo-sao-paulo-thiago-ribeiro-chega-a-clube-do-am-e-fala-sobre-estreia-quero-fazer-gols.ghtml",
      "f": "ge",
-     "alta": false
+     "alta": true
+    },
+    {
+     "t": "Juventude anuncia Vitor Bueno, ex-Santos e São Paulo, para a temporada 2027",
+     "u": "https://www.gazetaesportiva.com/times/juventude/juventude-anuncia-vitor-bueno-ex-santos-e-sao-paulo-para-a-temporada-2027/",
+     "f": "Gazeta Esportiva",
+     "alta": true
     }
    ]
   },
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
-     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+     "t": "Geronimo Rulli clockwatch: Man City goalkeeper replaces accident-prone Gianluigi Donnarumma for trip Everton",
+     "u": "https://sports.yahoo.com/soccer/articles/geronimo-rulli-clockwatch-man-city-201900683.html",
+     "f": "Yahoo Sports",
+     "alta": true
+    },
+    {
+     "t": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+     "u": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NFL DFS, Lions vs. Giants: Daily Fantasy picks, lineups, advice for 'Monday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-lions-giants-daily-fantasy-picks-fanduel-draftkings-lineups-advice-monday-night-football-contests/",
+     "t": "Keep getting better: how Joe Mazzulla reacts to Boston Celtics win streak",
+     "u": "https://sports.yahoo.com/nba/articles/keep-getting-better-joe-mazzulla-204146045.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "NBA rumors: 'Annoyed' Knicks sending message to players with trade buzz? Plus latest on Pacers, Magic, more",
+     "u": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "“Chiefs Are My NFL Alabama”: Ryen Russillo Makes Feelings Known on Alleged Fan Fatigue With Patrick Mahomes-Led Team",
-     "u": "https://sports.yahoo.com/nfl/articles/chiefs-nfl-alabama-ryen-russillo-123457414.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "“Joe Burrow Ragebait Campaign,” “Completely Insane”: NFL Fans Rip ESPN for Snubbing Bengals QB From MVP Race Despite Better Stats Than Josh Allen, Bro",
-     "u": "https://sports.yahoo.com/nfl/articles/joe-burrow-ragebait-campaign-completely-123422268.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,15 @@
    },
    "noticias": [
     {
-     "t": "Estar no Sporting e ser... do Benfica: «Ruben Amorim chamava-nos melancias»",
-     "u": "https://www.abola.pt/noticias/estar-no-sporting-e-ser-do-benfica-ruben-amorim-chamava-nos-melancias-2026122910590612583",
+     "t": "Turpin afastado do Lens-PSG após polémica na arbitragem em França",
+     "u": "https://www.abola.pt/noticias/turpin-afastado-do-lens-psg-apos-polemica-na-arbitragem-em-franca-2026122916340034194",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Sporting esfrega as mãos: milhões de Itália estão a caminho",
-     "u": "https://www.abola.pt/noticias/sporting-esfrega-as-maos-milhoes-de-italia-estao-a-caminho-2026122715571006339",
+     "t": "Estrela da Amadora: internacional guineense perto de mudar de ares",
+     "u": "https://www.abola.pt/noticias/estrela-da-amadora-internacional-guineense-perto-de-mudar-de-ares-2026122916394995393",
      "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Benfica-Sporting: leões pontuaram em quatro das últimas cinco visitas à Luz",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/benfica-sporting-leoes-pontuaram-em-quatro-das-ultimas-cinco-visitas-a-luz",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Oficial: Real Madrid empresta Thiago Pitarch ao Racing Santander",
-     "u": "https://www.record.pt/internacional/paises/espanha/racing-santander/detalhe/oficial-real-madrid-empresta-thiago-pitarch-ao-racing-santander",
-     "f": "Record",
      "alta": false
     }
    ]
@@ -113,14 +101,8 @@
    },
    "noticias": [
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
-     "alta": true
-    },
-    {
-     "t": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267614/md-dubai-fc-barcelona-protagonista-noche-globe-soccer-awards.html",
+     "t": "Real Madrid - Dubai Basketball, en directo",
+     "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004267524/real-madrid-dubai-basketball-directo-euroliga-baloncesto.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -131,9 +113,15 @@
      "alta": false
     },
     {
-     "t": "Asencio, al Infantil B del Real Madrid: \"A morder, a reventar al que se ponga por delante\"",
-     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261229/1004267856/asencio-infantil-b-real-madrid-morder-reventar-ponga-delante.html",
+     "t": "El Betis ajusticia al PSG y se medirá al Real Madrid en la final",
+     "u": "https://www.mundodeportivo.com/futbol/20261229/1004267906/betis-ajusticia-psg-medira-real-madrid-final.html",
      "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "f": "Marca",
      "alta": false
     }
    ]
@@ -147,27 +135,27 @@
    },
    "noticias": [
     {
-     "t": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+     "t": "Everton v Manchester City: Premier League – live",
+     "u": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "South Africa need two wickets to level series as 'soft' England crumble LIVE!",
-     "u": "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+     "t": "Spurs latest: Tottenham in talks to appoint second sporting director",
+     "u": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
      "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Highlights: England FIVE down as South Africa close in on victory!",
-     "u": "https://www.skysports.com/watch/video/13628289/south-africa-vs-england-second-test-day-four-morning-highlights",
-     "f": "Sky Sports",
-     "alta": false
-    },
-    {
-     "t": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+     "t": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "NBA All-Star Davis heading to Warriors in blockbuster trade",
+     "u": "https://www.skysports.com/nba/news/12040/13628399/anthony-davis-set-to-be-heading-to-golden-state-warriors-in-stunning-trade-with-draymond-green-going-to-washington-wizards",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,27 +169,27 @@
    },
    "noticias": [
     {
+     "t": "Aston Villa vs. Liverpool, por la Premier League: horario, posibles formaciones y dónde ver en vivo",
+     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/aston-villa-vs-liverpool-premier-league-vivo-horario-tv-verlo-formaciones_0_soVyGR9vuh.html",
+     "f": "Olé",
+     "alta": true
+    },
+    {
+     "t": "Ipswich vs. Chelsea, por la Premier League: día, hora, posibles formaciones y dónde ver el partido",
+     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/ipswich-vs-chelsea-partido-premier-league-dia-horario-formaciones-tv-vivo_0_ijDvYq75HU.html",
+     "f": "Olé",
+     "alta": true
+    },
+    {
+     "t": "Antes de la última práctica previa al cruce con Inglaterra, Mac Allister recordó el Mundial 86: “Ojalá podamos hacer algo parecido a lo que hicieron e",
+     "u": "https://www.infobae.com/deportes/2026/07/14/dia-clave-para-la-seleccion-argentina-entrenara-por-ultima-vez-antes-de-la-semifinal-del-mundial-ante-inglaterra/",
+     "f": "Infobae",
+     "alta": false
+    },
+    {
      "t": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
      "u": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
      "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Escándalo en un torneo Sub 12: el PSG eliminó al Barcelona y el final terminó con un bochornoso cruce",
-     "u": "https://www.ole.com.ar/futbol-internacional/psg-barcelona-laligafcfutures-bagayoko-destinykosiso_0_kb83txq5r2.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
-     "u": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Lautaro: \"Mi gol a Inglaterra será recordado como los de Diego en el 86\"",
-     "u": "https://www.ole.com.ar/seleccion/lautaro-martinez-inglaterra-argentina-mundial-gol_0_mxlawhwoyt.html",
-     "f": "Olé",
      "alta": false
     }
    ]
@@ -227,49 +215,71 @@
      "alta": false
     }
    ]
+  },
+  {
+   "pais": "FR",
+   "nome": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia"
+   },
+   "noticias": [
+    {
+     "t": "Après l'OM, le Levski Sofia saisit à son tour le TAS à la suite des incidents en Ligue Europa",
+     "u": "https://www.lequipe.fr/Football/Actualites/Apres-l-om-le-levski-sofia-saisit-a-son-tour-le-tas-a-la-suite-des-incidents-en-ligue-europa/1753762#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    },
+    {
+     "t": "« Mon message était mauvais » : malgré ses excuses, Wesley Fofana peut-il se relancer à Chelsea ?",
+     "u": "https://www.lequipe.fr/Football/Article/-mon-message-etait-mauvais-malgre-ses-excuses-wesley-fofana-peut-il-se-relancer-a-chelsea/1753761#at_medium=RSS_feeds",
+     "f": "L'Équipe",
+     "alta": false
+    }
+   ]
   }
  ],
  "destaques": [
   {
-   "t": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
-   "u": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
+   "t": "Santo André x Cruzeiro - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "u": "https://ge.globo.com/mg/triangulo-mineiro/futebol/copa-sp-de-futebol-junior/jogo/11-01-2027/santo-andre-cruzeiro.ghtml",
    "f": "ge",
-   "alta": false,
+   "alta": true,
    "pais": "BR"
   },
   {
-   "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
-   "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
-   "f": "CBS Sports",
-   "alta": false,
+   "t": "Geronimo Rulli clockwatch: Man City goalkeeper replaces accident-prone Gianluigi Donnarumma for trip Everton",
+   "u": "https://sports.yahoo.com/soccer/articles/geronimo-rulli-clockwatch-man-city-201900683.html",
+   "f": "Yahoo Sports",
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "Estar no Sporting e ser... do Benfica: «Ruben Amorim chamava-nos melancias»",
-   "u": "https://www.abola.pt/noticias/estar-no-sporting-e-ser-do-benfica-ruben-amorim-chamava-nos-melancias-2026122910590612583",
+   "t": "Turpin afastado do Lens-PSG após polémica na arbitragem em França",
+   "u": "https://www.abola.pt/noticias/turpin-afastado-do-lens-psg-apos-polemica-na-arbitragem-em-franca-2026122916340034194",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-   "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-   "f": "Marca",
-   "alta": true,
+   "t": "Real Madrid - Dubai Basketball, en directo",
+   "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004267524/real-madrid-dubai-basketball-directo-euroliga-baloncesto.html",
+   "f": "Mundo Deportivo",
+   "alta": false,
    "pais": "ES"
   },
   {
-   "t": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
-   "u": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+   "t": "Everton v Manchester City: Premier League – live",
+   "u": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
    "f": "The Guardian",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
-   "u": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
-   "f": "Infobae",
-   "alta": false,
+   "t": "Aston Villa vs. Liverpool, por la Premier League: horario, posibles formaciones y dónde ver en vivo",
+   "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/aston-villa-vs-liverpool-premier-league-vivo-horario-tv-verlo-formaciones_0_soVyGR9vuh.html",
+   "f": "Olé",
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -278,6 +288,13 @@
    "f": "La Gazzetta dello Sport",
    "alta": false,
    "pais": "IT"
+  },
+  {
+   "t": "Après l'OM, le Levski Sofia saisit à son tour le TAS à la suite des incidents en Ligue Europa",
+   "u": "https://www.lequipe.fr/Football/Actualites/Apres-l-om-le-levski-sofia-saisit-a-son-tour-le-tas-a-la-suite-des-incidents-en-ligue-europa/1753762#at_medium=RSS_feeds",
+   "f": "L'Équipe",
+   "alta": false,
+   "pais": "FR"
   }
  ],
  "jogos": []
