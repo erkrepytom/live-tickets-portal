@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T03:46:43+00:00",
+ "atualizado": "2026-12-29T12:47:17+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,14 +11,8 @@
    },
    "noticias": [
     {
-     "t": "Donovan Mitchell dá caneta em Jayson Tatum e pontua contra os Celtics; veja",
-     "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/28/donovan-mitchell-da-caneta-em-jayton-tatum-e-pontua-contra-os-celtics-veja.ghtml",
-     "f": "ge",
-     "alta": true
-    },
-    {
-     "t": "Resumo da Central: acordo de Santos e Cruzeiro por Gabigol, e Dudu e Scarpa fora do Atlético-MG",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/28/resumo-da-central-acordo-de-santos-e-cruzeiro-por-gabigol-e-dudu-e-scarpa-fora-do-atletico-mg.ghtml",
+     "t": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
+     "u": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
      "f": "ge",
      "alta": false
     },
@@ -29,9 +23,15 @@
      "alta": false
     },
     {
-     "t": "Coordenador da base do Palmeiras comenta situação de Endrick no Real Madrid e dá conselho a ex-Palmeiras",
-     "u": "https://www.gazetaesportiva.com/endrick/jp-sampaio-palmeiras-da-conselho-para-endrick-real-madrid/",
+     "t": "Ex-São Paulo, Hudson é anunciado como diretor de futebol do Athletic",
+     "u": "https://www.gazetaesportiva.com/todas-as-noticias/hudson-ex-sao-paulo-diretor-futebol-athletic/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Morre esposa de atacante destaque do México na Copa do Mundo 2026",
+     "u": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/29/morre-esposa-de-atacante-destaque-do-mexico-na-copa-do-mundo-2026.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -51,20 +51,20 @@
      "alta": false
     },
     {
-     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Lions-Giants, Monday Night Football, NFL betting",
-     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-lions-giants-monday-night-football-nfl-betting/",
+     "t": "NFL DFS, Lions vs. Giants: Daily Fantasy picks, lineups, advice for 'Monday Night Football'",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-lions-giants-daily-fantasy-picks-fanduel-draftkings-lineups-advice-monday-night-football-contests/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "‘I Would Like To See Them Roll the Dice’ — LA Radio Host Makes Case for Lakers To Take ‘Massive Risk’ on DeMar DeRozan After Abrupt Nuggets Exit",
-     "u": "https://sports.yahoo.com/nba/articles/see-them-roll-dice-la-032959846.html",
+     "t": "“Chiefs Are My NFL Alabama”: Ryen Russillo Makes Feelings Known on Alleged Fan Fatigue With Patrick Mahomes-Led Team",
+     "u": "https://sports.yahoo.com/nfl/articles/chiefs-nfl-alabama-ryen-russillo-123457414.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Giants-Lions live updates: John Harbaugh aiming for huge comeback on ‘Monday Night Football’",
-     "u": "https://sports.yahoo.com/nfl/articles/giants-lions-monday-night-football-024853921.html",
+     "t": "“Joe Burrow Ragebait Campaign,” “Completely Insane”: NFL Fans Rip ESPN for Snubbing Bengals QB From MVP Race Despite Better Stats Than Josh Allen, Bro",
+     "u": "https://sports.yahoo.com/nfl/articles/joe-burrow-ragebait-campaign-completely-123422268.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,26 +79,26 @@
    },
    "noticias": [
     {
-     "t": "FC Porto faz estágio em Tróia antes do clássico com o Benfica",
-     "u": "https://www.abola.pt/noticias/fc-porto-faz-estagio-em-troia-antes-do-classico-com-o-benfica-2026122814202252253",
+     "t": "Estar no Sporting e ser... do Benfica: «Ruben Amorim chamava-nos melancias»",
+     "u": "https://www.abola.pt/noticias/estar-no-sporting-e-ser-do-benfica-ruben-amorim-chamava-nos-melancias-2026122910590612583",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Benfica-Sporting: sem lugar a amizades",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/benfica-sporting-sem-lugar-a-amizades",
+     "t": "Sporting esfrega as mãos: milhões de Itália estão a caminho",
+     "u": "https://www.abola.pt/noticias/sporting-esfrega-as-maos-milhoes-de-italia-estao-a-caminho-2026122715571006339",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Benfica-Sporting: leões pontuaram em quatro das últimas cinco visitas à Luz",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/benfica-sporting-leoes-pontuaram-em-quatro-das-ultimas-cinco-visitas-a-luz",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Avançam em Itália: Milan prepara €100 milhões para atacar o campeonato",
-     "u": "https://www.abola.pt/noticias/avancam-em-italia-milan-prepara-euro100-milhoes-para-atacar-o-campeonato-2026122815301318223",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Duda Sampaio deixa o Corinthians e torna-se a venda mais cara do futebol feminino brasileiro",
-     "u": "https://www.record.pt/futebol/futebol-feminino/detalhe/duda-sampaio-deixa-o-corinthians-e-torna-se-a-venda-mais-cara-do-futebol-feminino-brasileiro",
+     "t": "Oficial: Real Madrid empresta Thiago Pitarch ao Racing Santander",
+     "u": "https://www.record.pt/internacional/paises/espanha/racing-santander/detalhe/oficial-real-madrid-empresta-thiago-pitarch-ao-racing-santander",
      "f": "Record",
      "alta": false
     }
@@ -113,14 +113,14 @@
    },
    "noticias": [
     {
-     "t": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267614/md-dubai-fc-barcelona-protagonista-noche-globe-soccer-awards.html",
-     "f": "Mundo Deportivo",
-     "alta": false
+     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+     "f": "Marca",
+     "alta": true
     },
     {
-     "t": "1-2: El Barça no puede con el PSG y dice adiós a LaLiga FC Futures",
-     "u": "https://www.mundodeportivo.com/futbol/20261228/1004267655/barca-acaba-psg-planta-semifinales.html",
+     "t": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267614/md-dubai-fc-barcelona-protagonista-noche-globe-soccer-awards.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -131,9 +131,9 @@
      "alta": false
     },
     {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
+     "t": "Asencio, al Infantil B del Real Madrid: \"A morder, a reventar al que se ponga por delante\"",
+     "u": "https://www.mundodeportivo.com/futbol/real-madrid/20261229/1004267856/asencio-infantil-b-real-madrid-morder-reventar-ponga-delante.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,20 +147,20 @@
    },
    "noticias": [
     {
-     "t": "Welsh rugby's reasons to be optimistic in 2027",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": true
-    },
-    {
-     "t": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
-     "u": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+     "t": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
+     "u": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
      "f": "The Guardian",
      "alta": false
     },
     {
-     "t": "Bedingham's monster knock spurs South Africa to big lead over England",
-     "u": "https://www.skysports.com/cricket/news/12040/13628076/david-bedinghams-monster-knock-spurs-south-africa-to-commanding-385-run-lead-over-england-on-third-day-of-second-test",
+     "t": "South Africa need two wickets to level series as 'soft' England crumble LIVE!",
+     "u": "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "Highlights: England FIVE down as South Africa close in on victory!",
+     "u": "https://www.skysports.com/watch/video/13628289/south-africa-vs-england-second-test-day-four-morning-highlights",
      "f": "Sky Sports",
      "alta": false
     },
@@ -181,9 +181,15 @@
    },
    "noticias": [
     {
-     "t": "Las burlas de las promesas del PSG a los juveniles del Barcelona en un torneo Sub 12 que causaron indignación",
-     "u": "https://www.infobae.com/deportes/2026/12/29/las-burlas-de-las-promesas-del-psg-a-los-juveniles-del-barcelona-en-un-torneo-sub-12-que-causaron-indignacion/",
+     "t": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
+     "u": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
      "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Escándalo en un torneo Sub 12: el PSG eliminó al Barcelona y el final terminó con un bochornoso cruce",
+     "u": "https://www.ole.com.ar/futbol-internacional/psg-barcelona-laligafcfutures-bagayoko-destinykosiso_0_kb83txq5r2.html",
+     "f": "Olé",
      "alta": false
     },
     {
@@ -193,14 +199,8 @@
      "alta": false
     },
     {
-     "t": "Santos piensa en la Libertadores y no se desarma: Gabigol sigue por un año más",
-     "u": "https://www.ole.com.ar/futbol-internacional/gabigol-sigue-santos-prestamo-cruzeiro-copa-libertadores_0_SqDPihEKQo.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Lionel Messi, de mate y relax en Rosario: ¿cuándo vuelve a entrenar con Inter Miami?",
-     "u": "https://www.ole.com.ar/messi/lionel-messi-vacaciones-foto-mate-relax-rosario-vuelve-entrenar-inter-miami_0_ueAYDT5jcR.html",
+     "t": "Lautaro: \"Mi gol a Inglaterra será recordado como los de Diego en el 86\"",
+     "u": "https://www.ole.com.ar/seleccion/lautaro-martinez-inglaterra-argentina-mundial-gol_0_mxlawhwoyt.html",
      "f": "Olé",
      "alta": false
     }
@@ -231,10 +231,10 @@
  ],
  "destaques": [
   {
-   "t": "Donovan Mitchell dá caneta em Jayson Tatum e pontua contra os Celtics; veja",
-   "u": "https://ge.globo.com/basquete/nba/noticia/2026/12/28/donovan-mitchell-da-caneta-em-jayton-tatum-e-pontua-contra-os-celtics-veja.ghtml",
+   "t": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
+   "u": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
    "f": "ge",
-   "alta": true,
+   "alta": false,
    "pais": "BR"
   },
   {
@@ -245,29 +245,29 @@
    "pais": "US"
   },
   {
-   "t": "FC Porto faz estágio em Tróia antes do clássico com o Benfica",
-   "u": "https://www.abola.pt/noticias/fc-porto-faz-estagio-em-troia-antes-do-classico-com-o-benfica-2026122814202252253",
+   "t": "Estar no Sporting e ser... do Benfica: «Ruben Amorim chamava-nos melancias»",
+   "u": "https://www.abola.pt/noticias/estar-no-sporting-e-ser-do-benfica-ruben-amorim-chamava-nos-melancias-2026122910590612583",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "MD en Dubai: El FC Barcelona, protagonista de la noche de los Globe Soccer Awards",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267614/md-dubai-fc-barcelona-protagonista-noche-globe-soccer-awards.html",
-   "f": "Mundo Deportivo",
-   "alta": false,
+   "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+   "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+   "f": "Marca",
+   "alta": true,
    "pais": "ES"
   },
   {
-   "t": "Welsh rugby's reasons to be optimistic in 2027",
-   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC Sport",
-   "alta": true,
+   "t": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
+   "u": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+   "f": "The Guardian",
+   "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Las burlas de las promesas del PSG a los juveniles del Barcelona en un torneo Sub 12 que causaron indignación",
-   "u": "https://www.infobae.com/deportes/2026/12/29/las-burlas-de-las-promesas-del-psg-a-los-juveniles-del-barcelona-en-un-torneo-sub-12-que-causaron-indignacion/",
+   "t": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
+   "u": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
    "f": "Infobae",
    "alta": false,
    "pais": "AR"
