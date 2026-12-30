@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T01:56:37+00:00",
+ "atualizado": "2026-12-30T09:31:48+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,28 +11,28 @@
    },
    "noticias": [
     {
-     "t": "Atlético-MG encaminha empréstimo de Júnior Santos a clube da Série A",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/atletico-mg-encaminha-emprestimo-de-junior-santos-a-clube-da-serie-a.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-     "u": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-     "f": "ESPN Brasil",
-     "alta": false
-    },
-    {
      "t": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
      "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
     },
     {
      "t": "Benfica bate Sporting de virada no clássico e diminui distância para o Porto",
      "u": "https://www.gazetaesportiva.com/campeonatos/liga-nos/benfica-vence-sporting-de-virada-e-encosta-no-porto-na-lideranca/",
      "f": "Gazeta Esportiva",
-     "alta": false
+     "alta": true
+    },
+    {
+     "t": "Retrospectiva 2026: Franca conquista penta do NBB e reconstrói time após saída de ídolos",
+     "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/30/retrospectiva-2026-franca-conquista-penta-do-nbb-e-reconstroi-time-apos-saida-de-idolos.ghtml",
+     "f": "ge",
+     "alta": true
+    },
+    {
+     "t": "Retrospectiva 2026: Bragantino vive ano sem sufoco e mantém vaga em competição internacional",
+     "u": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/30/retrospectiva-2026-bragantino-vive-ano-sem-sufoco-e-mantem-vaga-em-competicao-internacional.ghtml",
+     "f": "ge",
+     "alta": true
     }
    ]
   },
@@ -57,15 +57,15 @@
      "alta": false
     },
     {
-     "t": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
-     "u": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
-     "f": "ESPN",
+     "t": "Football to become 10-vs-10?! Juventus icon Alessandro Del Piero proposes radical rule change to transform 'boring' modern game",
+     "u": "https://sports.yahoo.com/soccer/articles/football-become-10-vs-10-091320543.html",
+     "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "World leaders: Wembanyama, Antetokounmpo top early vote for NBA All-Star Game",
-     "u": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
-     "f": "ESPN NBA",
+     "t": "How to Watch Pro Bowl Selection Show: Channel, Live Stream & Start Time for NFL Announcement",
+     "u": "https://sports.yahoo.com/nfl/articles/watch-pro-bowl-selection-show-090001196.html",
+     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,15 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Manchester City escorrega em Liverpool e Arsenal pode voltar a fugir na frente",
-     "u": "https://www.abola.pt/noticias/manchester-city-escorrega-em-liverpool-e-arsenal-pode-voltar-a-fugir-na-frente-2026122922185624097",
+     "t": "João Palhinha caiu na área e Benfica ficou a pedir penálti neste lance (vídeo)",
+     "u": "https://www.abola.pt/noticias/joao-palhinha-caiu-na-area-e-benfica-ficou-a-pedir-penalti-neste-lance-video-2026122923221205547",
      "f": "A Bola",
+     "alta": true
+    },
+    {
+     "t": "VÍDEO: é deste lance que o Sporting se queixa: penálti sobre Suárez?",
+     "u": "https://www.abola.pt/noticias/video-e-deste-lance-que-o-sporting-se-queixa-penalti-sobre-suarez-2026122923254458398",
+     "f": "A Bola",
+     "alta": true
+    },
+    {
+     "t": "Pizzi vibrou na Luz com triunfo do Benfica frente ao Sporting",
+     "u": "https://www.record.pt/multimedia/videos/detalhe/pizzi-vibrou-na-luz-com-triunfo-do-benfica-frente-ao-sporting",
+     "f": "Record",
      "alta": false
     },
     {
-     "t": "«O ataque do Benfica é muito forte» e a lição que vem do Porto",
-     "u": "https://www.abola.pt/video/o-ataque-do-benfica-e-muito-forte-e-a-licao-que-vem-do-porto-2026122813353446627",
-     "f": "A Bola",
+     "t": "As reações ao triunfo do Benfica no dérbi com o Sporting: «Quem tem Prestianni arrisca-se a ganhar»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/clube-de-fas-quem-tem-prestianni-arrisca-se-a-ganhar",
+     "f": "Record",
      "alta": false
     }
    ]
@@ -107,21 +119,21 @@
      "alta": false
     },
     {
-     "t": "1-2: El Betis ajusticia al PSG y se medirá al Real Madrid en la final",
-     "u": "https://www.mundodeportivo.com/futbol/20261229/1004267906/betis-ajusticia-psg-medira-real-madrid-final.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "El PSG encuentra el jugador que necesita para su ataque en el Manchester United y no es Rashford",
-     "u": "https://www.mundodeportivo.com/futbol/fichajes/top/20261229/1004267990/psg-encuentra-jugador-necesita-ataque-manchester-united-no-rashford.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
      "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
      "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "0-2: El Betis pasa por encima del Real Madrid y se proclama campeón de la Futures",
+     "u": "https://www.mundodeportivo.com/futbol/betis/20261229/1004268066/0-2-betis-pasa-encima-real-madrid-proclama-campeon-futures.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "88-102: Paliza de Xavi Pascual al peor Real Madrid del año",
+     "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004268164/88-102-paliza-xavi-pascual-dubai-real-madrid.html",
+     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -141,20 +153,20 @@
      "alta": false
     },
     {
-     "t": "Manchester City drop Donnarumma then two points at improved Everton",
-     "u": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-     "f": "The Guardian",
-     "alta": false
-    },
-    {
-     "t": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+     "t": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+     "u": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
      "t": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
      "u": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Manchester City drop Donnarumma then two points at improved Everton",
+     "u": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
      "f": "The Guardian",
      "alta": false
     }
@@ -169,26 +181,26 @@
    },
    "noticias": [
     {
-     "t": "El arquero de Santos desapareció tras un accidente en lancha: la intensa búsqueda y el comunicado del club",
-     "u": "https://www.ole.com.ar/informacion-general/santos-arquero-diogenes-vinicius-accidente-lancha-barco_0_uDGh7lX0t9.html",
-     "f": "Olé",
-     "alta": true
-    },
-    {
      "t": "Alexis Mac Allister comparó al Liverpool con Boca Juniors: con qué otro club inglés emparejó a River Plate",
      "u": "https://www.infobae.com/deportes/2026/12/29/alexis-mac-allister-comparo-al-liverpool-con-boca-juniors-con-que-otro-club-ingles-emparejo-a-river-plate/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La asistencia del Diablito Echeverri y el gol de Gianluca Prestianni en la victoria del Benfica en el clásico frente al Sporting Lisboa",
-     "u": "https://www.infobae.com/deportes/2026/12/29/la-asistencia-del-diablito-echeverri-y-el-gol-de-gianluca-prestianni-en-la-victoria-del-benfica-en-el-clasico-frente-al-sporting-lisboa/",
+     "t": "Cierre de año a puro fútbol: los partidazos de Premier League de este miércoles 30 de diciembre",
+     "u": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-miercoles-30-diciembre-2026-premier-league-vivo-tv_0_SLTSHk3vMS.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Fue el mejor juvenil de Europa, pero las lesiones pusieron en jaque su carrera: la historia del ex Bayern y PSG que podría jugar en Uruguay",
+     "u": "https://www.infobae.com/deportes/2026/12/30/fue-el-mejor-juvenil-de-europa-pero-las-lesiones-pusieron-en-jaque-su-carrera-la-historia-del-ex-bayern-y-psg-que-podria-jugar-en-uruguay/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "De descender con Aldosivi al fútbol mexicano: Martín García jugará en Necaxa",
-     "u": "https://www.ole.com.ar/futbol-internacional/america/aldosivi-necaxa-venta-martin-garcia-presentacion-oficial_0_EkfAUOOGC7.html",
+     "t": "La historia de Diógenes Vinícius, el arquero de Santos que sigue desaparecido por un accidente en lancha",
+     "u": "https://www.ole.com.ar/informacion-general/santos-brasil-diogenes-vinicius-arquero-accidente-barco-lancha-noticias-desaparicion-historia-hijo-madre_0_U7ja9jzbUw.html",
      "f": "Olé",
      "alta": false
     }
@@ -225,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Benfica s'impose face au Sporting Portugal et inflige une deuxième défaite à Paulo Fonseca",
-     "u": "https://www.lequipe.fr/Football/Actualites/Benfica-s-impose-face-au-sporting-portugal-et-inflige-une-deuxieme-defaite-a-paulo-fonseca/1753785#at_medium=RSS_feeds",
+     "t": "Le gardien de Santos Diogenes porté disparu en mer, trois morts dans un accident de bateau",
+     "u": "https://www.lequipe.fr/Football/Actualites/Le-gardien-de-santos-diogenes-porte-disparu-en-mer-trois-morts-dans-un-accident-de-bateau/1753806#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": false
+     "alta": true
     },
     {
-     "t": "Anthony Davis aux Warriors et Draymond Green aux Wizards, un échange gagnant-gagnant pour les deux franchises NBA ?",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Anthony-davis-aux-warriors-et-draymond-green-aux-wizards-un-echange-gagnant-gagnant-pour-les-deux-franchises-nba/1753782#at_medium=RSS_feeds",
+     "t": "Luka Doncic revient avec 40 points et relance les Los Angeles Lakers face à Houston",
+     "u": "https://www.lequipe.fr/Basket/Actualites/Luka-doncic-revient-avec-40-points-et-relance-les-los-angeles-lakers-face-a-houston/1753803#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -241,10 +253,10 @@
  ],
  "destaques": [
   {
-   "t": "Atlético-MG encaminha empréstimo de Júnior Santos a clube da Série A",
-   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/atletico-mg-encaminha-emprestimo-de-junior-santos-a-clube-da-serie-a.ghtml",
-   "f": "ge",
-   "alta": false,
+   "t": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
+   "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
+   "f": "Gazeta Esportiva",
+   "alta": true,
    "pais": "BR"
   },
   {
@@ -255,10 +267,10 @@
    "pais": "US"
   },
   {
-   "t": "Manchester City escorrega em Liverpool e Arsenal pode voltar a fugir na frente",
-   "u": "https://www.abola.pt/noticias/manchester-city-escorrega-em-liverpool-e-arsenal-pode-voltar-a-fugir-na-frente-2026122922185624097",
+   "t": "João Palhinha caiu na área e Benfica ficou a pedir penálti neste lance (vídeo)",
+   "u": "https://www.abola.pt/noticias/joao-palhinha-caiu-na-area-e-benfica-ficou-a-pedir-penalti-neste-lance-video-2026122923221205547",
    "f": "A Bola",
-   "alta": false,
+   "alta": true,
    "pais": "PT"
   },
   {
@@ -276,10 +288,10 @@
    "pais": "GB"
   },
   {
-   "t": "El arquero de Santos desapareció tras un accidente en lancha: la intensa búsqueda y el comunicado del club",
-   "u": "https://www.ole.com.ar/informacion-general/santos-arquero-diogenes-vinicius-accidente-lancha-barco_0_uDGh7lX0t9.html",
-   "f": "Olé",
-   "alta": true,
+   "t": "Alexis Mac Allister comparó al Liverpool con Boca Juniors: con qué otro club inglés emparejó a River Plate",
+   "u": "https://www.infobae.com/deportes/2026/12/29/alexis-mac-allister-comparo-al-liverpool-con-boca-juniors-con-que-otro-club-ingles-emparejo-a-river-plate/",
+   "f": "Infobae",
+   "alta": false,
    "pais": "AR"
   },
   {
@@ -290,10 +302,10 @@
    "pais": "IT"
   },
   {
-   "t": "Benfica s'impose face au Sporting Portugal et inflige une deuxième défaite à Paulo Fonseca",
-   "u": "https://www.lequipe.fr/Football/Actualites/Benfica-s-impose-face-au-sporting-portugal-et-inflige-une-deuxieme-defaite-a-paulo-fonseca/1753785#at_medium=RSS_feeds",
+   "t": "Le gardien de Santos Diogenes porté disparu en mer, trois morts dans un accident de bateau",
+   "u": "https://www.lequipe.fr/Football/Actualites/Le-gardien-de-santos-diogenes-porte-disparu-en-mer-trois-morts-dans-un-accident-de-bateau/1753806#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": false,
+   "alta": true,
    "pais": "FR"
   }
  ],
