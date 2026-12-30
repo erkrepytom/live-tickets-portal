@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T09:31:48+00:00",
+ "atualizado": "2026-12-30T17:46:42+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,28 +11,28 @@
    },
    "noticias": [
     {
-     "t": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
-     "f": "Gazeta Esportiva",
-     "alta": true
-    },
-    {
-     "t": "Benfica bate Sporting de virada no clássico e diminui distância para o Porto",
-     "u": "https://www.gazetaesportiva.com/campeonatos/liga-nos/benfica-vence-sporting-de-virada-e-encosta-no-porto-na-lideranca/",
-     "f": "Gazeta Esportiva",
-     "alta": true
-    },
-    {
-     "t": "Retrospectiva 2026: Franca conquista penta do NBB e reconstrói time após saída de ídolos",
-     "u": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/30/retrospectiva-2026-franca-conquista-penta-do-nbb-e-reconstroi-time-apos-saida-de-idolos.ghtml",
+     "t": "Cruzeiro renova com goleira Camila, decisiva no título da Libertadores sobre o Corinthians",
+     "u": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/30/cruzeiro-renova-com-goleira-camila-decisiva-no-titulo-da-libertadores-sobre-o-corinthians.ghtml",
      "f": "ge",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Retrospectiva 2026: Bragantino vive ano sem sufoco e mantém vaga em competição internacional",
-     "u": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/30/retrospectiva-2026-bragantino-vive-ano-sem-sufoco-e-mantem-vaga-em-competicao-internacional.ghtml",
+     "t": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
+     "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
+     "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Retrospectiva 2026: Atlético-PI, Piauí, River-PI e Flamengo-PI fazem campanhas históricas no ano",
+     "u": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/retrospectiva-2026-atletico-pi-piaui-river-pi-e-flamengo-pi-fazem-campanhas-historicas-no-ano.ghtml",
      "f": "ge",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Palmeiras segue preparação para disputa da Copa São Paulo",
+     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-segue-preparacao-para-disputa-da-copa-sao-paulo/",
+     "f": "Gazeta Esportiva",
+     "alta": false
     }
    ]
   },
@@ -45,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model",
-     "u": "https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-tuesday-december-29/",
+     "t": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
+     "u": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Houston-Oregon, Spurs-Grizzlies, college football, NBA",
-     "u": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-houston-oregon-spurs-grizzlies-college-football-nba/",
+     "t": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 30",
+     "u": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-30/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "Football to become 10-vs-10?! Juventus icon Alessandro Del Piero proposes radical rule change to transform 'boring' modern game",
-     "u": "https://sports.yahoo.com/soccer/articles/football-become-10-vs-10-091320543.html",
+     "t": "LA’s ability to choke away big leads is literally unrivaled in NBA history",
+     "u": "https://sports.yahoo.com/nba/articles/la-ability-choke-away-big-173158061.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "How to Watch Pro Bowl Selection Show: Channel, Live Stream & Start Time for NFL Announcement",
-     "u": "https://sports.yahoo.com/nfl/articles/watch-pro-bowl-selection-show-090001196.html",
+     "t": "Who's in and out for Oregon Ducks in football transfer portal?",
+     "u": "https://sports.yahoo.com/college-football/articles/whos-oregon-ducks-football-transfer-173555748.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "João Palhinha caiu na área e Benfica ficou a pedir penálti neste lance (vídeo)",
-     "u": "https://www.abola.pt/noticias/joao-palhinha-caiu-na-area-e-benfica-ficou-a-pedir-penalti-neste-lance-video-2026122923221205547",
+     "t": "Mercado: foi associado ao Benfica, mas já está em Itália para reforçar o Nápoles",
+     "u": "https://www.abola.pt/noticias/mercado-foi-associado-ao-benfica-mas-ja-esta-em-italia-para-reforcar-o-napoles-2026123016412146013",
      "f": "A Bola",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "VÍDEO: é deste lance que o Sporting se queixa: penálti sobre Suárez?",
-     "u": "https://www.abola.pt/noticias/video-e-deste-lance-que-o-sporting-se-queixa-penalti-sobre-suarez-2026122923254458398",
-     "f": "A Bola",
-     "alta": true
-    },
-    {
-     "t": "Pizzi vibrou na Luz com triunfo do Benfica frente ao Sporting",
-     "u": "https://www.record.pt/multimedia/videos/detalhe/pizzi-vibrou-na-luz-com-triunfo-do-benfica-frente-ao-sporting",
+     "t": "Benfica B-Sporting B, em direto",
+     "u": "https://www.record.pt/futebol/futebol-nacional/2--liga/detalhe/20261230-163706-benfica-b-sporting-b-em-direto",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "As reações ao triunfo do Benfica no dérbi com o Sporting: «Quem tem Prestianni arrisca-se a ganhar»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/clube-de-fas-quem-tem-prestianni-arrisca-se-a-ganhar",
+     "t": "Antigo jogador do Benfica provoca Sporting: «Lisboa é e sempre será vermelha a branca»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/antigo-jogador-do-benfica-provoca-sporting-lisboa-e-e-sempre-sera-vermelha-a-branca",
      "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "O mundo viu e ficou rendido: Benfica-Sporting deu que falar (e muito) além-fronteiras",
+     "u": "https://www.abola.pt/noticias/o-mundo-viu-e-ficou-rendido-benfica-sporting-deu-que-falar-e-muito-alem-fronteiras-2026123011204172159",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,6 +113,18 @@
    },
    "noticias": [
     {
+     "t": "Anadolu Efes - Barça, en directo",
+     "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004267527/anadolu-efes-barca-directo-euroliga-baloncesto.html",
+     "f": "Mundo Deportivo",
+     "alta": true
+    },
+    {
+     "t": "Mensaje de condolencia del FC Barcelona por la tragedia que afecta al Santos",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268410/mensaje-condolencia-fc-barcelona-tragedia-afecta-santos.html",
+     "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
      "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
      "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
      "f": "Marca",
@@ -122,18 +134,6 @@
      "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
      "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
      "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "0-2: El Betis pasa por encima del Real Madrid y se proclama campeón de la Futures",
-     "u": "https://www.mundodeportivo.com/futbol/betis/20261229/1004268066/0-2-betis-pasa-encima-real-madrid-proclama-campeon-futures.html",
-     "f": "Mundo Deportivo",
-     "alta": false
-    },
-    {
-     "t": "88-102: Paliza de Xavi Pascual al peor Real Madrid del año",
-     "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261229/1004268164/88-102-paliza-xavi-pascual-dubai-real-madrid.html",
-     "f": "Mundo Deportivo",
      "alta": false
     }
    ]
@@ -147,27 +147,27 @@
    },
    "noticias": [
     {
-     "t": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
      "t": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
      "u": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
-     "u": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
-     "f": "The Guardian",
+     "t": "Sporting director Freedman leaves role amid Premier League return links",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Manchester City drop Donnarumma then two points at improved Everton",
-     "u": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-     "f": "The Guardian",
+     "t": "England to consider batting Root at No 3 in Cape Town Test",
+     "u": "https://www.skysports.com/cricket/news/12040/13628625/england-could-move-joe-root-to-no-3-for-deciding-test-match-vs-south-africa-with-harry-brook-jumping-up-to-no-4",
+     "f": "Sky Sports",
+     "alta": false
+    },
+    {
+     "t": "England floored by 'punch in the nose' and must get back up in Cape Town",
+     "u": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -187,20 +187,20 @@
      "alta": false
     },
     {
-     "t": "Cierre de año a puro fútbol: los partidazos de Premier League de este miércoles 30 de diciembre",
-     "u": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-miercoles-30-diciembre-2026-premier-league-vivo-tv_0_SLTSHk3vMS.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
-     "t": "Fue el mejor juvenil de Europa, pero las lesiones pusieron en jaque su carrera: la historia del ex Bayern y PSG que podría jugar en Uruguay",
-     "u": "https://www.infobae.com/deportes/2026/12/30/fue-el-mejor-juvenil-de-europa-pero-las-lesiones-pusieron-en-jaque-su-carrera-la-historia-del-ex-bayern-y-psg-que-podria-jugar-en-uruguay/",
+     "t": "Conmoción en el mundo del fútbol por la muerte del arquero de Santos Diógenes Vinicius: el mensaje de Neymar",
+     "u": "https://www.infobae.com/deportes/2026/12/30/conmocion-en-el-mundo-del-futbol-por-la-muerte-del-arquero-de-santos-diogenes-vinicius-el-mensaje-de-neymar/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "La historia de Diógenes Vinícius, el arquero de Santos que sigue desaparecido por un accidente en lancha",
-     "u": "https://www.ole.com.ar/informacion-general/santos-brasil-diogenes-vinicius-arquero-accidente-barco-lancha-noticias-desaparicion-historia-hijo-madre_0_U7ja9jzbUw.html",
+     "t": "Boca recargado: el plan de Riquelme y Arruabarrena para potenciar al tricampeón en el mercado de pases",
+     "u": "https://www.ole.com.ar/boca-juniors/boca-recargado-plan-riquelme-arruabarrena-potenciar-tricampeon_0_FwWsCPKSEf.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "Una mano para Pochettino: el nombre que suena para ayudar al Manchester United en su crisis",
+     "u": "https://www.ole.com.ar/futbol-internacional/inglaterra/mano-pochettino-nombre-united-salida-ayuda-crisis-director-deportivo-freedman_0_z7O44PQRcC.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Le gardien de Santos Diogenes porté disparu en mer, trois morts dans un accident de bateau",
-     "u": "https://www.lequipe.fr/Football/Actualites/Le-gardien-de-santos-diogenes-porte-disparu-en-mer-trois-morts-dans-un-accident-de-bateau/1753806#at_medium=RSS_feeds",
+     "t": "Chelsea interdit à ses joueurs de participer au jeu de gestion de football virtuel Fantasy Premier League",
+     "u": "https://www.lequipe.fr/Football/Actualites/Chelsea-interdit-a-ses-joueurs-de-participer-au-jeu-de-gestion-de-football-virtuel-fantasy-premier-league/1753883#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Luka Doncic revient avec 40 points et relance les Los Angeles Lakers face à Houston",
-     "u": "https://www.lequipe.fr/Basket/Actualites/Luka-doncic-revient-avec-40-points-et-relance-les-los-angeles-lakers-face-a-houston/1753803#at_medium=RSS_feeds",
+     "t": "Le football brésilien sous le choc après la mort en mer de Diogenes, le gardien de Santos et coéquipier de Neymar",
+     "u": "https://www.lequipe.fr/Football/Actualites/Le-football-bresilien-sous-le-choc-apres-la-mort-en-mer-de-diogenes-le-gardien-de-santos-et-coequipier-de-neymar/1753861#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,36 +253,36 @@
  ],
  "destaques": [
   {
-   "t": "Corinthians libera André para viajar à Itália e realizar exames no Napoli",
-   "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-libera-andre-exames-napoli-italia/",
-   "f": "Gazeta Esportiva",
-   "alta": true,
+   "t": "Cruzeiro renova com goleira Camila, decisiva no título da Libertadores sobre o Corinthians",
+   "u": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/30/cruzeiro-renova-com-goleira-camila-decisiva-no-titulo-da-libertadores-sobre-o-corinthians.ghtml",
+   "f": "ge",
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Lakers vs. Rockets prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 29 from proven model",
-   "u": "https://www.cbssports.com/betting/news/lakers-rockets-prediction-odds-time-2026-nba-picks-tuesday-december-29/",
+   "t": "Gianluigi Donnarumma open to leaving Manchester City with Inter expected to explore deal in 2027",
+   "u": "https://www.cbssports.com/soccer/news/gianluigi-donnarumma-open-to-leaving-manchester-city-inter-expected-to-explore-deal/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "João Palhinha caiu na área e Benfica ficou a pedir penálti neste lance (vídeo)",
-   "u": "https://www.abola.pt/noticias/joao-palhinha-caiu-na-area-e-benfica-ficou-a-pedir-penalti-neste-lance-video-2026122923221205547",
+   "t": "Mercado: foi associado ao Benfica, mas já está em Itália para reforçar o Nápoles",
+   "u": "https://www.abola.pt/noticias/mercado-foi-associado-ao-benfica-mas-ja-esta-em-italia-para-reforcar-o-napoles-2026123016412146013",
    "f": "A Bola",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-   "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-   "f": "Marca",
-   "alta": false,
+   "t": "Anadolu Efes - Barça, en directo",
+   "u": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004267527/anadolu-efes-barca-directo-euroliga-baloncesto.html",
+   "f": "Mundo Deportivo",
+   "alta": true,
    "pais": "ES"
   },
   {
-   "t": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-   "u": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+   "t": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+   "u": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
    "f": "BBC Sport",
    "alta": false,
    "pais": "GB"
@@ -302,10 +302,10 @@
    "pais": "IT"
   },
   {
-   "t": "Le gardien de Santos Diogenes porté disparu en mer, trois morts dans un accident de bateau",
-   "u": "https://www.lequipe.fr/Football/Actualites/Le-gardien-de-santos-diogenes-porte-disparu-en-mer-trois-morts-dans-un-accident-de-bateau/1753806#at_medium=RSS_feeds",
+   "t": "Chelsea interdit à ses joueurs de participer au jeu de gestion de football virtuel Fantasy Premier League",
+   "u": "https://www.lequipe.fr/Football/Actualites/Chelsea-interdit-a-ses-joueurs-de-participer-au-jeu-de-gestion-de-football-virtuel-fantasy-premier-league/1753883#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": true,
+   "alta": false,
    "pais": "FR"
   }
  ],
