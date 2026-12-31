@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T06:48:21+00:00",
+ "atualizado": "2026-12-31T15:27:18+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,15 +11,27 @@
    },
    "noticias": [
     {
-     "t": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
-     "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
+     "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
+     "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Palmeiras segue preparação para disputa da Copa São Paulo",
-     "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-segue-preparacao-para-disputa-da-copa-sao-paulo/",
+     "t": "Corinthians oficializa venda de André ao Napoli após imbróglio; veja detalhes",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-oficializa-venda-andre-napoli/",
      "f": "Gazeta Esportiva",
+     "alta": false
+    },
+    {
+     "t": "Com filho de Hulk, Atlético-MG divulga jogadores para a Copinha; veja lista",
+     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/31/com-filho-de-hulk-atletico-mg-divulga-jogadores-para-a-copinha-veja-lista.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Corinthians vende André ao Napoli por 11 milhões de euros",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+     "f": "ge",
      "alta": false
     }
    ]
@@ -33,26 +45,26 @@
    },
    "noticias": [
     {
-     "t": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-     "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+     "t": "Bengals vs. Ravens odds, picks, prediction: NFL Week 17 best bets, player props for Thursday Night Football",
+     "u": "https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-picks-prediction-nfl-week-17-best-bets-player-props-for-thursday-night-football/",
      "f": "CBS Sports",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
-     "u": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+     "t": "January transfer window preview: Antonio Nusa and Folarin Balogun, plus Arsenal, Manchester United and more",
+     "u": "https://www.cbssports.com/soccer/news/january-transfer-window-preview-antonio-nusa-folarin-balogun-arsenal-manchester-united/",
      "f": "CBS Sports",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "TST Images: Kings defeat Leafs, 3-2, at Crypto.com Arena",
-     "u": "https://sports.yahoo.com/nhl/articles/tst-images-kings-defeat-leafs-063436088.html",
+     "t": "Tom Brady names the current NFL coach who ‘should be in the Hall of Fame’",
+     "u": "https://sports.yahoo.com/nfl/articles/tom-brady-names-current-nfl-152500830.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "‘That's Outrageous': Mohammed Ben Sulayem Claims One Formula 1 Team Spent $2 Billion on Engine Development",
-     "u": "https://sports.yahoo.com/f1/articles/thats-outrageous-mohammed-ben-sulayem-061049179.html",
+     "t": "Green Bay Packers: Jayden Reed NFL future suddenly in doubt after dire injury update",
+     "u": "https://sports.yahoo.com/nfl/articles/green-bay-packers-jayden-reed-151413944.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -67,27 +79,27 @@
    },
    "noticias": [
     {
-     "t": "Arsenal volta a vencer fora e reforça liderança da Premier League",
-     "u": "https://www.abola.pt/noticias/arsenal-volta-a-vencer-fora-e-reforca-lideranca-da-premier-league-2026123021054099696",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "'Backstage Sporting' do dérbi com o Benfica",
-     "u": "https://www.abola.pt/video/backstage-sporting-do-derbi-com-o-benfica-2026123017373573729",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "Agostinho Bento em entrevista: «FC Porto faz as coisas de forma perfeita»",
-     "u": "https://www.record.pt/futebol/futebol-nacional/liga-3/detalhe/agostinho-bento-em-entrevista-fc-porto-faz-as-coisas-de-forma-perfeita",
+     "t": "Neemias Queta marca 11 pontos na 13.ª vitória seguida dos Boston Celtics",
+     "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-marca-11-pontos-na-13-vitoria-seguida-dos-boston-celtics",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Thiago Pitarch no 'até já' ao Real Madrid: «Mourinho disse-me que tinha pena que eu saísse»",
-     "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/thiago-pitarch-no-ate-ja-ao-real-madrid-mourinho-disse-me-que-tinha-pena-que-eu-saisse",
+     "t": "Prodígio francês do Borussia Dortmund apontado ao Real Madrid",
+     "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/prodigio-frances-do-borussia-dortmund-apontado-ao-real-madrid",
      "f": "Record",
+     "alta": false
+    },
+    {
+     "t": "Chelsea proíbe jogadores e equipa técnica de participarem na 'Fantasy' da Premier League",
+     "u": "https://www.abola.pt/noticias/chelsea-proibe-jogadores-e-equipa-tecnica-de-participarem-na-fantasy-da-premier-league-2026123018261220794",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
+     "t": "Mercado: foi associado ao Benfica, mas já está em Itália para reforçar o Nápoles",
+     "u": "https://www.abola.pt/noticias/mercado-foi-associado-ao-benfica-mas-ja-esta-em-italia-para-reforcar-o-napoles-2026123016412146013",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -101,14 +113,14 @@
    },
    "noticias": [
     {
-     "t": "Mensaje de condolencia del FC Barcelona por la tragedia que afecta al Santos",
-     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268410/mensaje-condolencia-fc-barcelona-tragedia-afecta-santos.html",
+     "t": "\"Yo, de él, me iría al Real Madrid o al Barça\"",
+     "u": "https://www.mundodeportivo.com/futbol/premier-league/20261231/1004268593/me-iria-real-madrid-barca.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "El Barça lo crió, apunta a nº1 de draft y tiene a América loca con sus 2,18: “Lo que vi esta noche es único”",
-     "u": "https://www.mundodeportivo.com/baloncesto/nba/20261231/1004268541/barca-crio-apunta-numero-1-draft-america-loca-2-18-vi-noche-unico.html",
+     "t": "El Barça recibirá finalmente 838.970 euros del Mundial de Clubes 2025",
+     "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268687/barca-recibira-finalmente-838-970-euros-mundial-clubes-2025.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -135,9 +147,9 @@
    },
    "noticias": [
     {
-     "t": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-     "u": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-     "f": "The Guardian",
+     "t": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+     "u": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     },
     {
@@ -147,15 +159,15 @@
      "alta": false
     },
     {
-     "t": "A sliding doors moment - so will the real Liverpool now stand up?",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
+     "t": "Archer out? Spinner in? How might England bowling attack look in final Test?",
+     "u": "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test",
+     "f": "Sky Sports",
      "alta": false
     },
     {
-     "t": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-     "u": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-     "f": "The Guardian",
+     "t": "Dowman signs first professional Arsenal contract after turning 17",
+     "u": "https://www.skysports.com/football/news/12040/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -169,21 +181,27 @@
    },
    "noticias": [
     {
+     "t": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
+     "u": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
+     "f": "Infobae",
+     "alta": true
+    },
+    {
+     "t": "El reconocimiento que recibió Lando Norris y que considera “casi más especial” que su título de Fórmula 1",
+     "u": "https://www.ole.com.ar/autos/lando-norris-reconocimiento-especial-campeon-f1-formula-1-miembro-orden-imperio-britanico_0_bpjAAccBVa.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "La confesión de Verstappen sobre por qué pensó en dejar la Fórmula 1: “Era insoportable”",
+     "u": "https://www.ole.com.ar/autos/max-verstappen-hablo-posible-retiro-formula-1_0_Tdm4mtZkcA.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
      "t": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo",
      "u": "https://www.infobae.com/deportes/2026/12/31/se-formo-en-boca-juniors-brillo-en-un-superclasico-ante-river-plate-y-fue-presentado-por-dos-clubes-de-europa-al-mismo-tiempo/",
      "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "El show de Alexis Mac Allister en la remontada del Liverpool ante Aston Villa: marcó un golazo y generó una expulsión",
-     "u": "https://www.infobae.com/deportes/2026/12/30/el-show-de-alexis-mac-allister-en-la-remontada-del-liverpool-ante-aston-villa-marco-un-golazo-y-genero-una-expulsion/",
-     "f": "Infobae",
-     "alta": false
-    },
-    {
-     "t": "Sigue el goleador: Suárez renovaría su vínculo con el Inter Miami",
-     "u": "https://www.ole.com.ar/mls/inter-miami/suarez-rato-pistolero-renovaria-vinculo-inter-miami_0_1dw8Y5aasI.html",
-     "f": "Olé",
      "alta": false
     }
    ]
@@ -219,14 +237,14 @@
    },
    "noticias": [
     {
-     "t": "Billets chers ou prix populaires : le dilemme des petits clubs face au PSG, à l'OM et aux cadors de Ligue 1 en Coupe de France",
-     "u": "https://www.lequipe.fr/Football/Article/Billets-chers-ou-prix-populaires-le-dilemme-des-petits-clubs-face-au-psg-a-l-om-et-aux-cadors-de-ligue-1-en-coupe-de-france/1753863#at_medium=RSS_feeds",
+     "t": "CAN, Coupe du monde, JO, Tour de France... On revient sur vos pronos de l'année 2026 !",
+     "u": "https://www.lequipe.fr/Tous-sports/Actualites/Can-coupe-du-monde-jo-tour-de-france-on-revient-sur-vos-pronos-de-l-annee-2026/1753386#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "Vainqueur à Fulham sans briller, Arsenal reprend 6 points d'avance sur Manchester City en tête de la Premier League",
-     "u": "https://www.lequipe.fr/Football/Actualites/Vainqueur-a-fulham-sans-briller-arsenal-reprend-6-points-d-avance-sur-manchester-city/1753943#at_medium=RSS_feeds",
+     "t": "LeBron James a fêté ses 42 ans : les chiffres de son incroyable longévité en NBA",
+     "u": "https://www.lequipe.fr/Basket/Article/Lebron-james-a-fete-ses-42-ans-les-chiffres-de-son-incroyable-longevite-en-nba/1753986#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -235,45 +253,45 @@
  ],
  "destaques": [
   {
-   "t": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
-   "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
+   "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
+   "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
    "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-   "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+   "t": "Bengals vs. Ravens odds, picks, prediction: NFL Week 17 best bets, player props for Thursday Night Football",
+   "u": "https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-picks-prediction-nfl-week-17-best-bets-player-props-for-thursday-night-football/",
    "f": "CBS Sports",
-   "alta": true,
+   "alta": false,
    "pais": "US"
   },
   {
-   "t": "Arsenal volta a vencer fora e reforça liderança da Premier League",
-   "u": "https://www.abola.pt/noticias/arsenal-volta-a-vencer-fora-e-reforca-lideranca-da-premier-league-2026123021054099696",
-   "f": "A Bola",
+   "t": "Neemias Queta marca 11 pontos na 13.ª vitória seguida dos Boston Celtics",
+   "u": "https://www.record.pt/modalidades/basquetebol/nba/detalhe/neemias-queta-marca-11-pontos-na-13-vitoria-seguida-dos-boston-celtics",
+   "f": "Record",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Mensaje de condolencia del FC Barcelona por la tragedia que afecta al Santos",
-   "u": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268410/mensaje-condolencia-fc-barcelona-tragedia-afecta-santos.html",
+   "t": "\"Yo, de él, me iría al Real Madrid o al Barça\"",
+   "u": "https://www.mundodeportivo.com/futbol/premier-league/20261231/1004268593/me-iria-real-madrid-barca.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
   },
   {
-   "t": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-   "u": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-   "f": "The Guardian",
+   "t": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+   "u": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC Sport",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo",
-   "u": "https://www.infobae.com/deportes/2026/12/31/se-formo-en-boca-juniors-brillo-en-un-superclasico-ante-river-plate-y-fue-presentado-por-dos-clubes-de-europa-al-mismo-tiempo/",
+   "t": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
+   "u": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
    "f": "Infobae",
-   "alta": false,
+   "alta": true,
    "pais": "AR"
   },
   {
@@ -284,8 +302,8 @@
    "pais": "IT"
   },
   {
-   "t": "Billets chers ou prix populaires : le dilemme des petits clubs face au PSG, à l'OM et aux cadors de Ligue 1 en Coupe de France",
-   "u": "https://www.lequipe.fr/Football/Article/Billets-chers-ou-prix-populaires-le-dilemme-des-petits-clubs-face-au-psg-a-l-om-et-aux-cadors-de-ligue-1-en-coupe-de-france/1753863#at_medium=RSS_feeds",
+   "t": "CAN, Coupe du monde, JO, Tour de France... On revient sur vos pronos de l'année 2026 !",
+   "u": "https://www.lequipe.fr/Tous-sports/Actualites/Can-coupe-du-monde-jo-tour-de-france-on-revient-sur-vos-pronos-de-l-annee-2026/1753386#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
