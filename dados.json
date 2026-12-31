@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T23:45:56+00:00",
+ "atualizado": "2026-12-31T06:48:21+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,21 +11,9 @@
    },
    "noticias": [
     {
-     "t": "Em negócio por Júnior Santos, Atlético-MG acerta permanência de zagueiro na base",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/em-negocio-por-junior-santos-atletico-mg-acerta-permanencia-de-zagueiro-na-base.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
      "t": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
      "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
      "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Resumo da Central: Botafogo anuncia três, Grêmio fecha com Melk e Carrascal fala sobre futuro no Fla",
-     "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/30/resumo-da-central-botafogo-anuncia-tres-gremio-fecha-com-melk-e-carrascal-fala-sobre-futuro-no-fla.ghtml",
-     "f": "ge",
      "alta": false
     },
     {
@@ -45,26 +33,26 @@
    },
    "noticias": [
     {
-     "t": "27 questions Grizzlies must answer before making 2027 NBA Finals focused trades",
-     "u": "https://sports.yahoo.com/nba/articles/27-questions-grizzlies-must-answer-233750776.html",
+     "t": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
+     "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+     "f": "CBS Sports",
+     "alta": true
+    },
+    {
+     "t": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
+     "u": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+     "f": "CBS Sports",
+     "alta": true
+    },
+    {
+     "t": "TST Images: Kings defeat Leafs, 3-2, at Crypto.com Arena",
+     "u": "https://sports.yahoo.com/nhl/articles/tst-images-kings-defeat-leafs-063436088.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
-     "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Use BetMGM bonus code CBSSPORTS to get $1,500 in bonus bets for Utah vs. Miami, College Football Playoff",
-     "u": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-utah-vs-miami-college-football-playoff/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Todd Monken on verge of NFL history with Cleveland Browns",
-     "u": "https://sports.yahoo.com/nfl/articles/todd-monken-verge-nfl-history-233724553.html",
+     "t": "‘That's Outrageous': Mohammed Ben Sulayem Claims One Formula 1 Team Spent $2 Billion on Engine Development",
+     "u": "https://sports.yahoo.com/f1/articles/thats-outrageous-mohammed-ben-sulayem-061049179.html",
      "f": "Yahoo Sports",
      "alta": false
     }
@@ -79,20 +67,20 @@
    },
    "noticias": [
     {
+     "t": "Arsenal volta a vencer fora e reforça liderança da Premier League",
+     "u": "https://www.abola.pt/noticias/arsenal-volta-a-vencer-fora-e-reforca-lideranca-da-premier-league-2026123021054099696",
+     "f": "A Bola",
+     "alta": false
+    },
+    {
      "t": "'Backstage Sporting' do dérbi com o Benfica",
      "u": "https://www.abola.pt/video/backstage-sporting-do-derbi-com-o-benfica-2026123017373573729",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Sporting apresenta queixa contra adeptos do Benfica",
-     "u": "https://www.abola.pt/noticias/sporting-apresenta-queixa-contra-adeptos-do-benfica-2026123022523530112",
-     "f": "A Bola",
-     "alta": false
-    },
-    {
-     "t": "A crónica do Sporting-Benfica, 88-92: voo para o topo",
-     "u": "https://www.record.pt/modalidades/basquetebol/detalhe/a-cronica-do-sporting-benfica-88-92-voo-para-o-topo",
+     "t": "Agostinho Bento em entrevista: «FC Porto faz as coisas de forma perfeita»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-3/detalhe/agostinho-bento-em-entrevista-fc-porto-faz-as-coisas-de-forma-perfeita",
      "f": "Record",
      "alta": false
     },
@@ -119,21 +107,21 @@
      "alta": false
     },
     {
-     "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-     "u": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-     "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-     "u": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
-     "f": "Marca",
-     "alta": false
-    },
-    {
-     "t": "El salto de gigante del Bayern en el fútbol femenino: 80 millones de inversión",
-     "u": "https://www.mundodeportivo.com/futbol/femenino/20261230/1004268289/salto-gigante-bayern-futbol-femenino-80-millones-inversion.html",
+     "t": "El Barça lo crió, apunta a nº1 de draft y tiene a América loca con sus 2,18: “Lo que vi esta noche es único”",
+     "u": "https://www.mundodeportivo.com/baloncesto/nba/20261231/1004268541/barca-crio-apunta-numero-1-draft-america-loca-2-18-vi-noche-unico.html",
      "f": "Mundo Deportivo",
+     "alta": false
+    },
+    {
+     "t": "Musetti se lleva el mayor premio económico del tenis",
+     "u": "https://www.marca.com/tenis/2026/12/30/musetti-traza-camino-perfecto-riad-le-quita-raqueta-dorada-djokovic.html",
+     "f": "Marca",
+     "alta": false
+    },
+    {
+     "t": "Otro ridículo de un Barça inaguantable",
+     "u": "https://www.marca.com/baloncesto/euroliga/2026/12/30/barca-firma-esperpento-sigue-tocar-fondo.html",
+     "f": "Marca",
      "alta": false
     }
    ]
@@ -147,26 +135,26 @@
    },
    "noticias": [
     {
-     "t": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-     "u": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
-     "f": "The Guardian",
-     "alta": true
-    },
-    {
-     "t": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-     "u": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
-     "f": "BBC Sport",
-     "alta": false
-    },
-    {
-     "t": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
+     "t": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
      "u": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+     "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "A sliding doors moment - so will the real Liverpool now stand up?",
+     "u": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
+     "alta": false
+    },
+    {
+     "t": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+     "u": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
      "f": "The Guardian",
      "alta": false
     }
@@ -181,26 +169,20 @@
    },
    "noticias": [
     {
-     "t": "Surgió de San Lorenzo y Gerardo Martino lo llevó a la MLS: quién es el argentino que se sumó al Inter Miami de Messi",
-     "u": "https://www.infobae.com/deportes/2026/12/30/surgio-de-san-lorenzo-y-gerardo-martino-lo-llevo-a-la-mls-quien-es-el-argentino-que-se-sumo-al-inter-miami-de-messi/",
-     "f": "Infobae",
-     "alta": true
-    },
-    {
-     "t": "De la racha negativa que rompió Dibu Martínez en Chelsea al hito de Pochettino para alejar del descenso al Manchester United",
-     "u": "https://www.infobae.com/deportes/2026/12/30/de-la-racha-negativa-que-rompio-dibu-martinez-en-chelsea-al-hito-de-pochettino-para-alejar-del-descenso-al-manchester-united/",
+     "t": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo",
+     "u": "https://www.infobae.com/deportes/2026/12/31/se-formo-en-boca-juniors-brillo-en-un-superclasico-ante-river-plate-y-fue-presentado-por-dos-clubes-de-europa-al-mismo-tiempo/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Soñora y el año top de Boca Predio: la receta para no quemar etapas y “Román y el Vasco armaron un equipazo”",
-     "u": "https://www.ole.com.ar/boca-juniors/bocapredio-juanromanriquelme-rodolfoarruabarrena-diegosonora-diegomaradona-alanvarela-michaeljordan-seleccionargentina-lionelmessi-ezeiza-diegomedina-laoraldeportiva-marcosfranchi-chicago-inferiores-estadosunidos_0_ykPpymG9t9.html",
-     "f": "Olé",
+     "t": "El show de Alexis Mac Allister en la remontada del Liverpool ante Aston Villa: marcó un golazo y generó una expulsión",
+     "u": "https://www.infobae.com/deportes/2026/12/30/el-show-de-alexis-mac-allister-en-la-remontada-del-liverpool-ante-aston-villa-marco-un-golazo-y-genero-una-expulsion/",
+     "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Los pilotos de F1 eligieron a Verstappen como el mejor del año: ¿cómo le fue a Colapinto?",
-     "u": "https://www.ole.com.ar/autos/votacion-pilotos-max-verstappen-franco-colapinto-mejor-piloto-ano_0_NtfxcUwTLg.html",
+     "t": "Sigue el goleador: Suárez renovaría su vínculo con el Inter Miami",
+     "u": "https://www.ole.com.ar/mls/inter-miami/suarez-rato-pistolero-renovaria-vinculo-inter-miami_0_1dw8Y5aasI.html",
      "f": "Olé",
      "alta": false
     }
@@ -253,22 +235,22 @@
  ],
  "destaques": [
   {
-   "t": "Em negócio por Júnior Santos, Atlético-MG acerta permanência de zagueiro na base",
-   "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/em-negocio-por-junior-santos-atletico-mg-acerta-permanencia-de-zagueiro-na-base.ghtml",
-   "f": "ge",
+   "t": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
+   "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "27 questions Grizzlies must answer before making 2027 NBA Finals focused trades",
-   "u": "https://sports.yahoo.com/nba/articles/27-questions-grizzlies-must-answer-233750776.html",
-   "f": "Yahoo Sports",
-   "alta": false,
+   "t": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
+   "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
+   "f": "CBS Sports",
+   "alta": true,
    "pais": "US"
   },
   {
-   "t": "'Backstage Sporting' do dérbi com o Benfica",
-   "u": "https://www.abola.pt/video/backstage-sporting-do-derbi-com-o-benfica-2026123017373573729",
+   "t": "Arsenal volta a vencer fora e reforça liderança da Premier League",
+   "u": "https://www.abola.pt/noticias/arsenal-volta-a-vencer-fora-e-reforca-lideranca-da-premier-league-2026123021054099696",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
@@ -281,17 +263,17 @@
    "pais": "ES"
   },
   {
-   "t": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+   "t": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+   "u": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
    "f": "The Guardian",
-   "alta": true,
+   "alta": false,
    "pais": "GB"
   },
   {
-   "t": "Surgió de San Lorenzo y Gerardo Martino lo llevó a la MLS: quién es el argentino que se sumó al Inter Miami de Messi",
-   "u": "https://www.infobae.com/deportes/2026/12/30/surgio-de-san-lorenzo-y-gerardo-martino-lo-llevo-a-la-mls-quien-es-el-argentino-que-se-sumo-al-inter-miami-de-messi/",
+   "t": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo",
+   "u": "https://www.infobae.com/deportes/2026/12/31/se-formo-en-boca-juniors-brillo-en-un-superclasico-ante-river-plate-y-fue-presentado-por-dos-clubes-de-europa-al-mismo-tiempo/",
    "f": "Infobae",
-   "alta": true,
+   "alta": false,
    "pais": "AR"
   },
   {
