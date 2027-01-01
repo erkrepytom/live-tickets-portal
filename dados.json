@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T21:57:11+00:00",
+ "atualizado": "2027-01-01T02:52:41+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,10 +11,16 @@
    },
    "noticias": [
     {
-     "t": "Missão atacante: PSG vasculha o mercado após lesões no setor ofensivo",
-     "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-busca-reforco-ofensivo-janela-inverno/",
+     "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
+     "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
      "f": "Gazeta Esportiva",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+     "u": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+     "f": "ESPN Brasil",
+     "alta": false
     },
     {
      "t": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas",
@@ -23,15 +29,9 @@
      "alta": false
     },
     {
-     "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
-     "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
-     "f": "Gazeta Esportiva",
-     "alta": false
-    },
-    {
-     "t": "Thiago Maia se despede do Inter e lamenta rebaixamento: \"Sei o quanto dói no coração\"",
-     "u": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/thiago-maia-se-despede-do-inter-e-lamenta-rebaixamento-sei-o-quanto-doi-no-coracao.ghtml",
-     "f": "ge",
+     "t": "Marcelinho Huertas relembra última temporada de Kobe nos Lakers e aponta maior diferença entre NBA e EuroLeague",
+     "u": "https://www.espn.com.br/basquete/artigo/_/id/17688138/marcelinho-huertas-relembra-ultima-temporada-de-kobe-nos-lakers-e-aponta-maior-diferenca-entre-nba-e-euroleague",
+     "f": "ESPN Brasil",
      "alta": false
     }
    ]
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Bengals vs. Ravens prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
-     "u": "https://www.cbssports.com/betting/news/bengals-ravens-prediction-odds-game-time-nfl-week-17-thursday-night-football-picks-tnf-best-bets/",
+     "t": "Would it make sense for Boston Celtics to pursue Dubs icon Draymond Green?",
+     "u": "https://sports.yahoo.com/nba/articles/sense-boston-celtics-pursue-dubs-022625044.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Our favorite baseball games of 2026: From WBC thrillers to MLB playoff drama",
+     "u": "https://www.espn.com/mlb/story/_/id/50910813/favorite-baseball-games-playoffs-wbc",
+     "f": "ESPN MLB",
+     "alta": false
+    },
+    {
+     "t": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
+     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/",
      "f": "CBS Sports",
      "alta": false
     },
     {
      "t": "NFL DFS, Ravens vs. Bengals: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-ravens-bengals-daily-fantasy-picks-lineup-advice-draftkings-fanduel-thursday-night-football-contests/",
+     "u": "https://www.cbssports.com/betting/news/nfl-dfs-ravens-bengals-daily-fantasy-picks-lineups-advice-draftkings-fanduel-thursday-night-football-contests/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "This WAR Stat Shows Pirates’ Rising Star Has Potential to Become NL MVP",
-     "u": "https://sports.yahoo.com/mlb/articles/war-stat-shows-pirates-rising-202759698.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "NFL Week 17 Game Picks",
-     "u": "https://sports.yahoo.com/nfl/articles/nfl-week-17-game-picks-214815772.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,26 +79,14 @@
    },
    "noticias": [
     {
-     "t": "Imprensa polaca garante que FC Porto e Benfica fizeram ofertas por central da Roma no verão",
-     "u": "https://www.record.pt/internacional/paises/italia/roma/detalhe/imprensa-polaca-garante-que-fc-porto-e-benfica-fizeram-ofertas-por-central-da-roma-no-verao",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Nem Mourinho, nem Amorim: lesão grave de Endrick trava saída do Real Madrid e adia futuro no Milan",
-     "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/nem-mourinho-nem-amorim-lesao-grave-de-endrick-trava-saida-do-real-madrid-e-adia-futuro-no-milan",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Oficial: JJ Gabriel no Real Madrid, após acordo com o Manchester United",
-     "u": "https://www.abola.pt/noticias/oficial-jj-gabriel-no-real-madrid-apos-acordo-com-o-manchester-united-2026123117115349410",
+     "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
+     "u": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Chelsea proíbe jogadores e equipa técnica de participarem na 'Fantasy' da Premier League",
-     "u": "https://www.abola.pt/noticias/chelsea-proibe-jogadores-e-equipa-tecnica-de-participarem-na-fantasy-da-premier-league-2026123018261220794",
+     "t": "Otamendi fecha 2026 em cheio: Benfica «inesquecível», despedida da seleção e glória no River Plate",
+     "u": "https://www.abola.pt/noticias/otamendi-fecha-2026-em-cheio-benfica-inesquecivel-despedida-da-selecao-e-gloria-no-river-plate-2026123108542538648",
      "f": "A Bola",
      "alta": false
     }
@@ -181,12 +169,6 @@
    },
    "noticias": [
     {
-     "t": "El 2026 de Messi: la histórica despedida de la Selección, su Mundial récord y una temporada MVP en Inter Miami",
-     "u": "https://www.ole.com.ar/messi/lionel-messi-ano-fin-2027-seleccion-argentina-inter-miami_0_oxxZwHeSTK.html",
-     "f": "Olé",
-     "alta": false
-    },
-    {
      "t": "La fulminante frase de Mbappé a sus críticos tras la victoria de Francia en el Mundial: qué dijo sobre su récord",
      "u": "https://www.infobae.com/deportes/2026/06/17/la-fulminante-frase-de-mbappe-a-sus-criticos-tras-la-victoria-de-francia-en-el-mundial-que-dijo-sobre-su-record/",
      "f": "Infobae",
@@ -202,6 +184,12 @@
      "t": "Los ácidos posteos del arquero de Palmeiras contra la elección de Leandro Paredes como mejor jugador de América",
      "u": "https://www.infobae.com/deportes/2026/12/31/los-acidos-posteos-del-arquero-de-palmeiras-contra-la-eleccion-de-leandro-paredes-como-mejor-jugador-de-america/",
      "f": "Infobae",
+     "alta": false
+    },
+    {
+     "t": "Otro adiós: Marchesin se despidió de Boca con un emotivo posteo",
+     "u": "https://www.ole.com.ar/boca-juniors/agustinmarchesin-boca-labombonera-leandroparedes-leandrobrey-alianzalima-francomastantuono-sergioromero-copalibertadores_0_rahXGg7FsB.html",
+     "f": "Olé",
      "alta": false
     }
    ]
@@ -253,23 +241,23 @@
  ],
  "destaques": [
   {
-   "t": "Missão atacante: PSG vasculha o mercado após lesões no setor ofensivo",
-   "u": "https://www.gazetaesportiva.com/times/paris-saint-germain/psg-busca-reforco-ofensivo-janela-inverno/",
+   "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
+   "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
    "f": "Gazeta Esportiva",
-   "alta": true,
+   "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Bengals vs. Ravens prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
-   "u": "https://www.cbssports.com/betting/news/bengals-ravens-prediction-odds-game-time-nfl-week-17-thursday-night-football-picks-tnf-best-bets/",
-   "f": "CBS Sports",
+   "t": "Would it make sense for Boston Celtics to pursue Dubs icon Draymond Green?",
+   "u": "https://sports.yahoo.com/nba/articles/sense-boston-celtics-pursue-dubs-022625044.html",
+   "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Imprensa polaca garante que FC Porto e Benfica fizeram ofertas por central da Roma no verão",
-   "u": "https://www.record.pt/internacional/paises/italia/roma/detalhe/imprensa-polaca-garante-que-fc-porto-e-benfica-fizeram-ofertas-por-central-da-roma-no-verao",
-   "f": "Record",
+   "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
+   "u": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
+   "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
@@ -288,9 +276,9 @@
    "pais": "GB"
   },
   {
-   "t": "El 2026 de Messi: la histórica despedida de la Selección, su Mundial récord y una temporada MVP en Inter Miami",
-   "u": "https://www.ole.com.ar/messi/lionel-messi-ano-fin-2027-seleccion-argentina-inter-miami_0_oxxZwHeSTK.html",
-   "f": "Olé",
+   "t": "La fulminante frase de Mbappé a sus críticos tras la victoria de Francia en el Mundial: qué dijo sobre su récord",
+   "u": "https://www.infobae.com/deportes/2026/06/17/la-fulminante-frase-de-mbappe-a-sus-criticos-tras-la-victoria-de-francia-en-el-mundial-que-dijo-sobre-su-record/",
+   "f": "Infobae",
    "alta": false,
    "pais": "AR"
   },
