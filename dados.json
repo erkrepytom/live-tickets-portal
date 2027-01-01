@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T11:25:18+00:00",
+ "atualizado": "2027-01-01T20:02:00+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -11,26 +11,26 @@
    },
    "noticias": [
     {
-     "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
-     "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
+     "t": "Vocem x Fluminense-PI - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+     "u": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/vocem-fluminense-pi.ghtml",
+     "f": "ge",
+     "alta": false
+    },
+    {
+     "t": "Real Madrid tira promessa inglesa de 16 anos do Manchester United",
+     "u": "https://www.gazetaesportiva.com/times/real-madrid/real-madrid-tira-promessa-inglesa-de-16-anos-do-manchester-united/",
      "f": "Gazeta Esportiva",
      "alta": false
     },
     {
-     "t": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos",
-     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/soteldo-permanece-no-fluminense-que-pagara-mais-r-11-milhoes-ao-santos.ghtml",
+     "t": "Pode isso? Atacante Walter, ex-Fluminense e Inter, é anunciado por dois clubes em oito dias",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2027/01/01/pode-isso-atacante-walter-ex-fluminense-e-inter-e-anunciado-por-dois-clubes-em-oito-dias.ghtml",
      "f": "ge",
      "alta": false
     },
     {
-     "t": "\"Já ouvi falar\", diz atacante inscrito como \"Max Verstappen\" na Copinha ao ser perguntado sobre piloto da F1",
-     "u": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2027/01/01/ja-ouvi-falar-diz-atacante-inscrito-como-max-verstappen-na-copinha-ao-ser-perguntado-sobre-piloto-da-f1.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Corinthians oficializa venda de André ao Napoli após imbróglio; veja detalhes",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-oficializa-venda-andre-napoli/",
+     "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
+     "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
      "f": "Gazeta Esportiva",
      "alta": false
     }
@@ -45,27 +45,27 @@
    },
    "noticias": [
     {
-     "t": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
-     "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/",
+     "t": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
+     "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more/",
      "f": "CBS Sports",
      "alta": false
     },
     {
-     "t": "NFL DFS, Ravens vs. Bengals: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-     "u": "https://www.cbssports.com/betting/news/nfl-dfs-ravens-bengals-daily-fantasy-picks-lineups-advice-draftkings-fanduel-thursday-night-football-contests/",
+     "t": "Dillon Brooks to Knicks?! Latest trade rumor links NBA lightning rod to New York",
+     "u": "https://sports.yahoo.com/nba/articles/dillon-brooks-knicks-latest-trade-194654652.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "Year in sports: College football, Trump, Tiger, MLB, ESPN and more",
+     "u": "https://sports.yahoo.com/college-football/articles/sports-college-football-trump-tiger-195028955.html",
+     "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+     "u": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
      "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Indiana basketball vs. USC start time Jan. 2, how to watch, stream on Peacock",
-     "u": "https://sports.yahoo.com/mens-college-basketball/articles/indiana-basketball-vs-usc-start-111104218.html",
-     "f": "Yahoo Sports",
-     "alta": false
-    },
-    {
-     "t": "3 Steelers 2027 NFL Draft QB targets for Rounds 1, 2 and 3",
-     "u": "https://sports.yahoo.com/nfl/articles/3-steelers-2027-nfl-draft-110504712.html",
-     "f": "Yahoo Sports",
      "alta": false
     }
    ]
@@ -79,27 +79,15 @@
    },
    "noticias": [
     {
-     "t": "Otamendi fecha 2026 em cheio: Benfica «inesquecível», despedida da seleção e glória no River Plate",
-     "u": "https://www.abola.pt/noticias/otamendi-fecha-2026-em-cheio-benfica-inesquecivel-despedida-da-selecao-e-gloria-no-river-plate-2026123108542538648",
-     "f": "A Bola",
-     "alta": true
-    },
-    {
-     "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
-     "u": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
+     "t": "Internacional italiana despede-se do Benfica ao fim de meia época",
+     "u": "https://www.abola.pt/noticias/internacional-italiana-despede-se-do-benfica-ao-fim-de-meia-epoca-2026123113222958180",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Imprensa polaca garante que FC Porto e Benfica fizeram ofertas por central da Roma no verão",
-     "u": "https://www.record.pt/internacional/paises/italia/roma/detalhe/imprensa-polaca-garante-que-fc-porto-e-benfica-fizeram-ofertas-por-central-da-roma-no-verao",
-     "f": "Record",
-     "alta": false
-    },
-    {
-     "t": "Nem Mourinho, nem Amorim: lesão grave de Endrick trava saída do Real Madrid e adia futuro no Milan",
-     "u": "https://www.record.pt/internacional/paises/espanha/real-madrid/detalhe/nem-mourinho-nem-amorim-lesao-grave-de-endrick-trava-saida-do-real-madrid-e-adia-futuro-no-milan",
-     "f": "Record",
+     "t": "«Uma boa prenda de Natal para nós»: Ivanovic recebido com amor no Benfica",
+     "u": "https://www.abola.pt/noticias/uma-boa-prenda-de-natal-para-nos-ivanovic-recebido-com-amor-no-benfica-2027010117462978646",
+     "f": "A Bola",
      "alta": false
     }
    ]
@@ -113,14 +101,14 @@
    },
    "noticias": [
     {
-     "t": "Paolo Galbiati entrenará al Barça hasta 2029, a falta de confirmación oficial",
-     "u": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268818/paolo-galbiati-entrenara-barca-2029-falta-confirmacion-oficial.html",
+     "t": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
+     "u": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
     {
-     "t": "Relevo traumático: el Barça sigue estudiando la destitución de Sekulic",
-     "u": "https://www.mundodeportivo.com/baloncesto/acb/20261231/1004268730/relevo-traumatico-barca-sigue-estudiando-destitucion-sekulic.html",
+     "t": "En Turquía dan por hecho un nuevo fichaje para el Real Madrid",
+     "u": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268745/real-madrid-atento-mercado-fija-johnny-davis-sono-barca.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -165,9 +153,9 @@
      "alta": false
     },
     {
-     "t": "Stokes urges England to react after 'disastrous' South Africa collapse",
-     "u": "https://www.skysports.com/cricket/news/12040/13628917/ben-stokes-urges-england-to-bounce-back-after-disastrous-south-africa-collapse-and-reflects-on-lack-of-accountability-in-own-captaincy",
-     "f": "Sky Sports",
+     "t": "Will 2027 finally see a new name on the Rugby World Cup?",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     }
    ]
@@ -181,28 +169,28 @@
    },
    "noticias": [
     {
-     "t": "Los 33 pases confirmados para la Liga Profesional 2027: el club que ya contrató a nueve futbolistas",
-     "u": "https://www.infobae.com/deportes/2027/01/01/los-33-pases-confirmados-para-la-liga-profesional-2027-el-club-que-ya-contrato-a-nueve-futbolistas/",
-     "f": "Infobae",
-     "alta": true
-    },
-    {
      "t": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027",
      "u": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
      "f": "Infobae",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "El cierre de 2026 a puro golazo: las joyas que despidieron el año en el fútbol mundial",
-     "u": "https://www.ole.com.ar/futbol-internacional/premierleague-liverpool-chelsea-florianwirtz-moisescaicedo-morganrogers-treynyoni_0_KckxAOD7pu.html",
-     "f": "Olé",
-     "alta": true
+     "t": "Conmoción en el fútbol: murió el delantero brasileño que sufrió un accidente en una práctica tras la final Intercontinental contra PSG",
+     "u": "https://www.infobae.com/deportes/2027/01/01/conmocion-en-el-futbol-murio-el-delantero-brasileno-que-sufrio-un-accidente-en-una-practica-tras-la-final-intercontinental-contra-psg/",
+     "f": "Infobae",
+     "alta": false
     },
     {
-     "t": "El anuario de Olé: el 2026 en datos, con los tres títulos de Boca en 25 días, los dos de River, el adiós de Messi a la Selección, Colapinto, encuestas",
-     "u": "https://www.ole.com.ar/futbol-primera/ole-anuario-river-boca-belgrano-apertura-clausura-seleccion-messi-copaargentina-copasudamericana-var-lasleonas-faustinooro-francocolapinto-recopa-tablaanual_0_4H6dMLkxcR.html",
+     "t": "Cuándo vuelve a jugar Lionel Messi en 2027: el amistoso vs. River y el calendario completo de Inter Miami en la MLS",
+     "u": "https://www.ole.com.ar/messi/vuelve-jugar-lionel-messi-calendario-2027-partidos-inter-miami-mls_0_tgBkKca4SF.html",
      "f": "Olé",
-     "alta": true
+     "alta": false
+    },
+    {
+     "t": "Arranca la temporada ATP 2027: se sorteó el cuadro de Brisbane con gran presencia argentina",
+     "u": "https://www.ole.com.ar/tenis/gran-presencia-argentina-sorteo-cuadro-primer-torneo-atp-ano-brisbane_0_XdrgYugAWB.html",
+     "f": "Olé",
+     "alta": false
     }
    ]
   },
@@ -237,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "Arrivé cet été et malgré ses 19 ans, Ayyoub Bouaddi fait déjà le mûr à Manchester City : « Il se fiche de qui tu es. S'il voit quelque chose de traver",
-     "u": "https://www.lequipe.fr/Football/Article/Arrive-cet-ete-et-malgre-ses-19-ans-ayyoub-bouaddi-fait-deja-le-mur-a-manchester-city-il-se-fiche-de-qui-tu-es-s-il-voit-quelque-chose-de-travers-il-te-le-dit/1754013#at_medium=RSS_feeds",
+     "t": "Fernandez-Pardo, Jacquet, Fofana, Barco... Comment s'en sortent les joueurs passés de la Ligue 1 à la Premier League l'été dernier ?",
+     "u": "https://www.lequipe.fr/Football/Article/De-la-l1-a-la-premier-league-une-traversee-de-la-manche-contrastee-pour-les-vingt-trois-joueurs-partis-a-la-decouverte-d-un-nouveau-championnat/1754033#at_medium=RSS_feeds",
      "f": "L'Équipe",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Viser un triplé historique en Ligue des champions, gagner la Coupe de France, choisir un stade... Les sept défis du PSG en 2027",
-     "u": "https://www.lequipe.fr/Football/Article/Viser-un-triple-historique-en-ligue-des-champions-gagner-la-coupe-de-france-choisir-un-stade-les-sept-defis-du-psg-en-2027/1754047#at_medium=RSS_feeds",
+     "t": "Engouement pour la participation de Max Verstappen aux 24 Heures de Daytona, avec une vente de billets record",
+     "u": "https://www.lequipe.fr/Formule-1/Actualites/Engouement-pour-la-participation-de-max-verstappen-aux-24-heures-de-daytona-avec-une-vente-de-billets-record/1754103#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,29 +241,29 @@
  ],
  "destaques": [
   {
-   "t": "Campeã da Libertadores pelo Cruzeiro, Byanca Brasil é eleita Rainha da América",
-   "u": "https://www.gazetaesportiva.com/times/cruzeiro/campea-da-libertadores-pelo-cruzeiro-byanca-brasil-e-eleita-rainha-da-america/",
-   "f": "Gazeta Esportiva",
+   "t": "Vocem x Fluminense-PI - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "u": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/vocem-fluminense-pi.ghtml",
+   "f": "ge",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
-   "u": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/",
+   "t": "How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more",
+   "u": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more/",
    "f": "CBS Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Otamendi fecha 2026 em cheio: Benfica «inesquecível», despedida da seleção e glória no River Plate",
-   "u": "https://www.abola.pt/noticias/otamendi-fecha-2026-em-cheio-benfica-inesquecivel-despedida-da-selecao-e-gloria-no-river-plate-2026123108542538648",
+   "t": "Internacional italiana despede-se do Benfica ao fim de meia época",
+   "u": "https://www.abola.pt/noticias/internacional-italiana-despede-se-do-benfica-ao-fim-de-meia-epoca-2026123113222958180",
    "f": "A Bola",
-   "alta": true,
+   "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Paolo Galbiati entrenará al Barça hasta 2029, a falta de confirmación oficial",
-   "u": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268818/paolo-galbiati-entrenara-barca-2029-falta-confirmacion-oficial.html",
+   "t": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
+   "u": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html",
    "f": "Mundo Deportivo",
    "alta": false,
    "pais": "ES"
@@ -288,10 +276,10 @@
    "pais": "GB"
   },
   {
-   "t": "Los 33 pases confirmados para la Liga Profesional 2027: el club que ya contrató a nueve futbolistas",
-   "u": "https://www.infobae.com/deportes/2027/01/01/los-33-pases-confirmados-para-la-liga-profesional-2027-el-club-que-ya-contrato-a-nueve-futbolistas/",
+   "t": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027",
+   "u": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
    "f": "Infobae",
-   "alta": true,
+   "alta": false,
    "pais": "AR"
   },
   {
@@ -302,10 +290,10 @@
    "pais": "IT"
   },
   {
-   "t": "Arrivé cet été et malgré ses 19 ans, Ayyoub Bouaddi fait déjà le mûr à Manchester City : « Il se fiche de qui tu es. S'il voit quelque chose de traver",
-   "u": "https://www.lequipe.fr/Football/Article/Arrive-cet-ete-et-malgre-ses-19-ans-ayyoub-bouaddi-fait-deja-le-mur-a-manchester-city-il-se-fiche-de-qui-tu-es-s-il-voit-quelque-chose-de-travers-il-te-le-dit/1754013#at_medium=RSS_feeds",
+   "t": "Fernandez-Pardo, Jacquet, Fofana, Barco... Comment s'en sortent les joueurs passés de la Ligue 1 à la Premier League l'été dernier ?",
+   "u": "https://www.lequipe.fr/Football/Article/De-la-l1-a-la-premier-league-une-traversee-de-la-manche-contrastee-pour-les-vingt-trois-joueurs-partis-a-la-decouverte-d-un-nouveau-championnat/1754033#at_medium=RSS_feeds",
    "f": "L'Équipe",
-   "alta": true,
+   "alta": false,
    "pais": "FR"
   }
  ],
