@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T01:17:11+00:00",
+ "atualizado": "2027-01-02T07:54:59+00:00",
  "ordem_paises": "padrao",
  "paises": [
   {
@@ -10,18 +10,6 @@
     "es": "Brasil"
    },
    "noticias": [
-    {
-     "t": "Grêmio x Araucária - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-     "u": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/gremio-araucaria.ghtml",
-     "f": "ge",
-     "alta": false
-    },
-    {
-     "t": "Atlético-MG comunica saída de trio, e cria do São Paulo fica livre no mercado",
-     "u": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2027/01/01/atletico-mg-comunica-saida-de-trio-e-cria-do-sao-paulo-fica-livre-no-mercado.ghtml",
-     "f": "ge",
-     "alta": false
-    },
     {
      "t": "Real Madrid tira promessa inglesa de 16 anos do Manchester United",
      "u": "https://www.gazetaesportiva.com/times/real-madrid/real-madrid-tira-promessa-inglesa-de-16-anos-do-manchester-united/",
@@ -45,26 +33,26 @@
    },
    "noticias": [
     {
-     "t": "LeBron James officially becomes eighth player to appear in NBA game at age 42",
-     "u": "https://sports.yahoo.com/nhl/breaking-news/article/lebron-james-officially-becomes-eighth-player-to-appear-in-nba-game-at-age-42-011203240.html",
+     "t": "Babysitters & nappy-changing owner - England captain's rugby return",
+     "u": "https://sports.yahoo.com/college-sports/articles/babysitters-nappy-changing-owner-england-073106753.html",
      "f": "Yahoo Sports",
      "alta": false
     },
     {
-     "t": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
-     "u": "https://sports.yahoo.com/f1/articles/charles-leclerc-opens-racing-childhood-010002836.html",
+     "t": "‘Get NBA Trainers in There,’ ‘Sustain the Growth’ — ESPN Legend Linda Cohn Urges WNBA Front Offices to Step Up After Sophie Cunningham’s Wake-Up Call",
+     "u": "https://sports.yahoo.com/wnba/articles/nba-trainers-sustain-growth-espn-073618230.html",
      "f": "Yahoo Sports",
+     "alta": false
+    },
+    {
+     "t": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
+     "u": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+     "f": "CBS Sports",
      "alta": false
     },
     {
      "t": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
      "u": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
-     "f": "CBS Sports",
-     "alta": false
-    },
-    {
-     "t": "Chiefs vs. Chargers prediction, odds, time: NFL Week 17 Saturday night picks from proven model",
-     "u": "https://www.cbssports.com/betting/news/chiefs-chargers-prediction-odds-game-time-2027-nfl-week-17-saturday-picks/",
      "f": "CBS Sports",
      "alta": false
     }
@@ -79,26 +67,26 @@
    },
    "noticias": [
     {
-     "t": "Sporting: duas baixas, a saída de Maxi e a… Benfica TV - tudo o que disse Paulo Fonseca",
-     "u": "https://www.abola.pt/noticias/sporting-duas-baixas-a-saida-de-maxi-e-a-benfica-tv-tudo-o-que-disse-paulo-fonseca-2026123100183537460",
+     "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
+     "u": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Manteigas alerta para «armadilhas» do FC Porto e diz que luta do Benfica «não se pode ficar pelo campo»",
-     "u": "https://www.abola.pt/noticias/manteigas-alerta-para-armadilhas-do-fc-porto-e-diz-que-luta-do-benfica-nao-se-pode-ficar-pelo-campo-2027010119145971866",
+     "t": "Internacional italiana despede-se do Benfica ao fim de meia época",
+     "u": "https://www.abola.pt/noticias/internacional-italiana-despede-se-do-benfica-ao-fim-de-meia-epoca-2026123113222958180",
      "f": "A Bola",
      "alta": false
     },
     {
-     "t": "Al Nassr 'ataca' arbitragem do jogo com o Al Hilal nas redes sociais: «Interpretação interessante de futebol»",
-     "u": "https://www.record.pt/internacional/paises/arabia-saudita/detalhe/al-nassr-ataca-arbitragem-do-jogo-com-o-al-hilal-nas-redes-sociais-interpretacao-interessante-de-futebol",
+     "t": "Nuno Santos: «Dizia ao Gonçalo Inácio que ele era capitão até eu voltar»",
+     "u": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/nuno-santos-dizia-ao-goncalo-inacio-que-ele-era-capitao-ate-eu-voltar",
      "f": "Record",
      "alta": false
     },
     {
-     "t": "Leeds vence na receção ao Everton e continua percurso notável na Premier League",
-     "u": "https://www.record.pt/internacional/paises/inglaterra/detalhe/leeds-vence-na-rececao-ao-everton-e-continua-percurso-notavel-na-premier-league",
+     "t": "Susana Godinho Santos tem a tradição do Five Guys para cumprir: «Fomos em todas as competições»",
+     "u": "https://www.record.pt/modalidades/atletismo/detalhe/susana-godinho-santos-tem-a-tradicao-do-five-guys-para-cumprir-fomos-em-todas-as-competicoes",
      "f": "Record",
      "alta": false
     }
@@ -113,14 +101,14 @@
    },
    "noticias": [
     {
-     "t": "Mercado de fichajes de fútbol, en directo",
-     "u": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267129/mercado-fichajes-futbol-directo-hoy-traspasos-cesiones-rumores.html",
+     "t": "Horario y dónde ver por TV el Espanyol - FC Barcelona de LaLiga EA Sports",
+     "u": "https://www.mundodeportivo.com/horarios/futbol/20261231/1004268765/horario-canal-ver-tv-rcd-espanyol-fc-barcelona-laliga-ea-sports-primera-division-futbol.html",
      "f": "Mundo Deportivo",
-     "alta": true
+     "alta": false
     },
     {
-     "t": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
-     "u": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html",
+     "t": "Galbiati, un aprendiz de uno de los mejores entrenadores de la historia de la NBA para el Barça",
+     "u": "https://www.mundodeportivo.com/baloncesto/nba/20270102/1004269035/paolo-galbiati-aprendiz-mejores-entrenadores-historia-nba-barca.html",
      "f": "Mundo Deportivo",
      "alta": false
     },
@@ -147,20 +135,14 @@
    },
    "noticias": [
     {
-     "t": "England to host Ireland, France and Italy ahead of 2027 Rugby World Cup",
-     "u": "https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup",
-     "f": "Sky Sports",
+     "t": "England face Ireland, France and Italy in World Cup warm-ups",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+     "f": "BBC Sport",
      "alta": false
     },
     {
-     "t": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
-     "u": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
-     "f": "The Guardian",
-     "alta": true
-    },
-    {
-     "t": "England face Ireland, France and Italy in World Cup warm-ups",
-     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+     "t": "Babysitters & nappy-changing owner - England captain's rugby return",
+     "u": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
      "f": "BBC Sport",
      "alta": false
     },
@@ -168,6 +150,12 @@
      "t": "South Africa learn lessons and leave England looking for answers before decider | Daniel Gallan",
      "u": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
      "f": "The Guardian",
+     "alta": false
+    },
+    {
+     "t": "Raducanu makes winning return as GB sweep France at United Cup",
+     "u": "https://www.skysports.com/tennis/news/12040/13629276/emma-raducanu-makes-winning-return-for-great-britain-at-united-cup-before-arthur-fery-earns-6-0-6-0-victory",
+     "f": "Sky Sports",
      "alta": false
     }
    ]
@@ -181,26 +169,26 @@
    },
    "noticias": [
     {
-     "t": "El deseo para el año nuevo de Matías Galarza, en medio de la disputa judicial entre Boca y Talleres",
-     "u": "https://www.ole.com.ar/boca-juniors/deseo-oculto-matias-galarza-medio-disputa-judicial-boca-talleres_0_EW7Wlrqm15.html",
-     "f": "Olé",
-     "alta": true
-    },
-    {
      "t": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027",
      "u": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
      "f": "Infobae",
      "alta": false
     },
     {
-     "t": "Conmoción en el fútbol: murió el delantero brasileño que sufrió un accidente en una práctica tras la final Intercontinental contra PSG",
-     "u": "https://www.infobae.com/deportes/2027/01/01/conmocion-en-el-futbol-murio-el-delantero-brasileno-que-sufrio-un-accidente-en-una-practica-tras-la-final-intercontinental-contra-psg/",
+     "t": "Atento Boca: Palmeiras confirmó el regreso de un ídolo y uno de sus máximos goleadores antes de la Recopa Sudamericana",
+     "u": "https://www.infobae.com/deportes/2027/01/02/atento-boca-palmeiras-confirmo-el-regreso-de-un-idolo-y-uno-de-sus-maximos-goleadores-antes-de-la-recopa-sudamericana/",
      "f": "Infobae",
      "alta": false
     },
     {
      "t": "Detalles exclusivos: así será la vuelta de Boca al trabajo para buscar seguir ganando en el 2027",
      "u": "https://www.ole.com.ar/boca-juniors/rodolfoarruabarrena-boca-bocapredio-pretemporada-franciscoalvarez-tiagopalacios-mateodelblanco-vasco-facundoherrera-mercadodepases_0_pen3bDEPMr.html",
+     "f": "Olé",
+     "alta": false
+    },
+    {
+     "t": "El equipazo que sueña River para 2027 con la Libertadores como meta",
+     "u": "https://www.ole.com.ar/river-plate/river-alvaromontoro-botafogo-leoponzio-mateoretegui-libertadores-trofeodecampeones-nicolastagliafico-flamengo-alexarce-independienterivadavia-monumental_0_5NRUikB3W4.html",
      "f": "Olé",
      "alta": false
     }
@@ -237,14 +225,14 @@
    },
    "noticias": [
     {
-     "t": "« Je sais que je suis vraiment meilleur que beaucoup de joueurs de NBA » : rencontre avec Nadir Hifi, le meneur du Paris Basketball, étincelant en Eur",
-     "u": "https://www.lequipe.fr/Basket/Article/Grand-recit--je-sais-que-je-suis-vraiment-meilleur-que-beaucoup-de-joueurs-de-nba-rencontre-avec-nadir-hifi-le-meneur-du-paris-basketball-etincelant-en-euroligue/1753665#at_medium=RSS_feeds",
+     "t": "« Il faut développer la culture de la gagne et l'envie d'aller au Stade de France » : septième à mi-saison, Bayonne veut voir plus grand en Top 14",
+     "u": "https://www.lequipe.fr/Rugby/Article/-il-faut-developper-la-culture-de-la-gagne-et-l-envie-d-aller-au-stade-de-france-en-milieu-de-tableau-du-top-14-bayonne-voit-plus-grand/1754039#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     },
     {
-     "t": "La Ligue 1 version beIN, le développement de RMC Sport, les droits de la Premier League, Roland-Garros... Les grands enjeux médias de 2027",
-     "u": "https://www.lequipe.fr/Medias/Article/La-ligue-1-version-bein-le-developpement-de-rmc-sport-les-droits-de-la-premier-league-roland-garros-les-grands-enjeux-medias-de-2027/1754219#at_medium=RSS_feeds",
+     "t": "Arthur Fils forfait, l'équipe de France largement battue par la Grande-Bretagne en United Cup",
+     "u": "https://www.lequipe.fr/Tennis/Actualites/Arthur-fils-forfait-l-equipe-de-france-largement-battue-par-la-grande-bretagne-en-united-cup/1754239#at_medium=RSS_feeds",
      "f": "L'Équipe",
      "alta": false
     }
@@ -253,45 +241,45 @@
  ],
  "destaques": [
   {
-   "t": "Grêmio x Araucária - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "u": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/gremio-araucaria.ghtml",
-   "f": "ge",
+   "t": "Real Madrid tira promessa inglesa de 16 anos do Manchester United",
+   "u": "https://www.gazetaesportiva.com/times/real-madrid/real-madrid-tira-promessa-inglesa-de-16-anos-do-manchester-united/",
+   "f": "Gazeta Esportiva",
    "alta": false,
    "pais": "BR"
   },
   {
-   "t": "LeBron James officially becomes eighth player to appear in NBA game at age 42",
-   "u": "https://sports.yahoo.com/nhl/breaking-news/article/lebron-james-officially-becomes-eighth-player-to-appear-in-nba-game-at-age-42-011203240.html",
+   "t": "Babysitters & nappy-changing owner - England captain's rugby return",
+   "u": "https://sports.yahoo.com/college-sports/articles/babysitters-nappy-changing-owner-england-073106753.html",
    "f": "Yahoo Sports",
    "alta": false,
    "pais": "US"
   },
   {
-   "t": "Sporting: duas baixas, a saída de Maxi e a… Benfica TV - tudo o que disse Paulo Fonseca",
-   "u": "https://www.abola.pt/noticias/sporting-duas-baixas-a-saida-de-maxi-e-a-benfica-tv-tudo-o-que-disse-paulo-fonseca-2026123100183537460",
+   "t": "Premier League admite que o Manchester United foi beneficiado contra o Arsenal",
+   "u": "https://www.abola.pt/noticias/premier-league-admite-que-o-manchester-united-foi-beneficiado-contra-o-arsenal-2026123113372911150",
    "f": "A Bola",
    "alta": false,
    "pais": "PT"
   },
   {
-   "t": "Mercado de fichajes de fútbol, en directo",
-   "u": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267129/mercado-fichajes-futbol-directo-hoy-traspasos-cesiones-rumores.html",
+   "t": "Horario y dónde ver por TV el Espanyol - FC Barcelona de LaLiga EA Sports",
+   "u": "https://www.mundodeportivo.com/horarios/futbol/20261231/1004268765/horario-canal-ver-tv-rcd-espanyol-fc-barcelona-laliga-ea-sports-primera-division-futbol.html",
    "f": "Mundo Deportivo",
-   "alta": true,
+   "alta": false,
    "pais": "ES"
   },
   {
-   "t": "England to host Ireland, France and Italy ahead of 2027 Rugby World Cup",
-   "u": "https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup",
-   "f": "Sky Sports",
+   "t": "England face Ireland, France and Italy in World Cup warm-ups",
+   "u": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC Sport",
    "alta": false,
    "pais": "GB"
   },
   {
-   "t": "El deseo para el año nuevo de Matías Galarza, en medio de la disputa judicial entre Boca y Talleres",
-   "u": "https://www.ole.com.ar/boca-juniors/deseo-oculto-matias-galarza-medio-disputa-judicial-boca-talleres_0_EW7Wlrqm15.html",
-   "f": "Olé",
-   "alta": true,
+   "t": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027",
+   "u": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
+   "f": "Infobae",
+   "alta": false,
    "pais": "AR"
   },
   {
@@ -302,8 +290,8 @@
    "pais": "IT"
   },
   {
-   "t": "« Je sais que je suis vraiment meilleur que beaucoup de joueurs de NBA » : rencontre avec Nadir Hifi, le meneur du Paris Basketball, étincelant en Eur",
-   "u": "https://www.lequipe.fr/Basket/Article/Grand-recit--je-sais-que-je-suis-vraiment-meilleur-que-beaucoup-de-joueurs-de-nba-rencontre-avec-nadir-hifi-le-meneur-du-paris-basketball-etincelant-en-euroligue/1753665#at_medium=RSS_feeds",
+   "t": "« Il faut développer la culture de la gagne et l'envie d'aller au Stade de France » : septième à mi-saison, Bayonne veut voir plus grand en Top 14",
+   "u": "https://www.lequipe.fr/Rugby/Article/-il-faut-developper-la-culture-de-la-gagne-et-l-envie-d-aller-au-stade-de-france-en-milieu-de-tableau-du-top-14-bayonne-voit-plus-grand/1754039#at_medium=RSS_feeds",
    "f": "L'Équipe",
    "alta": false,
    "pais": "FR"
